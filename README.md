@@ -11,4 +11,14 @@ This repository documents AI-assisted mathematical exploration. Published entrie
 - [贡献与发布规范](CONTRIBUTING.md)：核验、复现与发布流程。
 - [项目贡献者](CONTRIBUTORS.md)：项目署名与分工。
 
-首项已发布成果：[OEIS A081097：双重取整数列的全参数递推分类](results/number-theory/oeis-a081097/README.md)。
+## 已发布成果与贡献
+
+### [OEIS A081097：双重取整数列的全参数递推分类](results/number-theory/oeis-a081097/README.md)
+
+对每个非平方整数 m ≥ 2，本项目证明：
+
+- **完整例外集。** 当阶数至多 m，且系数固定或以 m 为一个周期时，仿射递推恰在 m = 5、13 不存在；齐次递推恰在 m = 2、5、13 不存在。
+- **自由选周期。** 有理仿射递推的最小阶总是 2；若要求整数系数，周期和阶数也能同时不超过 m。
+- **核验。** [Lean 4 源码和复现说明](results/number-theory/oeis-a081097/lean/README.zh.md)覆盖上述结论；[两套独立脚本](results/number-theory/oeis-a081097/scripts/README.md)复核有限证书。
+
+已有的 Pell 化简、m = 2、5、13 的单参数结果不计作本项目的新贡献；详见[先例与贡献边界](results/number-theory/oeis-a081097/PRIOR-WORK.md)。
