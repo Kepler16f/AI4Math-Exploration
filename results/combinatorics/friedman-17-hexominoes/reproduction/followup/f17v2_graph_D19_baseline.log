@@ -1,0 +1,22 @@
+Command: ./f17_number_exact 19 24
+Shape ID 24 uses C++ lex coordinate ordering, and is D (rows ##./##./.## up to grid dihedral symmetry). The chosen mandatory 5-cell donor ID 10 is canonical coordinates (0,0),(0,1),(1,1),(2,1),(2,2). The full four donor IDs for D are 3,8,9,10.
+STEP 10 1 0 1
+STEP 10 1 1 5
+STEP 10 1 2 35
+STEP 10 1 3 164
+STEP 10 1 4 728
+STEP 10 2 0 21
+STEP 10 2 1 294
+STEP 10 2 2 2982
+STEP 10 2 3 22117
+STEP 10 2 4 137910
+STEP 10 3 0 682
+STEP 10 3 1 17203
+STEP 10 3 2 241618
+STEP 10 3 3 2433162
+FAMILY 10 19739579
+RESULT 24 10 3716399 70481 0
+Process exit code 0; stdout contained no witness.
+FAMILY: all inequivalent connected 19-cell frames with 3 disjoint donor 10 copies plus 4 unit cells.
+RESULT columns after target and donor IDs: frames with exactly 2 target copies (and no 3rd), frames also containing three disjoint copies of each mandatory donor, distinguishing frames.
+Coverage: every valid frame with pack(D)=2 must have pack(Q)>=3 for any proper 5-cell Q contained in D. Contract three disjoint copies of any fixed such donor and keep the four leftover singleton cells. The contact graph is connected, so it has an expansion order beginning with one donor and adding a whole donor or singleton along a contact. Tracking donor count and singleton count while identifying states up to grid dihedral symmetries enumerates all frames, including ones whose donor copies don't directly touch each other. All packings are exact via disjoint placement bit masks. For total area 19 and target multiplicity 2, possible rival area <=9, all explicitly tested. Pack(D)>=3 is impossible for a distinguishing area-19 frame (would force at least 4 copies of the 5-cell donor, area 20), and pack(D)=1 is impossible because the frame itself or a proper subpolyomino ties. Lower sizes are handled in the previous package, with order 18 D branch specifically the JS ID23 row of f17_alg_area18_p10branch.json.

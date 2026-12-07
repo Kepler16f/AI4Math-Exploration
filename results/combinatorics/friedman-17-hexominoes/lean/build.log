@@ -1,0 +1,29 @@
+ℹ [6655/6663] Replayed Deletion
+info: ././././Deletion.lean:39:0: 'F17.Deletion.connected_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Deletion.lean:40:0: 'F17.Deletion.distinguishing_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6657/6663] Replayed ShapeCoverage
+info: ././././ShapeCoverage.lean:238:0: 'F17.ShapeCoverage.rooted_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeCoverage.lean:239:0: 'F17.ShapeCoverage.normalization_provenance' depends on axioms: [propext, Quot.sound]
+info: ././././ShapeCoverage.lean:240:0: 'F17.ShapeCoverage.counts_through_six' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+info: ././././ShapeCoverage.lean:241:0: 'F17.ShapeCoverage.free_hexomino_atlas' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+⚠ [6658/6663] Replayed Witness
+warning: ././././Witness.lean:165:45: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././Witness.lean:165:45: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././Witness.lean:174:47: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././Witness.lean:174:47: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ℹ [6659/6663] Replayed Bridge
+info: ././././Bridge.lean:235:0: 'F17.Bridge.connected_as_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Bridge.lean:236:0: 'F17.Bridge.congruence_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Bridge.lean:237:0: 'F17.Bridge.all_hexominoes_in_atlas' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././Bridge.lean:238:0: 'F17.Bridge.positive_witness_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6660/6663] Replayed Minima
+info: ././././Minima.lean:39:0: 'F17.Minima.minimum_of_fifteen_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Minima.lean:40:0: 'F17.Minima.distinct_d4_record_keys' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././Minima.lean:41:0: 'F17.Minima.all_fifteen_records_minimal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+✔ [6661/6663] Built AuditCases
+✔ [6662/6663] Built Friedman17
+Build completed successfully.

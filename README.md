@@ -22,3 +22,7 @@ This repository documents AI-assisted mathematical exploration. Published entrie
 - **核验。** [Lean 4 源码和复现说明](results/number-theory/oeis-a081097/lean/README.zh.md)覆盖上述结论；[两套独立脚本](results/number-theory/oeis-a081097/scripts/README.md)复核有限证书。
 
 已有的 Pell 化简、m = 2、5、13 的单参数结果不计作本项目的新贡献；详见[先例与贡献边界](results/number-theory/oeis-a081097/PRIOR-WORK.md)。
+
+### [Friedman #17：35 种自由六连方的最小辨识框](results/combinatorics/friedman-17-hexominoes/README.md)
+
+确定了全部 35 种自由六连方的最小辨识框面积（15 至 22 格，框允许有孔），并给出基于平面铺砌的存在性定理。Lean 核验了 35 个上界见证及其中 5 个精确最小值；其余 30 个最小值的排除步骤由可复现的 C++／JavaScript 穷举完成。条目附论文、坐标数据、搜索代码和审查报告。

@@ -1,0 +1,5 @@
+Command: ./targeted_scan 18 11 12
+C++ IDs / donors:
+11 (2x3) with U pentomino: 2,005,926 candidate free frames; 27,857 exact target pairs; 7,499 satisfy all deletions; 0 distinguishing.
+12 (3-2-1 triangular hexomino) with W pentomino: 1,070,152 candidate free frames; 148,488 exact target pairs; 2,181 satisfy all deletions; 0 distinguishing.
+The second exclusion also agrees with f17_alg_area18_p10branch.json.

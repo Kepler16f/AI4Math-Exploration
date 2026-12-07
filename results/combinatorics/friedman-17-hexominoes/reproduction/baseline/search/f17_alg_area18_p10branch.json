@@ -1,0 +1,84 @@
+{
+  "area": 18,
+  "hexominoes": [
+    {
+      "id": 12,
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "donor": 10,
+      "deletions": [
+        10,
+        3,
+        4
+      ],
+      "twoCopiesOfTarget": 148488,
+      "eligible": 2181,
+      "witnessCount": 0,
+      "witnesses": []
+    },
+    {
+      "id": 23,
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "donor": 10,
+      "deletions": [
+        10,
+        8,
+        4,
+        9
+      ],
+      "twoCopiesOfTarget": 382996,
+      "eligible": 5370,
+      "witnessCount": 0,
+      "witnesses": []
+    }
+  ]
+}

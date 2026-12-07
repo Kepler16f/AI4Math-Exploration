@@ -1,0 +1,235 @@
+[
+  {
+    "area": 15,
+    "multiplicity": 2,
+    "source": "area15",
+    "passedDeletionTest": 0,
+    "witnessCount": 0,
+    "candidateReports": {
+      "id": 24,
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "deletions": [
+        4,
+        9,
+        11
+      ],
+      "eligible": 0,
+      "twoCopies": 0,
+      "competitors": {},
+      "witnessCount": 0,
+      "witnesses": []
+    }
+  },
+  {
+    "area": 16,
+    "multiplicity": 2,
+    "source": "area16_new",
+    "passedDeletionTest": 8,
+    "witnessCount": 0,
+    "candidateReports": {
+      "id": 24,
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "deletions": [
+        4,
+        9,
+        11
+      ],
+      "eligible": 8,
+      "twoCopies": 8,
+      "competitors": {
+        "4:0": 5,
+        "5:1": 3
+      },
+      "witnessCount": 0,
+      "witnesses": []
+    }
+  },
+  {
+    "area": 17,
+    "multiplicity": 2,
+    "source": "area17_results",
+    "passedDeletionTest": 239,
+    "witnessCount": 0,
+    "candidateReports": {
+      "id": 24,
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "donor": 11,
+      "deletions": [
+        11,
+        4,
+        9
+      ],
+      "twoCopiesOfTarget": 913,
+      "eligible": 239,
+      "witnessCount": 0,
+      "witnesses": []
+    }
+  },
+  {
+    "area": 18,
+    "multiplicity": 2,
+    "source": "area18_xbranch",
+    "passedDeletionTest": 2767,
+    "witnessCount": 0,
+    "candidateReports": {
+      "id": 24,
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "donor": 11,
+      "deletions": [
+        11,
+        4,
+        9
+      ],
+      "twoCopiesOfTarget": 9211,
+      "eligible": 2767,
+      "witnessCount": 0,
+      "witnesses": []
+    }
+  },
+  {
+    "area": 19,
+    "multiplicity": 2,
+    "source": "area19_xbranch",
+    "passedDeletionTest": 22683,
+    "witnessCount": 0,
+    "candidateReports": {
+      "id": 24,
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "donor": 11,
+      "deletions": [
+        11,
+        4,
+        9
+      ],
+      "twoCopiesOfTarget": 74907,
+      "eligible": 22683,
+      "witnessCount": 0,
+      "witnesses": []
+    }
+  }
+]

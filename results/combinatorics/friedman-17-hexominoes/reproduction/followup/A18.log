@@ -1,0 +1,5 @@
+Command: ./exact 18 13
+Final area-18 family count (donor 8): 6417568
+RESULT 13 8 1084641 28005 0
+The process exited 0; columns are target ID, donor ID, candidates with exactly two target copies, candidates with all deletion triples, distinguishing witnesses.
+Independent alternate donor count confirmed the same 28,005 candidates meeting all mandatory deletion tests and exactly two target copies, with zero distinguishing witnesses.

@@ -1,0 +1,44 @@
+{
+  "area": 18,
+  "hexominoes": [
+    {
+      "id": 24,
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "donor": 11,
+      "deletions": [
+        11,
+        4,
+        9
+      ],
+      "twoCopiesOfTarget": 9211,
+      "eligible": 2767,
+      "witnessCount": 0,
+      "witnesses": []
+    }
+  ]
+}

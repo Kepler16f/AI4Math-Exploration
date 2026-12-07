@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.02in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,tikz,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,citecolor=blue!55!black]{hyperref}
+\usepackage{fancyhdr}
+\definecolor{ink}{HTML}{172535}
+\definecolor{copA}{HTML}{8BC6EA}
+\definecolor{copB}{HTML}{F5B074}
+\definecolor{copC}{HTML}{A7D5A5}
+\definecolor{rest}{HTML}{EFF2F5}
+\definecolor{tileline}{HTML}{536577}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink} Minimum distinguishing frames for hexominoes}
+\fancyhead[R]{\small\color{ink} Repository version}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{14pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\pack}{\operatorname{pack}}
+\title{\bfseries Minimum distinguishing frames\\for the 35 free hexominoes}
+\author{Tianze Hu}
+\date{December 7, 2026 \enspace|\enspace Repository version}
+\hypersetup{pdftitle={Minimum distinguishing frames for the 35 free hexominoes},pdfauthor={Tianze Hu}}
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+\begin{abstract}
+A frame distinguishes a polyomino if its maximum number of disjoint copies in the frame is positive and differs from that of every other free polyomino, of any area. We determine the least distinguishing-frame area for all 35 free hexominoes, answering the hexomino part of Erich Friedman's Math Magic problem~17 for connected frames with holes allowed. The areas are \(15,16,17,18,19,20,22\), with frequencies \(5,16,8,1,3,1,1\), respectively. We prove completeness of the finite searches and supply independently checked coordinate witnesses. A separate construction establishes the existence of a distinguishing frame for a plane-tiling polyomino whenever all smaller polyominoes also tile the plane.
+\end{abstract}
+
+\section{The problem and the classification}
+
+A polyomino is a finite, nonempty edge-connected set of square-grid cells. We identify shapes under translations, rotations by multiples of \(90^\circ\), and reflections. A frame is also such a set and may have holes. Packed copies are cell-disjoint and need not cover the frame. We write \(\pack(P,F)\) for the maximum number of copies of \(P\) in \(F\). If \(\pack(P,F)>0\) and \(\pack(Q,F)\ne\pack(P,F)\) for every \(Q\) not congruent to \(P\), we say that \(F\) distinguishes \(P\). Write \(m(P)\) for the minimum area of such a frame, or \(\infty\) if none exists.
+
+Friedman posed the problem in July 2008~\cite{friedman2008}. The problem page shows examples through pentominoes, and the open-problem list separately asks for the hexominoes~\cite{friedmanlist}. The 2011 \emph{distinguishing marks} table uses rectangular boxes and compares same-size shapes for the entries in its hexomino table~\cite{friedman2011}; neither restriction applies here.
+
+\begin{theorem}\label{thm:main}
+All 35 free hexominoes have distinguishing frames. Their least frame areas are distributed as follows:
+\[
+\begin{array}{c|rrrrrrr}
+\text{Area} & 15&16&17&18&19&20&22\\ \hline
+\text{Number of shapes} &5&16&8&1&3&1&1 .
+\end{array}
+\]
+Figure~\ref{fig:atlas} identifies all 35 shapes and gives a minimum frame for each. In the displayed witnesses the packing number is \(2\) for 34 targets and \(3\) for the remaining target.
+\end{theorem}
+Thus all hexominoes satisfy Friedman's proposed bound on the number of copies needed for distinction. We do not claim this bound for arbitrary orders, or that the minimum-area table is unchanged if the frames themselves are required to be holeless.
+
+\section{Reducing minimality to a finite search}
+
+\begin{lemma}[Deletion bound]\label{lem:del}
+If a frame \(F\) distinguishes a \(k\)-omino \(P\), \(k\ge3\), at packing number \(t\), then \(t\ge2\). Every connected one-cell deletion \(Q\) of \(P\) satisfies \(\pack(Q,F)\ge t+1\). Consequently \(|F|\ge\max\{kt,(k-1)(t+1)\}\).
+\end{lemma}
+\begin{proof}
+If \(t=1\) and \(F\) is not congruent to \(P\), then \(F\) itself ties. If \(F\) is congruent to \(P\), delete a leaf of a spanning tree of the cell-adjacency graph. The resulting connected \((k-1)\)-omino packs exactly once, since \(2(k-1)>k\). Finally, restricting each of \(t\) disjoint copies of \(P\) to a copy of a given connected deletion gives at least \(t\) copies of that deletion. Equality would violate distinction. The area bounds follow by disjointness.
+\end{proof}
+
+For \(k=6\) this excludes areas below 15. Through area 19 only \(t=2\) needs testing; for areas 20 through 22 the only possible values are \(2\) and \(3\).
+
+\begin{lemma}[Complete candidate generation]\label{lem:gen}
+Fix a connected one-cell deletion \(Q\) of the target \(P\). At area \(A\) and packing number \(t\), every distinguishing frame occurs among connected unions of \(t+1\) disjoint copies of \(Q\) and \(A-(t+1)|Q|\) singletons. It suffices to start from one fixed copy, and repeatedly add a copy of \(Q\) or a singleton edge-adjacent to the current union, rejecting overlaps. At each fixed pair of object counts, equivalent unions can be merged.
+\end{lemma}
+\begin{proof}
+Take the copies guaranteed by Lemma~\ref{lem:del}, and regard every remaining cell as a singleton. Contract each object in the cell-adjacency graph of the frame. The resulting contact graph is connected, so a spanning-tree order starting at one copy of \(Q\) gives a legal insertion order. Normalize this first copy by an isometry. At each stage all future insertions depend only on the occupied cells and the two counts, not on the history; isometries transport legal continuations.
+\end{proof}
+
+A second generator starts with two disjoint copies of \(P\) instead. In any frame containing such a pair, a shortest path joining the copies has at most \(A-12\) internal cells outside the copies. Thus the minimum distance between their cells is at most \(A-11\). The program enumerates these bounded relative translations and orientations, then the connecting paths, and adds adjacent cells until area \(A\). Every frame containing a pair appears by using a shortest connecting path in that frame and adding its remaining cells in order of distance from the current union. The two generators use different necessary configurations.
+
+\paragraph{Exact test of a candidate.}
+For each occurring free shape, list its placements as cell sets. This can be done by grouping all connected cell subsets under grid isometries, or by placing each catalogue shape in all orientations and translations. The catalogue is generated by adding one adjacent cell, a complete step by the spanning-tree leaf argument. A shape ties at \(t\) if it has a disjoint \(t\)-tuple but no disjoint \((t+1)\)-tuple. Shapes larger than \(\lfloor A/t\rfloor\) cannot tie; the monomino packs \(A\) times. All searches use exact integer cell sets.
+
+\section{Proof of Theorem~\ref{thm:main}}
+
+The exhaustive pair-based search gives the following frame counts. The last two columns distinguish the number of valid frames from the number of targets attaining a new minimum. A pair candidate contains two disjoint copies of at least one hexomino.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{rrrrr}
+\toprule
+Area & Pair candidates & Only one pair type & Distinguishing frames & New minima\\
+\midrule
+15 & 1,724,096 & 1,103,570 & 166 & 5\\
+16 & 8,929,343 & 4,221,791 & 2,836 & 16\\
+17 & 40,705,723 & 13,324,857 & 21,706 & 8\\
+\bottomrule
+\end{tabular}
+\caption{Counts for the generator starting from two target copies. The straight 17-cell frame is included and rejected: the six- and seven-cell bars both pack twice. Independent deletion-based searches agree on the targets attaining each minimum.}
+\label{tab:base}
+\end{table}
+
+Six targets remain after area 17. The one shown as no.~30 in Figure~\ref{fig:atlas} has a verified 18-cell witness, hence its minimum is 18. For the other five, use labels \(A,\ldots,E\) with the following row strings (a slash separates rows):
+\[
+\begin{array}{c@{\quad}l@{\qquad}c@{\quad}l}
+ A&\texttt{\#\#./\#\#\#/\#..} & B&\texttt{\#\#\#/\#\#\#}\\
+ C&\texttt{\#\#\#/\#\#./\#..} & D&\texttt{\#\#./\#\#./.\#\#}\\
+ E&\texttt{\#\#./\#\#\#/.\#.} &&
+\end{array}
+\]
+Checked witnesses have areas 19 for \(A,B,C\), 20 for \(D\), and 22 for \(E\). The required exhaustive exclusions are recorded below. These labels appear next to the indices in the atlas. Orientations may differ from the row strings.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{crrrrr}
+\toprule
+Target & Area & \(t\) & Donor-family frames & Exact target count & Witnesses\\
+\midrule
+\(A\) & 18 & 2 & 6,417,568 & 1,084,641 & 0\\
+\(B\) & 18 & 2 & 2,005,926 & 27,857 & 0\\
+\(C\) & 18 & 2 & 1,070,152 & 148,488 & 0\\
+\(D\) & 18 & 2 & --- & 382,996 & 0\\
+\(D\) & 19 & 2 & 19,739,579 & 3,716,399 & 0\\
+\(D\) (second donor) & 19 & 2 & 7,765,985 & 3,101,993 & 0\\
+\(E\) & 18 & 2 & 16,573 & 9,211 & 0\\
+\(E\) & 19 & 2 & 132,075 & 74,907 & 0\\
+\(E\) & 20 & 2 & 931,095 & 525,562 & 0\\
+\(E\) & 20 & 3 & 69 & 2 & 0\\
+\(E\) & 21 & 2 & 6,008,733 & 3,344,622 & 0\\
+\(E\) & 21 & 3 & 1,652 & 246 & 0\\
+\bottomrule
+\end{tabular}
+\caption{Remaining exhaustions. The donor is the selected connected pentomino deletion in Lemma~\ref{lem:gen}. The two area-19 runs for \(D\) both leave 70,481 frames after \emph{all} deletion tests and reject every one. A dash indicates an unrecorded family count.}
+\label{tab:last}
+\end{table}
+
+For \(C\), a separate pair-based 18-cell search checked 4,064,671 candidate frames and accepted none. For \(E\) at \(t=3\), the accompanying data record an explicit competitor for every tested frame with three copies at areas 20 and 21. The connected-subset verifier independently confirms the packing number and uniqueness of each of the 35 selected positive witnesses. Figure~\ref{fig:atlas} exhibits them with marked target copies. Together with the exhaustive exclusions and Lemma~\ref{lem:del}, these witnesses prove Theorem~\ref{thm:main}.
+
+\clearpage
+\begin{figure}[p]\centering
+\input{atlas.tex}
+\caption{All 35 minima. The target is dark gray; colored cells in the frame mark the displayed disjoint copies. Pale cells are unused, and white space is outside the frame. Each panel is labelled with its index and minimum area.}
+\label{fig:atlas}
+\end{figure}
+\clearpage
+\section{An existence theorem from plane tilings}
+
+\begin{theorem}\label{thm:exist}
+Let \(k\ge3\). If \(P\) is a \(k\)-omino that tiles the square lattice and every free polyomino of area less than \(k\) tiles the square lattice, then \(P\) has a connected distinguishing frame.
+\end{theorem}
+\begin{proof}
+Take an \(L\times L\) square \(S\) of grid cells. In a plane tiling by \(P\), let \(R\) be the union of the whole tiles meeting \(S\). Then \(R\) is connected, contains \(S\), and is tiled by \(P\). Put one more copy \(P'\) immediately to the right of \(R\), aligning the lowest cell in the leftmost column of \(P'\) with the highest cell in the rightmost column of \(R\). These columns overlap at precisely one vertical coordinate, so exactly one grid edge joins \(R\) to \(P'\). The frame \(F=R\cup P'\) is tiled by \(P\), giving \(\pack(P,F)=m=|F|/k\).
+
+A larger shape packs fewer than \(m\) by area. A different \(k\)-omino could tie only by tiling \(F\). If no tile crosses the joining edge, the single tile covering \(P'\) must be congruent to \(P\). If a tile crosses, it contains both cells of that edge and covers strictly between zero and \(k\) cells of \(P'\). No other tile can cross the edge; there are fewer than \(k\) cells left on that side. Both possibilities are impossible for a different \(k\)-omino.
+
+If \(Q\) has \(q<k\) cells, the whole \(Q\)-tiles contained in \(S\) from a \(Q\)-tiling cover the inner square of side \(L-2(k-1)\); a tile through any cell there lies wholly in \(S\) because its cell graph has diameter at most \(q-1\). There are therefore at least \((L-2(k-1))^2/(k-1)\) disjoint copies of \(Q\) in \(F\). On the other hand \(R\) lies in \(S\) expanded by \(k-1\) on each side, giving \(m\le (L+2(k-1))^2/k+1\). The first quadratic has the larger leading coefficient. For sufficiently large \(L\), all smaller shapes pack strictly more than \(m\).
+\end{proof}
+
+\paragraph{A quantitative choice.}
+For a given tile \(P\), the set of origins of \(L\times L\) squares meeting it is a union of \(k\) translates of an \(L\times L\) pattern of origins. Along a spanning-tree order of the cells of \(P\), each new translate is one lattice step from an earlier one and adds at most \(L\) origins. The union therefore has size at most \(L^2+(k-1)L\). For a smaller tile \(Q\) with horizontal and vertical coordinate spans \(w,h\), the number of square origins containing it is \((L-w)(L-h)\). A spanning tree of its cell graph shows \(w+h\le q-1\), and this count is at least \(L^2-(k-2)L\) for \(q<k\).
+
+To justify averaging even for nonperiodic tilings, average over origins in a square of side \(2M+1\). For the intersection count, all contributing tiles lie in a fixed-width expansion of that square, so the limsup of this average is at most \((L^2+(k-1)L)/k\). For containment, use tiles meeting the square with a fixed-width border removed; all origins for which such a tile is contained lie in the averaging domain. Those tiles cover the smaller square, so the liminf is at least \((L^2-(k-2)L)/q\). Taking floors and ceilings gives an actual origin with the respective upper and lower bound, since the counts are integers. Translate the packing of each \(Q\) separately into the square chosen for \(P\).
+
+Thus for \(L=2(k-1)^2\),
+\[
+ \pack(P,F)\le 1+\left\lfloor\frac{L^2+(k-1)L}{k}\right\rfloor,\qquad
+ \pack(Q,F)\ge \left\lceil\frac{L^2-(k-2)L}{k-1}\right\rceil\quad(q<k).
+\]
+The right-hand lower bound is strictly larger than the upper bound: cross-multiplying the unrounded comparison gives a positive difference of \((k-1)(k-2)\). For \(k=6\) this yields a frame of area at most 2754, independently of the exact search. Plane tilings through order six are classical~\cite{myers}; the companion data also contain 56 finite lattice-quotient certificates. For instance, tiles listed in such a certificate cover each residue class of a rank-two sublattice exactly once, so translating by that sublattice gives the claimed tiling. For \(k=7\) the argument covers the 104 plane-tiling heptominoes~\cite{myers,kaplan}, giving area at most 5621. It does not address the four non-tiling heptominoes or minimum heptomino areas.
+
+\section*{Reproducibility and attribution}
+The companion archive contains all 35 frames and target placements, the exact C++ and JavaScript searches and logs, and an independent Python verifier. The witness verifier alone proves the upper bounds; the completeness argument and completed negative searches are also needed for the minima. The Lean 4.19 companion verifies the lower-bound and assembly reductions, the shape catalogue, and all 35 upper-bound witnesses. It proves the five 15-cell minima outright. The larger minima still depend on the native exclusion runs, which are not Lean-verified. The classification is for connected frames with holes allowed, and does not settle the general existence or small-copy conjectures. \textit{AI disclosure.} ChatGPT 6.2 Astra was used to assist with generating manuscript text during the writing process.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{friedman2008} E.~Friedman, \emph{Uniquely packed regions}, Math Magic, July 2008. \url{https://erich-friedman.github.io/mathmagic/0708.html}.
+\bibitem{friedmanlist} E.~Friedman, \emph{Unsolved problems from Math Magic}, Problem~17. \url{https://erich-friedman.github.io/mathmagic/unsolved.html}.
+\bibitem{friedman2011} E.~Friedman, \emph{Distinguishing marks}, Math Magic, August 2011. \url{https://erich-friedman.github.io/mathmagic/0811.html}.
+\bibitem{myers} J.~Myers, \emph{Polyform tiling}. \url{https://www.polyomino.org.uk/mathematics/polyform-tiling/}.
+\bibitem{kaplan} C.~S. Kaplan, \emph{Heesch numbers of unmarked polyforms}. \url{https://cs.uwaterloo.ca/~csk/heesch/unmarked.pdf}.
+\end{thebibliography}
+\end{document}

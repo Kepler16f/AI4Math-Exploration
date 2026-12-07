@@ -1,0 +1,5 @@
+Exact run: ./exact 19 24 (C++ shape catalogue, fixed donor ID 10)
+FAMILY 10 19739579
+RESULT 24 10 3716399 70481 0
+Exit status: 0.
+RESULT fields: target, donor, exactly-two-target count, passes all mandatory pentomino deletion conditions, distinguishing frame count.

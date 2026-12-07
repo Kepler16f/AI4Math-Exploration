@@ -1,0 +1,36 @@
+TARGET 0 ###### singles 7738 witness-count 30 first ############/#.........../#.........../#.........../#...........
+TARGET 1 #####/#.... singles 269318 witness-count 68 first ##########.../#.......#####
+TARGET 2 #####/.#... singles 120656 witness-count 0
+TARGET 3 #####/..#.. singles 33464 witness-count 0
+TARGET 4 ####/##.. singles 78861 witness-count 0
+TARGET 5 ####/#.#. singles 157791 witness-count 2 first ######.#/#.#.####/##....../#.......
+TARGET 6 ####/#..# singles 89753 witness-count 408 first #########/#..###.../....#..../....##...
+TARGET 7 ####/#.../#... singles 494952 witness-count 15 first ######.#/#....#.#/#....#.#/.....###
+TARGET 8 ####/.##. singles 6056 witness-count 0
+TARGET 9 ####/.#../.#.. singles 202809 witness-count 0
+TARGET 10 ####./...## singles 409954 witness-count 36 first ####...###/...#######/........#./........#.
+TARGET 11 ###/### singles 240 witness-count 0
+TARGET 12 ###/##./#.. singles 7040 witness-count 0
+TARGET 13 ###/##./.#. singles 21801 witness-count 0
+TARGET 14 ###./#.## singles 218919 witness-count 10 first ######../#.##.###/.......#/......##/......#.
+TARGET 15 ###/#.#/#.. singles 203448 witness-count 5 first ####.../#..####/#####.#/....#..
+TARGET 16 ###./.### singles 6893 witness-count 1 first .###../#####./...###/..##../..##../..#...
+TARGET 17 ###/.#./##. singles 127304 witness-count 0
+TARGET 18 ###/.#./.#./.#. singles 77932 witness-count 2 first ###...../.#....../.#..#.../.#..####/.####.../.#......
+TARGET 19 ###../..### singles 86024 witness-count 1611 first ######../###..###/..##..../...#..../...#....
+TARGET 20 ###./..##/..#. singles 161775 witness-count 2 first ###.../..##../..##../...###/....#./....#./..###./...#..
+TARGET 21 ###./..##/...# singles 201124 witness-count 63 first ###..../#.###../##.###./.##..##
+TARGET 22 ###./..#./..## singles 261526 witness-count 10 first ###..##../..#..##../..#######/........#
+TARGET 23 ##./###/.#. singles 2100 witness-count 0
+TARGET 24 ##./###/..# singles 24180 witness-count 0
+TARGET 25 ##../.###/.#.. singles 155318 witness-count 1 first ##..#./.####./.#.###/.###../..#.../..#...
+TARGET 26 ##../.###/..#. singles 70789 witness-count 0
+TARGET 27 ##../.###/...# singles 229316 witness-count 12 first ##../.###/..##/###./#.../##../.#../.##.
+TARGET 28 ##./.##/##. singles 22349 witness-count 1 first ##..../.##.#./#####./...#.#/...###/....#.
+TARGET 29 ##./.##/.#./.#. singles 165768 witness-count 0
+TARGET 30 ##../.##./..## singles 13080 witness-count 67 first ##.#../.####./..#.##/.##..#/##..../#.....
+TARGET 31 ##./.#./.##/.#. singles 172383 witness-count 2 first ##..../.#..../.##.../.##.../..#.../..##../..#.../..####/....#.
+TARGET 32 ##./.#./.#./.## singles 92516 witness-count 487 first ######./##...#./.#...#./.#...##/.##....
+TARGET 33 .#../####/.#.. singles 13815 witness-count 0
+TARGET 34 .#../####/..#. singles 14799 witness-count 3 first .#..#./#####./..#.##/.##.#./..##../..#...
+AREA 16 candidates 8929343 singleton 4221791 witnesses 2836 elim 0 0 0 127120 3819873 271912 0 50 0

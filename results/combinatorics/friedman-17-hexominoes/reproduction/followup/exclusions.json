@@ -1,0 +1,116 @@
+[
+  {
+    "piece": "A",
+    "area": 18,
+    "count": 2,
+    "donor_candidates": 6417568,
+    "exact_target": 1084641,
+    "all_deletions": 28005,
+    "witnesses": 0,
+    "source": "f17_number_exact.cpp [C++ id 13]"
+  },
+  {
+    "piece": "B",
+    "area": 18,
+    "count": 2,
+    "donor_candidates": 2005926,
+    "exact_target": 27857,
+    "all_deletions": 7499,
+    "witnesses": 0,
+    "source": "f17_number_exact.cpp [C++ id 11]"
+  },
+  {
+    "piece": "C",
+    "area": 18,
+    "count": 2,
+    "donor_candidates": 1070152,
+    "exact_target": 148488,
+    "all_deletions": 2181,
+    "witnesses": 0,
+    "source": "f17_number_exact.cpp [C++ id 12]; independent C-pair enumeration also zero"
+  },
+  {
+    "piece": "E",
+    "area": 18,
+    "count": 2,
+    "donor_candidates": 16573,
+    "all_deletions": 2767,
+    "witnesses": 0,
+    "source": "baseline exact X donor"
+  },
+  {
+    "piece": "E",
+    "area": 19,
+    "count": 2,
+    "donor_candidates": 132075,
+    "all_deletions": 22683,
+    "witnesses": 0,
+    "source": "baseline exact X donor"
+  },
+  {
+    "piece": "E",
+    "area": 20,
+    "count": 2,
+    "donor_candidates": 931095,
+    "exact_target": 525562,
+    "all_deletions": 155503,
+    "witnesses": 0,
+    "source": "native exact X donor"
+  },
+  {
+    "piece": "E",
+    "area": 20,
+    "count": 3,
+    "donor_candidates": 69,
+    "exact_target": 2,
+    "witnesses": 0,
+    "source": "baseline JS quadruple X donor"
+  },
+  {
+    "piece": "E",
+    "area": 21,
+    "count": 2,
+    "donor_candidates": 6008733,
+    "exact_target": 3344622,
+    "all_deletions": 963757,
+    "witnesses": 0,
+    "source": "native exact X donor"
+  },
+  {
+    "piece": "E",
+    "area": 21,
+    "count": 3,
+    "donor_candidates": 1652,
+    "exact_target": 246,
+    "witnesses": 0,
+    "source": "follow-up JS quadruple X donor"
+  },
+  {
+    "piece": "D",
+    "area": 18,
+    "count": 2,
+    "all_deletions": 5370,
+    "witnesses": 0,
+    "source": "baseline donor-family enumeration, algebra ID23"
+  },
+  {
+    "piece": "D",
+    "area": 19,
+    "count": 2,
+    "donor_candidates": 19739579,
+    "exact_target": 3716399,
+    "all_deletions": 70481,
+    "witnesses": 0,
+    "source": "f17_number_exact.cpp [C++ id24, donor10]"
+  },
+  {
+    "piece": "D",
+    "area": 19,
+    "count": 2,
+    "donor_candidates": 7765985,
+    "exact_target": 3101993,
+    "all_deletions": 70481,
+    "witnesses": 0,
+    "source": "D19_W_donor.cpp [C++ id24, donor9]"
+  }
+]

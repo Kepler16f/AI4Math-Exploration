@@ -1,0 +1,129 @@
+{
+  "area": 18,
+  "command": "g++ -O3 -std=c++20 f17_number_exact.cpp -o f17_number_exact && ./f17_number_exact 18 11 12",
+  "resultColumns": [
+    "target",
+    "donor",
+    "familyCount",
+    "exactTwoTarget",
+    "allPentDeletionsPackThree",
+    "uniqueCount"
+  ],
+  "results": [
+    {
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "targetCppId": 11,
+      "targetAlgebraId": 14,
+      "donor": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "donorCppId": 4,
+      "familyCount": 2005926,
+      "exactTwoTarget": 27857,
+      "allPentDeletionsPackThree": 7499,
+      "uniqueCount": 0
+    },
+    {
+      "target": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "targetCppId": 12,
+      "targetAlgebraId": 12,
+      "donor": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "donorCppId": 9,
+      "familyCount": 1070152,
+      "exactTwoTarget": 148488,
+      "allPentDeletionsPackThree": 2181,
+      "uniqueCount": 0
+    }
+  ],
+  "rationale": "With target count t, each connected one-cell deletion must have at least t+1 copies. At area 18, t cannot be 1 or 3 (count 1 repeats for the frame itself and t=3 requires area >=20). Required frames are contained in the connected contact families of 3 donor pentominoes and 3 singletons. Build by adding blocks sharing at least one grid edge, canonicalize each state by translations and D4. Every quotient contact graph is connected so some such growth ordering reaches each frame."
+}
