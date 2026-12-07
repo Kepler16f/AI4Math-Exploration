@@ -1,0 +1,12 @@
+name = "friedman17"
+version = "0.4.0"
+defaultTargets = ["H19Review"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "H19Review"
+roots = ["H19Review", "H19AllExact", "H19PureFinal107", "H19GraphFinal", "H19PureCore", "NumberPurePack", "H19PureBridge", "H19PureBoundary", "H19GraphCore", "NumberPureProof107", "H19PureCoreReplay", "H19EnumScan", "H19Glue", "H19T31", "H19Parity", "H19Probe", "H19Transport", "H19Residual", "H19Enum", "H19Scan", "H19Geo", "HepAll", "HepWitnessExtra", "HepCombine", "HepTiles", "HepReservoir", "HepExist", "HepAssembly", "HepWitness", "HepCatalog", "Assembly", "Lower", "Deletion", "Exist", "ShapeCoverage", "Witness", "Bridge"]

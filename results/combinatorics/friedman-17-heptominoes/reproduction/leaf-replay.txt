@@ -1,0 +1,2 @@
+Verified both lists: 77 identical frame geometries; adjudicated 154 marked exact-rival certificates, 0 different chosen markings.
+Both seven-cell and mandatory-deletion multiplicities checked for the 77 shared leaves; all three t7-31 logs report a zero three-donor intersection.

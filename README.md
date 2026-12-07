@@ -26,3 +26,7 @@ This repository documents AI-assisted mathematical exploration. Published entrie
 ### [Friedman #17：35 种自由六连方的最小辨识框](results/combinatorics/friedman-17-hexominoes/README.md)
 
 确定了全部 35 种自由六连方的最小辨识框面积（15 至 22 格，框允许有孔），并给出基于平面铺砌的存在性定理。Lean 核验了 35 个上界见证及其中 5 个精确最小值；其余 30 个最小值的排除步骤由可复现的 C++／JavaScript 穷举完成。条目附论文、坐标数据、搜索代码和审查报告。
+
+### [Friedman #17：七连方的辨识框与四个精确最小面积](results/combinatorics/friedman-17-heptominoes/README.md)
+
+证明了全部 108 种自由七连方都存在辨识框（允许框有孔，面积至多 5,621 格），并确定四种非平铺七连方的最小面积依次为 **20、18、20、18 格**。存在性与四个最小值均通过端到端 Lean 4.19 核验，条目附论文、见证坐标、独立复算和先例比较。

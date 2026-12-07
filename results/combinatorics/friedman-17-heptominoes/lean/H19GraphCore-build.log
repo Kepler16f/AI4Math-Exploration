@@ -1,0 +1,3 @@
+'F17.H19GraphCore.pack_remove_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F17.H19GraphCore.connected_core_of_no_double_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F17.H19GraphCore.exclude_insert_of_core_checks' depends on axioms: [propext, Classical.choice, Quot.sound]

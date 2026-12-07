@@ -1,0 +1,154 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx}
+\usepackage[margin=27mm]{geometry}
+\usepackage[pdfauthor={Tianze Hu},pdftitle={Distinguishing frames for the heptominoes}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\pack}{\operatorname{pack}}
+\title{Distinguishing frames for the heptominoes}
+\author{Tianze Hu}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Every free heptomino has a connected distinguishing frame of area at most 5621.
+For the four heptominoes that do not tile the square lattice, the exact
+minimum areas are 20, 18, 20, and 18. Frames may have holes, and competitors
+range over all free polyominoes of any area. Both results have end-to-end
+Lean 4.19 proofs, including the finite exclusions underlying the minima.
+\end{abstract}
+
+\section{Problem and results}
+A polyomino is a finite nonempty edge-connected set of square cells.
+Congruence allows translations and the eight symmetries of the square.
+For a polyomino $P$ and a frame $F$, define $\pack(P,F)$ as the maximum
+number of cell-disjoint copies of $P$ contained in $F$. The copies need not
+cover $F$. The frame distinguishes $P$ if $\pack(P,F)>0$ and every
+noncongruent polyomino has a different packing number in $F$.
+This is the criterion from Friedman's July 2008 question~\cite{friedman08},
+also listed as Math Magic open problem 17. We allow holes in the frames.
+
+\begin{theorem}
+Every seven-cell polyomino has a distinguishing frame of area at most 5621.
+\end{theorem}
+
+\begin{theorem}
+For the four non-plane-tiling heptominoes listed below, the minimum
+distinguishing-frame areas are as shown. Each displayed minimum witness
+distinguishes at packing number two.
+\end{theorem}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Target & Cell rows (slash separates rows) & Minimum area \\
+\midrule
+Sicherman t7-31 & \verb|#.../#.../####/.#..| & 20 \\
+Sicherman t7-86 & \verb|#...#/#####| & 18 \\
+Sicherman t7-107 & \verb|.#../####/.#../.#..| & 20 \\
+Holed heptomino & \verb|###/#.#/.##| & 18 \\
+\bottomrule
+\end{tabular}
+\end{center}
+The three labels are from Sicherman~\cite{sich}; Kaplan's figure identifies
+the four non-tilers, including the holed one~\cite{kaplan}. We do not
+determine the remaining 104 minima.
+
+\section{Existence via a tiling reservoir}
+Grow the free shape catalogue by adding an edge-neighbor cell at a time,
+and normalize by the square symmetries and translation. Every connected
+shape can be generated this way by a spanning-tree order. The resulting
+108 types consist of the four direct witnesses and 104 shapes for which
+the formalization supplies explicit periodic tiling certificates. It
+also certifies periodic tilings for all 56 smaller shapes. A certificate
+checks tile congruence and a disjoint, complete cover of a finite lattice
+quotient, then lifts to the plane over its period lattice.
+
+For a seven-cell plane-tiling target $P$, use a $72\times72$ square.
+In a periodic tiling by $P$, average the number of tiles meeting a translate
+of the square. A $k$-cell tile contributes at most $L^2+(k-1)L$ origins of
+an intersecting $L$-square: adjoining a cell along a spanning tree adds
+at most $L$ origins. Thus in some phase at most
+$\lfloor(72^2+6\cdot72)/7\rfloor=802$ whole tiles meet the square.
+Their union is connected and contains the square.
+For each smaller shape, choose its tiling phase independently. If a tile
+has spans $a,b$, then $(L-a)(L-b)$ origins of an $L$-square contain it;
+$a+b$ is at most the tile area minus one. The resulting average gives at
+least $\lceil(72^2-5\cdot72)/6\rceil=804$ copies of each smaller
+shape in the square, up to translation of the chosen phase.
+
+Attach one additional $P$ to the union at a single edge, using opposed
+extremal cells on the two joining columns. The result is tiled by at
+most 803 copies of $P$ and has at most $7\cdot803=5621$ cells. A larger
+competitor cannot match that packing number by area. A different
+seven-cell competitor with that packing number would tile the frame,
+which is impossible: without crossing the seam it cannot fill the
+attached tile, while one crossing piece leaves a nonempty remainder
+of fewer than seven cells there, and no second disjoint piece can
+cross the same edge. The smaller competitors pack more often by the
+square bound. Together with the four direct witnesses this proves
+the existence claim.
+
+\section{Exact minima for the exceptions}
+If a frame distinguishes a seven-cell target at multiplicity $k$,
+then $k\ge2$: at multiplicity one either the frame itself, or a connected
+deletion when the frame equals the target, ties. Each connected one-cell
+deletion must pack at least $k+1$ times, since it already packs $k$
+times inside the target copies and cannot tie. Thus every frame
+has area at least 18. At areas 18 and 19, only $k=2$ can distinguish.
+
+For t7-31 and t7-107, one connected six-cell deletion is checkerboard
+balanced and another has black--white defect $\pm2$ under any
+placement. At area 18 each must tile the frame three times.
+The balanced deletion forces zero defect, while three signed defects
+of magnitude two cannot sum to zero. This proves the lower bound of 19
+for both branching targets. The other two have explicit 18-cell witnesses.
+
+At area 19 a target's frame consists of three copies of a fixed mandatory
+six-cell deletion and one spare cell. Their edge-contact graph is connected.
+A connected ordering rooted at a donor therefore enumerates the candidates
+by adjoining touching placements of the remaining pieces, keeping all
+orientations and removing only congruent duplicates. For t7-31 a compact
+decomposition checks 79 connected two-donor cores and 6,130 connected
+three-donor cores, with the possible completions; the mandatory deletions
+do not fit simultaneously. For t7-107 a compact scan checks 14,183
+normalized frames; 77 pass the target and two deletion tests, and three
+fixed competing shapes cover all 77 by exact-two packings.
+No area-19 candidate can distinguish either target.
+The coordinate witnesses show the resulting 20-cell bounds are sharp.
+
+\section{Verification and prior work}
+The formal endpoints are \texttt{F17.HepAll.all\_heptominoes} and
+\texttt{F17.H19AllExact.four\_exact\_minima}. The proofs include catalogue
+coverage, lifting periodic tilings, candidate coverage, equivalence of the
+finite packing tests to the definitions, and the finite outcomes. The
+finite calculations use Lean's \texttt{native\_decide}, and the axiom audit
+lists \texttt{Lean.ofReduceBool} alongside the standard axioms.
+No \texttt{sorry} or external C++ result is assumed. C++ and Python
+replays are included as independent checks.
+
+The September 2009 rectangular problem~\cite{friedman09} asks about
+a unique arrangement for a given shape; the August 2011
+problem~\cite{friedman11} compares shapes of a fixed size inside
+a rectangle. Neither condition entails uniqueness against every other
+polyomino. In particular the August 2011 entries 7C and 7X are t7-86 and
+t7-107, respectively; in those boxes a different-size competitor matches
+each stated count. Those precedents are not claimed as new. The separate
+prior-work note records the comparisons and limitations of the search.
+
+\paragraph{AI disclosure.}
+ChatGPT 6.2 Astra was used to assist with generating manuscript text during
+the writing process.
+
+\begin{thebibliography}{9}
+\bibitem{friedman08} Erich Friedman, \emph{Problem of the Month: July 2008},
+\url{https://erich-friedman.github.io/mathmagic/0708.html}.
+\bibitem{friedman09} Erich Friedman, \emph{Problem of the Month: September 2009},
+\url{https://erich-friedman.github.io/mathmagic/0909.html}.
+\bibitem{friedman11} Erich Friedman, \emph{Problem of the Month: August 2011},
+\url{https://erich-friedman.github.io/mathmagic/0811.html}.
+\bibitem{kaplan} Craig S. Kaplan, \emph{Heesch Numbers of Unmarked Polyforms},
+Figure 1, \url{https://cs.uwaterloo.ca/~csk/heesch/unmarked.pdf}.
+\bibitem{sich} George Sicherman, \emph{Polyomino rectangle coverings},
+\url{https://sicherman.net/nrectcover/index.html}.
+\end{thebibliography}
+\end{document}
