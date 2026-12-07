@@ -1,0 +1,17 @@
+Finite exceptions to the homogeneous upper-bound test: {2: 1, 5: 4, 13: 7}
+m=2; R=1; seeds=[(1, 1, 1)]
+  affine min=2; homogeneous min=3; Hankel residues mod 101: differences=8, sequence=85
+  arbitrary-period integer affine min=2
+  rational affine min for gcd(period,R)=1: 2
+m=5; R=4; seeds=[(4, 2, 4), (29, 13, 4), (114, 51, 9), (199, 89, 4)]
+  affine min=8; homogeneous min=9; Hankel residues mod 101: differences=54, sequence=79
+  arbitrary-period integer affine min=4
+  rational affine min for gcd(period,R)=1: 8
+  rational affine min for gcd(period,R)=2: 4
+  rational affine min for gcd(period,R)=4: 2
+m=13; R=7; seeds=[(25, 7, 12), (90, 25, 25), (155, 43, 12), (2989, 829, 12), (18446, 5116, 12), (355666, 98644, 12), (2194919, 608761, 12)]
+  affine min=14; homogeneous min=15; Hankel residues mod 101: differences=9, sequence=49
+  arbitrary-period integer affine min=7
+  rational affine min for gcd(period,R)=1: 14
+  rational affine min for gcd(period,R)=7: 2
+All exact finite certificates passed.

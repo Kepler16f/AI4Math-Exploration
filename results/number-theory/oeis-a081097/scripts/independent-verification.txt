@@ -1,0 +1,19 @@
+Count methods agree for nonsquares up to 500; only candidates: [2, 5, 13]
+Rejected mutation: off-by-one 2-adic local factor at m=3
+Rejected mutation: apply orbit-count bound to a proper power
+Exact literal tests: 4700000 hits: 400
+m = 2 R = 1 exact affine Hankel = 8 exact homogeneous Hankel = -16 residues mod 7 = 1 5 ; difference GF gcd degree mod 7 = 0
+m = 5 R = 4 exact affine Hankel = -231105323618795520 exact homogeneous Hankel = 14790740711602913280 residues mod 7 = 1 6 ; difference GF gcd degree mod 7 = 0
+Rejected mutation: 5 wrong constant
+Rejected mutation: 5 wrong coefficient with adjusted constant
+Rejected mutation: 5 assumes period m always works at order m
+Rejected mutation: 5 phase offset
+Rejected mutation: 5 missing seed
+m = 13 R = 7 exact affine Hankel = 2119512121295939224226575774791076485869828864343113275960612708417536000000000000000000 exact homogeneous Hankel = -274688770919953723459764220412923512568729820818867480564495407010912665600000000000000000000 residues mod 7 = 1 5 ; difference GF gcd degree mod 7 = 0
+Rejected mutation: 13 wrong constant
+Rejected mutation: 13 wrong coefficient with adjusted constant
+Rejected mutation: 13 assumes period m always works at order m
+Rejected mutation: 13 phase offset
+Rejected mutation: 13 missing seed
+Rejected mutation: norm-one unit reverses congruence
+Independent certificate passed.

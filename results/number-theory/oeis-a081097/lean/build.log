@@ -1,0 +1,35 @@
+✔ [1823/1846] Built A081097.Windows
+✔ [1824/1846] Built A081097.Assembly
+✔ [1825/1846] Built A081097.Orders
+✔ [1826/1846] Built A081097.Phases
+⚠ [1827/1846] Built A081097.Floor
+warning: ././././A081097/Floor.lean:49:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [1828/1846] Built A081097.Orbits
+⚠ [1829/1846] Built A081097.Sequence
+warning: ././././A081097/Sequence.lean:218:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1830/1846] Built A081097.Independence
+info: ././././A081097/Independence.lean:97:40: Try this: ring_nf
+warning: ././././A081097/Independence.lean:28:44: unused variable `hy`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././A081097/Independence.lean:28:57: unused variable `hY`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [1831/1846] Built A081097.Bounds
+✔ [1832/1846] Built A081097.FloorPeriods
+✔ [1833/1846] Built A081097.OrbitBoundBridge
+✔ [1834/1846] Built A081097.LargeRaw
+✔ [1835/1846] Built A081097.GlobalBound
+⚠ [1836/1846] Built A081097.Certificates
+warning: ././././A081097/Certificates.lean:171:33: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [1837/1846] Built A081097.ExplicitOrders
+✔ [1838/1846] Built A081097.RealOrders
+✔ [1839/1846] Built A081097.SpecialRules
+✔ [1840/1846] Built A081097.SpecialSeeds
+✔ [1841/1846] Built A081097.SpecialSequences
+✔ [1842/1846] Built A081097.Main
+✔ [1843/1846] Built A081097.IntegerMin
+✔ [1844/1846] Built A081097.Prescribed
+✔ [1845/1846] Built A081097
+Build completed successfully.

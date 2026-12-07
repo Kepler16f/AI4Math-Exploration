@@ -1,6 +1,6 @@
 # 成果索引
 
-暂无已发布成果。
+- 数论 · [OEIS A081097：双重取整数列的全参数递推分类](number-theory/oeis-a081097/README.md) · 证明、精确计算复核与 Lean 4 核验。
 
 每项成果使用 `results/<field>/<source-id-or-slug>/`，例如 `combinatorics`、`number-theory` 或 `topology`。选择一个主学科，跨学科条目用标签或链接引用，不复制正文。
 

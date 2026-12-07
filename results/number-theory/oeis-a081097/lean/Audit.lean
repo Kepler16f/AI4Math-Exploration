@@ -1,0 +1,17 @@
+import A081097
+
+#print axioms A081097.floor_iff_pell
+#print axioms A081097.Sequence.floor_sequence_integer_stride
+#print axioms A081097.Sequence.floor_periodic_rational_affine_two
+#print axioms A081097.Sequence.floor_sequence_no_periodic_lag_one
+#print axioms A081097.large_raw_bound
+#print axioms A081097.SpecialSequences.literal_seq2_min_orders
+#print axioms A081097.SpecialSequences.literal_seq5_min_orders
+#print axioms A081097.SpecialSequences.literal_seq13_min_orders
+#print axioms A081097.affine_classification
+#print axioms A081097.homogeneous_classification
+#print axioms A081097.integer_period_lag_le_parameter
+#print axioms A081097.prescribed_affine_classification
+#print axioms A081097.prescribed_homogeneous_classification
+#print axioms A081097.IntegerMin.literal_seq5_integer_minimum
+#print axioms A081097.IntegerMin.literal_seq13_integer_minimum

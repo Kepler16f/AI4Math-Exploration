@@ -11,4 +11,4 @@ This repository documents AI-assisted mathematical exploration. Published entrie
 - [贡献与发布规范](CONTRIBUTING.md)：核验、复现与发布流程。
 - [项目贡献者](CONTRIBUTORS.md)：项目署名与分工。
 
-目前仅有仓库结构与模板，尚未发布数学成果。
+首项已发布成果：[OEIS A081097：双重取整数列的全参数递推分类](results/number-theory/oeis-a081097/README.md)。
