@@ -1,0 +1,116 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype,booktabs,longtable,graphicx,enumitem,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\sig}[1]{\ensuremath{\{#1\}}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Lfour}{\(L_4\)}
+\newcommand{\Lfive}{\(L_5\)}
+\newcommand{\Pfive}{\(P_5\)}
+\newcommand{\Ifive}{\(I_5\)}
+\setlist{itemsep=.27em,topsep=.45em}
+\setlist[itemize]{label=\(\bullet\)}
+\hypersetup{pdftitle={Balanced contact degrees in polyomino tilings of rectangles},pdfauthor={Tianze Hu}}
+\title{\textbf{Balanced contact degrees in polyomino tilings of rectangles}\\[4pt]
+\large Friedman's November 2019 table and effective decision bounds}
+\author{Tianze Hu}
+\date{December 2026 \quad--\quad Reproducible manuscript}
+\begin{document}
+\ifdefined\PaperExplicitMaps\pdfmapfile{+cm.map}\pdfmapfile{+symbols.map}\fi
+\maketitle
+\begin{abstract}
+In a rectangular tiling by congruent grid polyominoes, the contact degree of a tile is the number of distinct tiles it meets along a unit side. A tiling is balanced for a set \(S\) when exactly the degrees in \(S\) occur and all occur equally often. We determine all 28 question marks in the finite-rectangle tables of Erich Friedman's November 2019 Math Magic problem: four are feasible, with minimum dimensions \(12\times12\), \(16\times19\), \(14\times20\), and \(10\times18\) for the respective shape--signature pairs specified below, and 24 are infeasible. We also resolve the two additional cases listed in Math Magic Problem~32, including an exact three-dimension classification, and give complete decision methods for all signatures on rectangular prototiles and for all polyominoes when the mean signature degree is at most three. Reductions using local configurations, planar contact graphs, and finite-state weighted languages delimit further decidable instances. The computational proofs come with replayable exact searches and proof traces. Lean verifies the positive witnesses and selected discrete and arithmetic components; the remaining semantic reductions and externally checked exclusions are identified explicitly. An unrestricted decision procedure for arbitrary single rectifiable polyominoes and all signatures is not claimed.
+\end{abstract}
+
+\section{Problem, conventions, and scope}
+Friedman~\cite{friedman} asked which balanced contact signatures can occur when a rectangle is tiled by a fixed polyomino, and for the smallest realization. His web tables credit George Sicherman and Joe DeVincentis. The later open-problem list singles out five questions for the L tetromino~\cite{friedman32}, including two that were not question marks in the original finite tables. Neither finite list is a classification for arbitrary polyominoes; the infinite-strip addendum is a different problem.
+
+A board of dimensions \(w,h\) is \(\{0,\ldots,w-1\}\times\{0,\ldots,h-1\}\subset\Z^2\). A polyomino is a finite nonempty side-connected set of cells. A placement is a translate of a signed axis permutation of the prototile; thus reflections are allowed. Placements partition the board. Two distinct placements are adjacent if some cells have Manhattan distance one. Their pair is counted once, independent of how many unit sides they share. In particular a common corner never contributes. Throughout, minimum refers to area and dimensions are unordered up to rotation. The trivial degree-zero case is stated separately where applicable.
+
+For \(a=|P|\), a balanced tiling with \(q=|S|\) and positive multiplicity \(m\) for each prescribed degree has \(N=qm\) tiles, \(wh=a q m\), and \(2E=m\sum_{d\in S}d\), where \(E\) is the number of adjacent pairs. These equalities and the bound \(d<N\) are used for arithmetic screening. Write \(L_n=\{(0,j):0\le j<n-1\}\cup\{(1,0)\}\) for \(n=4,5\), \(P_5=\{(0,0),(1,0),(0,1),(1,1),(0,2)\}\), and \(I_n\) for the length-\(n\) straight bar.
+
+\section{The finite-rectangle table}
+\begin{theorem}\label{thm:table}
+The 28 question-mark entries in Friedman's original finite-rectangle tables have the answers in Table~\ref{tab:main}. Each positive entry has the stated minimum area. For \(L_4,\sig{4,6}\) and \(P_5,\sig{3,5}\) the stated minimum dimensions are unique up to rotation, not necessarily the tiling itself.
+\end{theorem}
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lp{.70\linewidth}@{}}
+\toprule
+Prototile & Feasible signatures and minimum dimensions\\
+\midrule
+\(L_4\) & \(\sig{4,5}:12\times12;\quad\sig{4,6}:16\times19\)\\
+\(L_5\) & \(\sig{4,5}:14\times20\)\\
+\(P_5\) & \(\sig{3,5}:10\times18\)\\
+\(I_5\) & none of the question-mark entries\\
+\midrule
+Prototile & Infeasible question-mark signatures\\
+\midrule
+\(L_4\) & \(\sig{4},\sig{2,5},\sig{2,6},\sig{3,6},\sig{3,7},\sig{4,7},\sig{3,8},\sig{4,8},\sig{3,9},\sig{4,9}\)\\
+\(L_5\) & \(\sig{3},\sig{4},\sig{2,4},\sig{3,4},\sig{2,5},\sig{3,5},\sig{3,6},\sig{4,6},\sig{3,7},\sig{4,7},\sig{3,8}\)\\
+\(P_5\) & \(\sig{3,4},\sig{3,6}\)\\
+\(I_5\) & \(\sig{3,4}\)\\
+\bottomrule
+\end{tabular}
+\caption{Complete resolution of the entries printed with question marks in the finite-rectangle tables.}\label{tab:main}
+\end{table}
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[width=.94\linewidth]{figures/minimum-tilings.pdf}
+ \caption{Literal minimum witnesses. Colored regions are tile interiors; dark lines distinguish tiles. The attached cell coordinates specify each placement without reliance on the drawing.}\label{fig:witness}
+\end{figure}
+
+\begin{theorem}\label{thm:32}
+For \(L_4\), the five signatures separately listed in Problem~32 are resolved as follows. The signatures \(\sig{4},\sig{2,5},\sig{3,6},\sig{2,3,5}\) are impossible. For \(\sig{2,3,5,6}\), the complete dimension list is
+\(8\times18,\ 9\times16,\ 12\times12\), each with nine copies at each of the four degrees.
+\end{theorem}
+
+\subsection{Search reductions and checks}
+The computations in these theorems reduce infinite families to bounded objects. Three types are used:
+\begin{enumerate}
+ \item \textbf{Corner or strip prefixes.} Retain every tile meeting a designated corner square or full-width prefix. Every such placement occurs among the finitely many orientations and translations that can meet the core. A genuine tiling retains a disjoint core cover and hence follows some branch of an exhaustive search.
+ \item \textbf{All-length frontiers.} At a fixed width, retain the occupied frontier, the identities of active tiles, and the number of distinct contacts already counted for each active tile. Finished degrees are checked before forgetting tiles. An accepting frontier corresponds to a board ending along a full row boundary, with no protruding tile; exact all-length exclusions use exhaustion of reachable states or a verified integer transition potential. A height limit alone is not an exclusion.
+ \item \textbf{Finite boards.} Full-board enumerators impose exact cover and the degree quotas. In the Boolean encoding, each translated orientation has a placement variable. For a selected tile, an ordered halo cell counts its owner only if that owner has not occurred at an earlier halo cell. The degree is the sum of these indicators. Full-board exclusions can be replayed with strict reverse unit propagation (RUP) checking~\cite{cruzfilipe}; an empty clause is required. The separately justified map from a tiling to a satisfying assignment is needed.
+\end{enumerate}
+For prefix searches, if \(d\) neighbors are already known and \(r\) halo cells in the board are still unfilled, the final degree lies in
+\[
+ [\,d+\lceil r/a\rceil,\ d+r\,].
+\]
+For stronger pruning, compute masks of halo cells supplied by all fitting placements of a possible new neighbor. A real completion partitions the open halo into these masks. The exact subset-partition test can ignore conflicts outside the halo without weakening its validity as a necessary test. If the tile has coordinate span at most \(s\), a core side of \(k\) cells needs \(s+1\) additional cells to contain the halos, or \(2s+1\) to retain entire hypothetical new placements meeting those halos. A known physical wall is never replaced by a larger virtual one. Relaxed local positives are not whole-board witnesses.
+
+\input{cases.tex}
+
+\section{Beyond the question marks}
+\input{special.tex}
+
+\section{Uniform all-size partial results}
+\input{core-main.tex}
+\input{general-main.tex}
+
+\section{Formal and computational verification boundaries}
+\input{trust.tex}
+
+\section*{Availability and disclosure}
+The accompanying archive contains this \LaTeX{} source, literal coordinate data, Lean sources and build logs, and the exact replay bundles, with a file manifest. No claim of journal review or of absolute priority is made. GPT-6.2 Astra via ChatGPT was used in developing and checking the work, generating code, and assisting with the manuscript. The model is not listed as an author.
+
+\begin{thebibliography}{9}
+\bibitem{friedman} E. Friedman, \emph{Problem of the Month (November 2019)}, Math Magic, \url{https://erich-friedman.github.io/mathmagic/1119.html}.
+\bibitem{friedman32} E. Friedman, \emph{Unsolved Problems from Math Magic}, problem~32, \url{https://erich-friedman.github.io/mathmagic/unsolved.html}.
+\bibitem{cibulis} A. Cibulis and A. Liu, Packing rectangles with the L and P pentominoes, \emph{Math Horizons} \textbf{9}(2) (2001), 30--31, \href{https://doi.org/10.1080/10724117.2001.12021862}{doi:10.1080/10724117.2001.12021862}.
+\bibitem{kornpak} M. Korn and I. Pak, Tilings of rectangles with T-tetrominoes, \emph{Theoret. Comput. Sci.} \textbf{319} (2004), 3--27, \url{https://www.math.ucla.edu/~pak/papers/ttet11.pdf}.
+\bibitem{yang} J. Yang, Rectangular tileability and complementary tileability are undecidable, \emph{European J. Combin.} \textbf{41} (2014), 20--34, \href{https://arxiv.org/abs/1212.3380}{arXiv:1212.3380}.
+\bibitem{chazottes} J.-R. Chazottes, J.-M. Gambaudo, M. Hochman, and E. Ugalde, On the finite-dimensional marginals of shift-invariant measures, \emph{Ergodic Theory Dynam. Systems} \textbf{32} (2012), 1485--1500, \href{https://arxiv.org/abs/1011.2442}{arXiv:1011.2442}.
+\bibitem{cruzfilipe} L. Cruz-Filipe, M. J. H. Heule, W. A. Hunt, Jr., M. Kaufmann, and P. Schneider-Kamp, Efficient certified RAT verification, in \emph{Automated Deduction---CADE 26}, 2017, 220--236, \href{https://arxiv.org/abs/1612.02353}{arXiv:1612.02353}.
+\end{thebibliography}
+\end{document}

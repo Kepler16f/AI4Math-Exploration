@@ -1,0 +1,48 @@
+\subsection{Planar contact graphs and a geometric cutoff}\label{sec:core}
+
+\begin{theorem}\label{thm:meanthree}
+Let \(P\) have area \(a\) and maximum bounding-box side \(D\). Set \(M=\lfloor4D^2/a\rfloor-2\) and \(\gamma=3+(1+2M)^{-1}\). In every rectangular tiling by \(P\),
+\[
+ E\ge \left(\frac32+\frac1{2(1+2M)}\right)N
+       -\left(\frac34+\frac1{4(1+2M)}\right)(w+h).
+\]
+Consequently a balanced signature of mean \(\mu<\gamma\) has
+\[
+ \min(w,h)\le \left\lfloor\frac{4a}{\gamma-\mu}\right\rfloor .
+\]
+In particular mean at most three is uniformly decidable for every prototile, with exact minimum area when feasible.
+\end{theorem}
+\begin{proof}
+First, every component of the contact graph after deleting one tile has a wall tile. Otherwise the union of the component is in a bounded component of the grid complement of the deleted tile. A complement component of a single tile is strictly inside both bounding intervals of that tile: from a cell reaching any extremal coordinate a straight outward ray escapes. No congruent tile can fit in the smaller box. This gives the claimed path-to-wall property even after an arbitrary single deletion.
+
+Draw the cell-center grid and contract a spanning tree within each tile. Bounded face walks then have lengths at most four; the outer walk has length at most \(2(w+h)-4\). Delete empty inside loops, innermost first, without increasing face lengths. A loop lifts to a tree path and an unused internal edge of one tile, so the preceding bounded-complement fact forbids another tile inside. We are left with a loopless plane multigraph having one edge per shared unit side.
+
+Consider a bounded disk between two parallel arcs between vertices \(u,v\). Let \(m\) count strict interior vertices and let \(e\) count distinct adjacent pairs in the disk other than \(uv\). Every strict interior vertex, after deletion of any other vertex, can reach a surviving endpoint in the disk; a path to the wall meets an endpoint before leaving the disk. We claim \(e\ge3m/2\). If the disk has no proper subdigon, Euler and bounded face length give \(e\ge2m-1\), sufficient for \(m\ge2\). The case \(m=1\) uses both endpoint adjacencies from the deletion property. In the general case, remove the strict interior of a proper subdigon and retain one of its sides (the parent side if shared). No face-walk length increases: the empty digon is removed by replacing one edge in the neighboring walk with one edge. A path avoiding a deleted vertex projects by replacing a passage through the child by the retained edge or dropping a same-endpoint return. Thus both the child and the quotient retain the deletion property. Induct on the arc count. The strict-interior counts add. The distinct-pair counts also add because only the child boundary pair can appear in both pieces, and is explicitly excluded from the child count.
+
+For each repeated pair, retain the bounded disk bounded by its two outermost arcs, containing its other arcs. Boundaries of these \emph{profiles} from different pairs meet in at most one vertex, so their strict interiors are disjoint or nested by Jordan separation. Collapse the maximal profiles and keep one arc for each endpoint pair. Their strict interiors are disjoint and their endpoints survive. This leaves a connected simple core of \(N_0,E_0\), with
+\[
+ E_0\ge2N_0-(w+h)
+\]
+by the face-walk bounds and Euler. Each profile lifts to two contact edges joined by the two endpoint tile-tree paths. Its strict interior tiles lie inside the bounding box of the pair, at most \(2D\) by \(2D\), including the two endpoint tiles. Thus it removes at most \(M\) tiles. Distinct maximal profiles charge distinct surviving simple edges. The disjoint-interior accounting therefore gives
+\[
+ N-N_0\le ME_0,\qquad E\ge E_0+\tfrac32(N-N_0).
+\]
+The first inequality and the core lower bound imply \((1+2M)E_0\ge2N-(w+h)\). In the second use \(N_0\le(E_0+w+h)/2\) to obtain the asserted inequality. Substituting \(2E=\mu N\) and \(N=wh/a\) proves the width bound; the fixed-width method of Lemma~\ref{lem:general-strip} proves its decision consequence.
+\end{proof}
+
+\begin{corollary}
+For any prototile, if \(\max S\le4\) and at least one \(d\in S\) is strictly below four, feasibility and minimum area are computable. For such a \(d\), a sufficient short-width bound is
+\[
+ 2a|S|\max\{M,2/(4-d)\}.
+\]
+\end{corollary}
+\begin{proof}
+In the core, \(\sum_v(4-d_{\rm core}(v))\le2(w+h)\). This is a shared nonnegative budget: each original degree-\(d\) core vertex contributes at least \(4-d\), and each nonempty maximal profile adds at least two to the degree lost at its surviving endpoints. The latter follows by choosing an interior vertex and using the exit property after deleting one endpoint at a time. A profile accounts for at most \(M\) additional degree-\(d\) tiles. Thus the total degree-\(d\) count is at most \(\max\{M,2/(4-d)\}(w+h)\). Substitute \(wh=a|S|m\).
+\end{proof}
+
+The same construction gives exact stronger bounds when all shape-specific profile fillings have a better edge ratio. For example, if every nonempty profile has at least \(2m\) distinct pairs other than its endpoint edge, then \(E\ge2N-(w+h)\) and every signature of mean \(<4\) is decidable. This case includes shapes with perimeter at most \(2(u+v)+6\), where \(u,v\) are the bounding-box dimensions: a touching pair cannot enclose a fully tiled pocket. Indeed if a pocket of box \(x,y\) fits an entire copy, the inner and outer perimeters give \(2p-2c\ge4(x+y)+8\) for \(c\ge1\) shared unit sides. This forces \(x+y=u+v\); each fitting copy would span both pocket directions, so there can be at most one. But a single copy in such a pocket would be an interior degree-two tile, whose halo would force \(p\ge2(u+v)+8\) by examining its three-tile union, a contradiction.
+
+For every shape through area 15, the exact degree-two halo census yields no interior degree-two tile. A profile can contain at most two whole copies in this range: a filled pocket of \(m\) copies satisfies
+\(\lceil2\sqrt{(m+2)a}\rceil+\lceil2\sqrt{ma}\rceil\le2a+1\), by summing the outside and inside grid isoperimetric bounds and using \(p\le2a+2\); \(m=3\) violates the inequality for \(1\le a\le15\). Interior degree one is impossible by the one-tile deletion argument. Hence a filled profile contributes at least \(3m-\binom m2\ge2m\) contacts, so the same mean-below-four algorithm applies. This use of the finite census does not extrapolate to area 16.
+
+The supplementary \emph{lens profile} linear program retains the exact interior degree histogram and both endpoint loads of every feasible two-copy pocket of the specified shape. Each core vertex records its retained degree and the loads of its incident profiles. Normalize by \(m\), impose equal final degree counts, match loads to profile frequencies, and include the two core Euler inequalities. The objective is \((w+h)/m\). A strictly positive rational dual lower bound yields a finite width bound. A zero optimum is only a failure to certify a negative, not a tiling.

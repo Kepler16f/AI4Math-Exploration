@@ -1,0 +1,322 @@
+
+\subsection{Additional shape-independent bounds}\label{sec:general}
+
+Let \(P\subset \mathbb Z^2\) be a nonempty finite edge-connected set, let
+\(A=|P|\), and allow all dihedral copies. The contact graph has the tiles
+as vertices and one edge for each unordered pair sharing at least one
+unit side. A nonempty signature \(S\) is realized with multiplicity
+\(m\) if exactly \(m>0\) vertices have each degree in \(S\) and no other
+degree occurs. In particular, a \(w\times h\) realization has
+\(wh=Am|S|\). The decision statements below are uniform in an explicit
+description of \(P\) and \(S\); no ordinary tiling witness is needed
+for these particular statements.
+
+\subsubsection{A finite repertoire of signatures}
+
+\begin{lemma}\label{lem:general-leaf}
+Every degree-one tile contains an entire side of the board. A balanced
+signature containing \(1\) has multiplicity exactly two.
+\end{lemma}
+\begin{proof}
+Let \(T\) have sole neighbor \(U\). If \(T\) spans neither dimension,
+at each extremum of its bounding box not on a board wall, an outward
+cell across a unit side must be in \(U\). At an extremum on a board
+wall, the row or column along that wall has a cell of \(T\), but
+is not full of \(T\), since that would span the other dimension.
+A transition along the wall from such a cell of \(T\) to an unoccupied
+one puts a cell of \(U\) on that wall. Thus the box of \(U\) contains
+the box of \(T\) and strictly extends it in both dimensions, contrary
+to congruence.
+
+Therefore \(T\) spans one dimension, say vertically. The cells outside \(T\)
+are edge-connected: the connected contact graph stays connected after
+deletion of a leaf, and each remaining tile is connected. If the
+complement met both the left and the right wall, a path between those
+walls would cross a top--bottom path in \(T\). Disjoint paths of this
+kind cannot occur in the rectangular grid, by putting the two grid
+paths in the rectangle and closing the top--bottom path around one of
+its sides. Hence \(T\) contains one entire vertical side. In a board of
+width or height one the contact graph is a path, and the assertion is
+immediate. Two disjoint full-side tiles must use opposite sides, so
+there are at most two leaves. Multiplicity one would require \(N\)
+distinct positive degrees in an \(N\)-vertex graph, impossible. Thus
+\(m=2\).
+\end{proof}
+
+\begin{theorem}\label{thm:general-alphabet}
+A realizable signature is either \(\{0\}\), or is a subset of
+\(\{1,\ldots,13\}\) of cardinality at most eight. If it contains
+\(1\), its maximum is at most nine and every realization has at most
+sixteen tiles.
+\end{theorem}
+\begin{proof}
+The contact graph is connected and simple. It is planar by contracting
+each connected tile in the cell graph and then simplifying. Degree
+zero is possible only with one tile. Put \(s=|S|\) and let
+\(i_j=\mathbf 1_{\{j\in S\}}\) for \(j=1,2\). Delete the
+degree-one and degree-two vertices. If at least three vertices remain,
+the planar edge bound gives
+\[
+ \frac m2\sum_{d\in S}d
+ \le 3m(s-i_1-i_2)-6 +m(i_1+2i_2),
+ \qquad
+ \sum_{d\in S}d +4i_1+2i_2 \le 6s-\frac{12}{m}.
+\]
+When fewer than three vertices remain and some degree at least three
+occurs, \(m\le2\) and there were at most six vertices to begin with.
+Otherwise \(S\subseteq\{1,2\}\). These exceptions satisfy the claims.
+
+With \(1\notin S\), the available weights \(d+2\mathbf 1_{\{d=2\}}\),
+in increasing order, are \(3,4,4,5,6,\ldots\). Let \(b_j\) be the
+sum of the \(j\) smallest entries, with \(b_0=0\). Already \(b_9=56>54\),
+and each successive entry exceeds six, so \(s\le8\).
+If the maximum degree \(D\) is at least three, then
+\(D\le6s-1-b_{s-1}\); for \(s=1,\dots,8\) these bounds are
+\(5,8,10,12,13,13,12,10\).
+With \(1\in S\), Lemma~\ref{lem:general-leaf} gives \(m=2\).
+The weight of 1 is five; \(5+b_8=51>6\cdot9-6\) and the subsequent
+increments again exceed six. For \(s\ge2\) with a maximum degree
+\(D\ge3\) we have \(D\le6s-11-b_{s-2}\), whose maximum for \(s\le8\)
+is nine. The case \(s=1\) here has \(D=1\).
+\end{proof}
+
+\subsubsection{Fixed width}
+
+\begin{lemma}\label{lem:general-strip}
+For any \(P\), \(S\), and positive integer width \(w\), the set of
+heights admitting a balanced \(P\)-tiling with signature \(S\)
+is effectively ultimately periodic. In particular, its emptiness
+and its least element when nonempty are decidable.
+\end{lemma}
+\begin{proof}
+A cell label consists of a normalized oriented shape and a coordinate
+within it. It specifies the placement of the cell's tile uniquely
+when the cell position is known. A bounded-window test checks that
+all cells of that specified placement carry the same placement and
+that it has no cell outside the board. A chosen anchor in each
+oriented shape counts the placement once. At each anchor a bounded
+window determines the owning placement of every side-halo cell and
+thus the exact degree, excluding the board exterior. These are
+finite tests using a fixed exterior sentinel. Strip rows of width
+\(w\) therefore form a finite-alphabet automaton, keeping enough
+previous rows to run the tests. Add fixed sentinel rows at the top
+and bottom and sentinel columns at the sides. Label each transition
+by one height/count vector: its height component counts newly read
+physical rows, and its other components count newly tested anchors
+of each degree. Transitions reject disallowed degrees. Sentinel
+padding contributes no height.
+
+The resulting set of attained vectors is effectively semilinear.
+For instance, convert the automaton to a regular expression;
+union and concatenation give union and Minkowski sum. For the star
+of a finite union of linear sets \(u_i+\sum_j\mathbb N v_{ij}\),
+choose which components are used at least once. For each such choice
+\(I\), the attainable sums form the linear set with base
+\(\sum_{i\in I} u_i\) and generators \(u_i,v_{ij}\) for \(i\in I\).
+This includes the empty choice. Intersection with the equations
+that all \(S\)-counts are equal and positive and projection to the
+height coordinate are effective in Presburger arithmetic. A
+one-dimensional semilinear set is ultimately periodic.
+\end{proof}
+
+\begin{lemma}\label{lem:general-boundary-count}
+If in every tiling under consideration each degree-\(d\) tile uses at
+least \(b>0\) exterior unit edges, then every balanced realization
+with \(d\in S\) has
+\[
+ \min(w,h)\le \frac{4A|S|}{b}.
+\]
+\end{lemma}
+\begin{proof}
+Exterior unit edges are attributed to at most one tile, hence
+\(bm\le 2(w+h)\). Substitute \(Am|S|=wh\) and use
+\(w+h\le2\max(w,h)\).
+\end{proof}
+
+\subsubsection{Two uniform decision classes}
+
+\begin{theorem}\label{thm:general-rectangles}
+For every rectangular prototile, all balanced signatures and their
+minimum areas are computable. If the prototile has dimensions
+\(L\times l\), \(L\ge l\), every realization has short side at most
+\(4L|S|\).
+\end{theorem}
+\begin{proof}
+We first show that some tile has at most three neighbors. Rotate the
+board so that a corner tile \(T\) is \(L\) cells wide and \(l\) cells
+high, with its bottom and left sides on the boundary. Whenever the
+right side of \(T\) is not on the boundary, its bottom cell contact
+belongs to a tile starting at the bottom wall and of height at least
+\(l\); that tile is the only neighbor on the right. Every tile
+touching the top of \(T\) starts at the height of that top; otherwise
+it overlaps \(T\). The first such tile along the top starts at the
+left wall. If there are at most two above \(T\), it has at most three
+neighbors. If there are at least three, the first two above \(T\)
+must both have horizontal length \(l<L\): a tile of length \(L\)
+in either of those positions would cover all the remaining top of
+\(T\). These two tiles are aligned and have equal height \(L\).
+The leftmost of them has just \(T\) below, just the second along its
+whole right side, no neighbor on the left, and at most one above
+because its length-\(l\) top starts at the left wall and every tile
+has width at least \(l\).
+
+An interior rectangular tile has at least four neighbors: a tile
+across one side cannot also meet another side of the interior tile
+along positive-length intervals. More explicitly, contact along a
+horizontal side requires overlap of the horizontal interiors and
+disjoint vertical interiors, whereas contact along a vertical side
+has the opposite conditions; contact on both opposing sides is
+also impossible for intervals. Every occurrence of the minimum
+degree, shown to be at most three, therefore meets a wall. Any
+nonempty contact with a wall uses an entire side of its tile, at
+least \(l\) edges. Apply Lemma~\ref{lem:general-boundary-count} with
+\(A=Ll\), \(b=l\), then Lemma~\ref{lem:general-strip} for each
+remaining width. The repertoire in Theorem~\ref{thm:general-alphabet}
+makes this a finite classification algorithm over all \(S\).
+\end{proof}
+
+\begin{theorem}\label{thm:general-axis-convex}
+Suppose the cells of \(P\) in every occupied column form an interval
+(or the same holds with rows instead). Then every interior tile has
+degree different from two. For every \(S\ni2\), feasibility and its
+minimum area are computable, with short side at most \(4A|S|\).
+\end{theorem}
+\begin{proof}
+Orient the center tile \(T\) as a column-convex shape of box
+\(W\times H\) and suppose two disjoint copies cover its entire
+side-halo. A neighbor is called unswapped if it is obtained from \(T\)
+without exchanging axes, and swapped otherwise. An unswapped neighbor
+is column-convex with box \(W\times H\); a swapped one is row-convex
+with box \(H\times W\). In each central column, the halo cells
+immediately below and above the central cells cannot both be supplied
+by one column-convex neighbor because its interval would contain
+a cell of \(T\). The horizontal analogue applies to row-convex neighbors.
+
+If neither swaps, both must meet every one of the \(W\) columns of \(T\).
+Neither can reach the exterior horizontal halo. If exactly one swaps,
+the swapped neighbor must still meet every column, so \(H\ge W\).
+The unswapped neighbor must meet all \(H\) rows by the horizontal
+argument; its height is \(H\), so it reaches no row outside the central
+box. Only the swapped neighbor could then reach both exterior extreme
+rows, but its height is \(W\le H\).
+
+Finally suppose both neighbors swap. Each row of \(T\) meets both
+row-convex neighbors, in a left and right order. The order cannot
+reverse between consecutive rows: connectedness of each neighbor
+forces its two intervals there to have a common horizontal position,
+and common positions for each interval would witness contradictory
+orders. In each row the left interval lies strictly to the left of
+the leftmost central cell, and the right interval strictly to the right
+of the rightmost one, because they contain the corresponding extreme
+halo cells and cannot overlap \(T\). A gap in \(T\)'s row would leave
+an uncovered halo cell. Hence \(T\) is also row-convex, and both
+neighbors are also column-convex. Applying the vertical and horizontal
+extreme tests now forces each neighbor to meet every row and column
+of \(T\). Its box \(H\times W\) can do so only if \(H=W\)
+and both coordinate projections coincide. This is incompatible with
+the outer halo. Thus no such two-neighbor surround exists.
+
+Consequently any degree-two tile of a finite rectangular tiling
+touches the exterior, and the last assertion follows from
+Lemmas~\ref{lem:general-boundary-count} and~\ref{lem:general-strip}.
+\end{proof}
+
+\subsubsection{Shift-invariant laws and a finite obstruction}
+
+\begin{theorem}\label{thm:general-stationary}
+For every \(P,S\) one can construct a sequence of rational linear
+programs with the following properties.
+\begin{enumerate}
+\item All programs are feasible if and only if there is a
+translation-invariant law on infinite tilings by \(P\), supported
+on degrees in \(S\), with intensity \(1/(A|S|)\) for the anchors of
+each degree in \(S\).
+\item An infeasible program supplies a computable upper bound on
+the short side of every finite balanced realization. In this case
+feasibility and minimum area are decidable.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+For related finite-dimensional marginal methods see~\cite{chazottes}. Use the cell labels of Lemma~\ref{lem:general-strip} on the plane.
+Choose odd \(n\ge3\) large enough that the test at the center is fully
+visible in an \(n\times n\) window. Let \(\mathcal F_n\) be the finite
+set of label patterns in that window which pass all local tests
+whose supports fit. Assign a probability \(p_f\) to every
+\(f\in\mathcal F_n\). Impose equal left/right and top/bottom overlap
+marginals (each offset is one lattice step), and impose expected
+center-anchor indicator \(1/(A|S|)\) for each degree in \(S\).
+
+Restriction of the stated law gives feasible points. Conversely,
+each overlap equality identifies the distributions of any smaller
+subwindow shifted one step within the large window. By repeated
+unit steps it identifies those distributions for any two placements
+of the smaller window. Along growing \(n\), compactness and a
+diagonal subsequence give consistent distributions on every finite
+window. Their extension is shift invariant, and every forbidden
+local event has probability zero, since each is eventually tested.
+The finitely many prescribed center expectations persist in the limit.
+
+For the second assertion, if \(\mathcal F_n=\varnothing\), neither side
+can be at least \(n\) simultaneously. Otherwise minimize a common
+nonnegative error \(\epsilon\) in all overlap equations and expected
+anchor constraints, keeping normalization and nonnegativity exact.
+The minimum \(\epsilon_0>0\) exists by compactness and is rational.
+In a balanced rectangle with \(w,h\ge n\), use the empirical law of
+whole \(n\)-windows. Each overlap marginal changes by at most
+\(1/(w-n+1)\) or \(1/(h-n+1)\) in each coordinate, by telescoping
+the window sum after a one-cell shift. The center-anchor expectation
+differs from the whole-board value by at most the fraction of
+discarded cells, bounded by \((n-1)(1/w+1/h)\). Indeed the whole-board
+average is the convex combination of the retained and discarded
+averages with those relative sizes. Thus, putting \(u=\min(w,h)\),
+\[
+ \epsilon_0\le\frac{2(n-1)}{u-n+1},
+ \qquad
+ u\le n-1+\frac{2(n-1)}{\epsilon_0}.
+\]
+This bound also covers \(u<n\). Use Lemma~\ref{lem:general-strip}
+to conclude.
+\end{proof}
+
+The converse direction of the finite-rectangle test fails. The
+monomino has a stationary law with singleton signature \(\{4\}\),
+but no finite rectangle with that signature. In particular, the
+theorem does not settle unrestricted decidability.
+
+\subsubsection{The ordinary rectangle spectrum is insufficient}
+
+Let \(\mathcal R(P)\) be the set of positive integer pairs \((w,h)\)
+for which \(P\) admits an ordinary rectangular tiling. The theorem
+of Cibulis and Liu~\cite{cibulis}, \emph{Math Horizons} \textbf{9}(2) (2001), 30--31,
+DOI \texttt{10.1080/10724117.2001.12021862}, gives
+\(\mathcal R(L_5)=\mathcal R(P_5)\) for the L and P pentominoes.
+Their common ordinary prime rectangles, under assembly from smaller
+tileable rectangles, are \(2\times5\) and \(7\times15\).
+However, the balanced \(\{3,5\}\) answer is different: the P pentomino
+has a \(10\times18\) witness with 18 tiles of each degree, while the
+L pentomino has no such rectangle at any size. The literal witness
+and all-size negative replay are provided in the accompanying
+materials. The negative uses a false depth-12 virtual corner,
+then separate finite strip-prefix exclusions for each short side
+\(1,\ldots,18\) and exact rejection of all residual boards compatible
+with the area and tile-count necessities.
+
+This proves that even complete ordinary dimension membership data,
+together with tile area and the requested signature, does not
+determine balanced feasibility or its extended-real minimum.
+It does not exclude reductions that can inspect the prototile
+itself. The distinction is not a small-area phenomenon: for an
+integer \(k>0\), replacing each cell by an aligned \(k\times k\)
+block gives a bijection between \(P\)-tilings and \(kP\)-tilings of
+scaled rectangles. To see surjectivity, remove the actual tiles
+of a \(kP\)-tiling in row-major first-uncovered-cell order. At every
+step the first uncovered cell is at an absolute grid-block origin
+because all earlier tiles are unions of aligned grid blocks.
+It is also the first cell of its tile and therefore the origin
+of one of that tile's \(k\times k\) blocks. So the tile itself
+is aligned. All tiles are aligned by induction, forcing both
+board sides to be multiples of \(k\). Descaling preserves the
+simple contact graph and all minima scale by \(k^2\) when finite.
+
+
+For a given \(P\), one can enumerate all finite balanced witnesses and, in increasing area order, find a minimum whenever a witness exists. This is not a negative decision procedure. Yang's rectangular tileability undecidability result~\cite{yang} concerns an input \emph{set} of prototiles. It supplies no such conclusion here for a single \(P\), especially with the promise that \(P\) tiles an ordinary rectangle. Neither decidability nor undecidability for the unrestricted balanced input is established by the present arguments.

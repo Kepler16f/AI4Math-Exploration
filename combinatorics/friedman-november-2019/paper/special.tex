@@ -1,0 +1,38 @@
+\subsection{Three completely classified shapes}
+The single cell and the square tetromino reduce to the rectangular grid of tiles. Square tiles are forced on their ordinary square grid: the first unfilled cell of the bottom row forces its square, and induction over the row and then over blocks of rows proves alignment. In tile units, the complete list is \(\sig{0}\) on \(1\times1\), \(\sig{1}\) on \(1\times2\), \(\sig{1,2}\) on \(1\times4\), \(\sig{2}\) on \(2\times2\), and \(\sig{2,3}\) on \(2\times4\). For two dimensions at least three, their degree counts are \(4,\ 2(u+v-4),\ (u-2)(v-2)\) for degrees 2, 3, 4, respectively, and cannot all be equal.
+
+A rectangle tiled by T tetrominoes has both dimensions divisible by four (Walkup's theorem), and the local cut and majority-block structure of Korn and Pak~\cite{kornpak} constrains each tile. Enumerating the resulting four orientations/positions for a majority \(2\times2\) block shows that interior degrees are 4 or 5, a one-wall tile has degree 3 or 4, and each corner tile has degree 2. The four corners belong to different tiles. Balance forces four tiles of each occurring degree, and area at most 64. Exact cover on \(4\times4,4\times8,4\times12,4\times16,8\times8\) gives the following four possible signatures and their respective dimensions (the $4\times16$ board has no balanced cover)
+\[
+ \sig{2}:4\times4,\quad
+ \sig{2,3}:4\times8,\quad
+ \sig{2,3,4}:4\times12,\quad
+ \sig{2,3,4,5}:8\times8.
+\]
+These positive signatures already appeared in Friedman's table; completeness and minimum proofs are additional.
+
+For the ordinary domino the complete positive-degree classification and minimum areas are in Table~\ref{tab:domino}; \(\sig{0}\) is the one-tile exception. Briefly, the degree of a domino is six minus its exterior unit edges and minus the number of neighbors that share two sides with it. A direct local check gives the boundary and corner conditions used by the exact finite reductions. For example, when both sides are at least four, an occurrence of degree at most two is a degree-two corner tile. This gives a finite area budget for the wide boards containing degree two. Exact strip replays handle narrow cases, and a separate perimeter bound for the possible high-degree remainder reduces the wider \(\sig{3,4,6}\) instances to 22 explicit boards. They fail even the relaxed allowance of degrees 3, 4, 6 with at least one tile of degree 6, as checked by strict RUP. The negative part of the list does not follow from the minimum searches alone.
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+Signature & Minimum area & Signature & Minimum area\\
+\midrule
+\(\sig{1}\)&4&\(\sig{1,2}\)&8\\
+\(\sig{2}\)&6&\(\sig{2,3}\)&8\\
+\(\sig{2,4}\)&16&\(\sig{2,3,4}\)&12\\
+\(\sig{2,3,4,5}\)&24&\(\sig{3,4}\)&24\\
+\(\sig{3,5}\)&36&\(\sig{3,4,5}\)&24\\
+\(\sig{3,4,5,6}\)&56&\(\sig{3,5,6}\)&120\\
+\bottomrule
+\end{tabular}
+\caption{All positive-degree balanced domino signatures.}\label{tab:domino}
+\end{table}
+
+\subsection{Selected additional exact results}
+These results concern signatures that are not question marks of Table~\ref{tab:main}.
+\begin{itemize}
+ \item \(L_4,\sig{3,4,5,6}\), already pictured by Friedman, has minimum area 64 on \(8\times8\), with four copies of each degree.
+ \item The bent tromino admits \(\sig{3,5,6}\) with minimum area 180 on \(12\times15\). The literal witness has 20 tiles of each degree, and 78 smaller whole boards have checked RUP exclusions. Its signatures \(\sig{3,5,7}\) and \(\sig{3,5,6,7}\) are impossible.
+ \item The straight tromino realizes \(\sig{3,4,5,7}\) on \(7\times168\), with 98 tiles of each degree. This is minimal at width seven, not asserted minimal over all widths. It cannot realize \(\sig{3,4,6}\), \(\sig{3,4,6,7}\), \(\sig{3,4,6,8}\), \(\sig{3,4,6,7,8}\), \(\sig{3,4,5,8}\), or \(\sig{3,4,5,7,8}\). The wide-board wall computations use exact finite-state bounds and the narrow computations prove all-height absence, rather than truncating the height.
+\end{itemize}
+Detailed catalogs for 32 minima on the domino and two trominoes are supplied as data. Only the domino is asserted completely classified here among those three shapes.
