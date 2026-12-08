@@ -1,0 +1,28 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'MathMagicLiteral.exact_cover' depends on axioms: [propext, Quot.sound]
+'MathMagicLiteral.on_board' depends on axioms: [propext, Quot.sound]
+'MathMagicLiteral.neighborIDs_exact' depends on axioms: [propext, Quot.sound]
+'MathMagicLiteral.neighborIDs_nodup' depends on axioms: [propext, Quot.sound]
+'Friedman2019.degree_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Friedman2019.checked_placement' depends on axioms: [propext, Quot.sound]
+'Friedman2019.checked_degree' depends on axioms: [propext, Quot.sound]
+'Friedman2019.literal_sound' depends on axioms: [propext, Quot.sound]
+'Friedman2019.L4_45.checked' depends on axioms: [propext]
+'Friedman2019.L4_45.checked_moves' does not depend on any axioms
+'Friedman2019.L4_45.exists_tiling' depends on axioms: [propext, Quot.sound]
+'Friedman2019.L4_46.checked' depends on axioms: [propext]
+'Friedman2019.L4_46.checked_moves' does not depend on any axioms
+'Friedman2019.L4_46.exists_tiling' depends on axioms: [propext, Quot.sound]
+'Friedman2019.P5_35.checked' depends on axioms: [propext]
+'Friedman2019.P5_35.checked_moves' does not depend on any axioms
+'Friedman2019.P5_35.exists_tiling' depends on axioms: [propext, Quot.sound]
+'Friedman2019.L5_45.checked' depends on axioms: [propext]
+'Friedman2019.L5_45.checked_moves' does not depend on any axioms
+'Friedman2019.L5_45.exists_tiling' depends on axioms: [propext, Quot.sound]
+'Friedman2019.NegativeControls.diagonal_not_adjacent' does not depend on any axioms
+'Friedman2019.NegativeControls.two_unit_edges_not_two_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Friedman2019.NegativeControls.shifted_copy_rejected' does not depend on any axioms
+'Friedman2019.NegativeControls.corrupt_ownership_rejected' depends on axioms: [propext]
+'Friedman2019.NegativeControls.wrong_multiplicity_rejected' depends on axioms: [propext]
