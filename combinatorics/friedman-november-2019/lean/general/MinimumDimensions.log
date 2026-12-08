@@ -1,0 +1,4 @@
+'FriedmanPaper.L4_small_count' does not depend on any axioms
+'FriedmanPaper.L5_small_count' does not depend on any axioms
+'FriedmanPaper.L4_complete_arithmetic' depends on axioms: [propext, Quot.sound]
+'FriedmanPaper.L5_complete_arithmetic' depends on axioms: [propext, Quot.sound]

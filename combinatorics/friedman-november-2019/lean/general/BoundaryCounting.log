@@ -1,0 +1,4 @@
+'FriedmanBalance.partition_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FriedmanBalance.balanced_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FriedmanBalance.boundary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FriedmanBalance.boundary_width' depends on axioms: [propext, Classical.choice, Quot.sound]
