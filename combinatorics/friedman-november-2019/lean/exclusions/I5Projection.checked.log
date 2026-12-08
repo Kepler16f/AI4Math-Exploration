@@ -1,0 +1,2 @@
+'FriedmanI5.projected_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FriedmanI5.no_I5_34_of_finite_check' depends on axioms: [propext, Classical.choice, Quot.sound]

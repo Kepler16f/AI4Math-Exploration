@@ -1,0 +1,6 @@
+Lean 4.19.0, direct single-thread replay, exit 0.
+'FriedmanL5.future_neighbor_listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FriedmanL5.mask_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FriedmanL5.mask_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FriedmanL5.masks_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FriedmanL5.future_masks_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
