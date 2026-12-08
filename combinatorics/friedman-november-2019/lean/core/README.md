@@ -17,7 +17,7 @@ lake build
 
 With an already built cache at the pinned revision, set `LEAN_PATH`
 to its packages' `.lake/build/lib/lean` directories (colon-separated)
-and run `./check-with-cache.sh`. That target accepts a path to the
+and run `bash ./check-with-cache.sh`. That target accepts a path to the
 Lean 4.19.0 executable in variable `LEAN`. It writes only an isolated
 temporary build directory and prints the axiom dependencies. No
 native code, enumerator, SAT proof, or custom trusted axiom is used.
