@@ -1,0 +1,131 @@
+% !TeX program = xelatex
+% Compile twice with XeLaTeX. Requires Noto Serif CJK SC and Latin Modern.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,includeheadfoot]{geometry}
+\usepackage{fontspec}
+\setmainfont[ItalicFont={Noto Serif CJK SC}]{Noto Serif CJK SC}
+\newfontfamily\latinfont{Latin Modern Roman}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1.2pt
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor,tikz}
+\usepackage[unicode,colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black,pdftitle={叶子邻域与独立支配数：WOWII 第 432b 题}]{hyperref}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\proofname}{证明}
+\renewcommand{\figurename}{图}
+\linespread{1.17}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\definecolor{inkblue}{HTML}{264760}
+\newtheoremstyle{zhplain}{8pt}{8pt}{\normalfont}{}{\bfseries}{．}{0.42em}{}
+\theoremstyle{zhplain}
+\newtheorem{theorem}{定理}
+\newtheorem{proposition}[theorem]{命题}
+\newcommand{\chibip}{\chi_{\mathrm{bip}}}
+\newcommand{\I}{\mathcal{I}}
+
+\begin{document}
+\begin{center}
+{\small\color{inkblue}\bfseries 图论研究札记}\par
+\vspace{4pt}
+{\LARGE\bfseries 叶子邻域与独立支配数}\par
+\vspace{4pt}
+{\large WOWII 第 432b 题的证明与等号刻画}\par
+\vspace{7pt}
+\end{center}
+
+\begin{quote}\small
+\textbf{摘要．}
+本文证明 {\latinfont\emph{Written on the Wall II}} 第 432b 题的独立支配数上界。为每个支撑点选一条相邻的叶边，所得匹配同时控制独立支配数的上下界；二分图中的距离奇偶差则化为二分部大小之差。本文分别刻画两类图的等号情形，并给出按支撑点分解独立支配数的精确公式。全部结论均由组合论证得到。
+
+\smallskip
+\noindent\textbf{关键词：} 独立支配数；叶子；支撑点；二分图；等号条件
+\end{quote}
+
+\section{题目与记号}
+
+设 $G=(V,E)$ 为有限连通简单图，$n=|V|\ge3$。记 $P$ 为所有度为 $1$ 的顶点（叶子），$S=N_G(P)$ 为叶子的开邻域，称 $S$ 中的顶点为支撑点。写 $s=|S|$。独立支配集是既独立又支配全图的顶点集，其中集合内的顶点视为已被支配；其最小大小记为 $i(G)$。
+
+对 $v\in V$，令 $e(v)$ 与 $o(v)$ 分别为到 $v$ 的距离为偶数和奇数的顶点个数，偶数一项包含距自身为 $0$ 的 $v$。令 $\chibip(G)$ 在二分图上为 $1$，其余情形为 $0$。
+
+\begin{theorem}\label{thm:main}
+在上述条件下，
+\begin{equation}\label{eq:main}
+   i(G)\le n-s+\chibip(G)\min_{v\in V}\bigl(e(v)-o(v)\bigr).
+\end{equation}
+\end{theorem}
+
+目录第 432b 题的原假设是 $n>3$ \cite{wow}；定理 \ref{thm:main} 亦覆盖 $n=3$。不能再纳入 $K_2$：这时 $P=S=V$，距离奇偶差为零，式 \eqref{eq:main} 右端为零，但 $i(K_2)=1$。
+
+\section{全阶证明}
+
+\begin{proof}[定理 \ref{thm:main} 的证明]
+连通性与 $n\ge3$ 保证两片叶子不能相邻，故 $P\cap S=\varnothing$。对每个 $x\in S$ 任选一片邻接叶子 $\ell_x$。因叶子的邻点唯一，这些边 $x\ell_x$ 两两不交。任意支配集必须在每条所选叶边中取至少一个端点；任意独立集在每条叶边中至多含一个端点。极大独立集总是支配集，因此
+\begin{equation}\label{eq:matching}
+    s\le i(G)\le n-s.
+\end{equation}
+当 $G$ 非二分时，式 \eqref{eq:main} 即为右边的不等式。
+
+若 $G$ 是二分图，设二分部为 $A,B$，其中 $a=|A|\le |B|=b$。在连通二分图中，两顶点的距离为偶数当且仅当它们属于同一部。因此最小奇偶差是 $a-b$，式 \eqref{eq:main} 的右端等于 $2a-s$。每条所选叶边在 $A$ 中占用一个不同的顶点，故 $s\le a$。又 $A$ 自身是独立支配集，因为 $B$ 中的每个顶点都有邻点在 $A$ 中。于是
+\[
+   s\le i(G)\le a\le 2a-s ,
+\]
+得所求。
+\end{proof}
+
+\section{等号条件}
+
+\textbf{二分图．}
+沿用较小二分部的大小 $a$。在 $i(G)\le a\le 2a-s$ 中，第一项与末项相等必推出 $s=a$。反之，若 $s=a$，则 $s\le i(G)\le a$ 强迫取等。故二分图中取等当且仅当 $|N_G(P)|$ 等于较小二分部的大小。
+
+\medskip
+\textbf{非二分图．}
+取等当且仅当 $G$ 可由某个连通非二分图 $H$ 的每个顶点各接一片新叶子得到。为证必要性，设 $U=V\setminus S$。若 $U$ 中有边，则包含 $P$ 的任何极大独立集都不能包含整个 $U$；又因其不含 $S$，其大小严格小于 $|U|=n-s$。极大独立集是支配集，故不取等。
+
+现设 $U$ 独立。若某个 $x\in S$ 在 $U$ 中至少有两个邻点，则
+\[
+   \{x\}\cup\bigl(U\setminus N_G(x)\bigr)
+\]
+是一个比 $U$ 小的独立支配集：从 $U$ 删去的点由 $x$ 支配；任意其他支撑点仍由自己未被删去的叶子支配。因此取等时，每个支撑点在 $U$ 中恰有一个邻点，且该邻点是它的唯一叶子。由于 $U$ 独立而 $G$ 连通，$U$ 的每个点都与某个支撑点相邻，故 $U=P$。取 $H=G[S]$，删去叶子保持剩余图连通，也不改变奇圈的存在性，所需构造成立。反之，该构造满足 $s=n-s$，由 \eqref{eq:matching} 立即取等。
+
+\section{按支撑点分解的精确公式}
+
+\begin{proposition}\label{prop:decompose}
+令 $R=V\setminus(P\cup S)$，令 $\I(G[S])$ 为 $G[S]$ 的所有独立子集（含空集）。则
+\begin{equation}\label{eq:decomposition}
+  i(G)=\min_{J\in\I(G[S])}
+      \left\{|J|+|P\setminus N_G(J)|+
+           i\bigl(G[R\setminus N_G(J)]\bigr)\right\},
+\end{equation}
+其中空图的独立支配数约定为零。
+\end{proposition}
+
+\begin{proof}
+固定独立支配集 $D$ 与 $S$ 的交集 $J$。叶子的唯一邻点是其支撑点，故叶子属于 $D$ 当且仅当该支撑点不在 $J$ 中，从而 $D\cap P=P\setminus N_G(J)$。$R$ 中与 $J$ 相邻的点已被支配并被独立性排除；其余 $R$ 顶点与 $J$ 及任何叶子均不相邻，只能由 $D\cap R$ 在诱导子图 $G[R\setminus N_G(J)]$ 内支配。
+
+反之，任取 $J\in\I(G[S])$，将 $J$、$P\setminus N_G(J)$ 和该诱导子图的一个独立支配集取并。三部分之间没有边；未选中的支撑点由自己的叶子支配，其他顶点均按上述规则被支配。取各 $J$ 的最小值即得 \eqref{eq:decomposition}。
+\end{proof}
+
+\par\noindent\begin{minipage}[c]{.23\linewidth}
+\centering
+\begin{tikzpicture}[
+  v/.style={circle,draw=inkblue,line width=.7pt,minimum size=5.6pt,inner sep=0pt},
+  s/.style={v,fill=inkblue},
+  every path/.style={line width=.62pt,draw=inkblue},x=7mm,y=4.15mm]
+\draw (0,0)--(1.4,2)--(2.8,0)--cycle;
+\draw (0,0)--(-.8,-.85) (2.8,0)--(3.6,-.85) (1.4,2)--(1.4,3.1);
+\foreach \x/\y in {0/0,2.8/0,1.4/2} \node[s] at (\x,\y) {};
+\foreach \x/\y in {-.8/-.85,3.6/-.85,1.4/3.1} \node[v,fill=white] at (\x,\y) {};
+\end{tikzpicture}
+\end{minipage}\hfill\begin{minipage}[c]{.73\linewidth}
+\small\textbf{非二分取等例．} 给三角形的每个顶点各接一片叶子。实心点为支撑点；$i(G)=3=n-s$。
+\end{minipage}\par\medskip
+
+\begin{thebibliography}{9}\small
+\bibitem{wow}
+{\latinfont University of Houston-Downtown, \emph{Written on the Wall II: Conjectures of Graffiti.pc}}，
+第 432b 题，2010 年 12 月 8 日。
+\href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{在线目录}及\href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json}{目录原始数据}（条目标识 \texttt{432b}）。
+\end{thebibliography}
+\end{document}

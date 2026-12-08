@@ -1,0 +1,47 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+$ lean -o HallCover392.olean HallCover392.lean
+
+$ lean -o DemandCore392.olean DemandCore392.lean
+
+$ lean -o Demand392.olean Demand392.lean
+
+$ lean -o Wow392d.olean Wow392d.lean
+'Wow392d.conjecture392d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392d.conjecture392d_strengthened' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ lean -o Induced392.olean Induced392.lean
+'Wow392d.conjecture392d_induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ lean -o FamilyDefs392f.olean FamilyDefs392f.lean
+
+$ lean -o Family392f.olean Family392f.lean
+
+$ lean -o FamilyMatch392f.olean FamilyMatch392f.lean
+
+$ lean -o Leafless392f.olean Leafless392f.lean
+'Wow392f.min_degree_three_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.leafless_maximal_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.leafless_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.leafless_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ lean -o Counter392f.olean Counter392f.lean
+
+$ lean -o CounterAxioms392f.olean CounterAxioms392f.lean
+'Wow392f.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.domination_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.gamma2_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.global_matching_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.local_matching_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.correction_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.counterexample392f' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ lean -o FamilyInvariants392f.olean FamilyInvariants392f.lean
+
+$ lean -o FamilyCounter392f.olean FamilyCounter392f.lean
+'Wow392f.Family.family_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.Family.family_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.Family.counterexample31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392f.Family.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+All thirteen source modules compiled (exit 0).

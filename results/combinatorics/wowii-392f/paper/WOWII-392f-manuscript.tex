@@ -1,0 +1,186 @@
+% !TeX program = xelatex
+% Compile twice with XeLaTeX. Requires Noto Serif CJK SC and Latin Modern.
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=23mm,vmargin=19mm,includeheadfoot]{geometry}
+\usepackage{fontspec}
+\setmainfont[ItalicFont={Noto Serif CJK SC}]{Noto Serif CJK SC}
+\newfontfamily\latinfont{Latin Modern Roman}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1.2pt
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor,tikz}
+\definecolor{inkblue}{HTML}{264760}
+\usepackage[unicode,colorlinks=true,allcolors=inkblue,pdftitle={二重支配与二度顶点邻域：WOWII 第 392f 题}]{hyperref}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\proofname}{证明}
+\linespread{1.14}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\newtheoremstyle{zhplain}{7pt}{7pt}{\normalfont}{}{\bfseries}{．}{0.42em}{}
+\theoremstyle{zhplain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newcommand{\sat}{\operatorname{sat}}
+\newcommand{\gtwo}{\gamma_2}
+
+\begin{document}
+\begin{center}
+{\small\color{inkblue}\bfseries 图论研究札记}\par
+\vspace{4pt}
+{\LARGE\bfseries 二重支配与二度顶点邻域}\par
+\vspace{4pt}
+{\large WOWII 第 392f 题的反例族与无叶子情形}\par
+\vspace{6pt}
+\end{center}
+
+\begin{quote}\small
+\textbf{摘要．}
+{\latinfont\emph{Written on the Wall II}} 第 392f 题在有叶子时不成立。本文构造一族反例，给出其中一个 $31$ 顶点图的完整参数，并证明违例差值无界。另一方面，原不等式对无叶子图成立；最小度恰为 $2$ 时，可用更小的极大匹配修正项。反例与上界均由组合证明得到。
+\end{quote}
+
+\section{原题与结论}
+
+设 $G=(V,E)$ 为有限连通简单图，$|V|>2$。令 $N_G(X)$ 为集合 $X$ 的开邻域的并，即至少与 $X$ 中一顶点相邻的顶点集；$N(v)$ 简记 $N_G(\{v\})$。记 $A$ 为最小度顶点集，$A_2$ 为度恰为 $2$ 的顶点集，置
+\[
+  B=N_G(A_2),\qquad U=\{v\in V:|N(v)\cap N_G(A)|=1\}.
+\]
+$\mu(F)$ 表示图 $F$ 的最大匹配边数；$\gtwo(G)$ 表示最小二重支配集的大小，即每个未选顶点至少有两个不同的已选邻点。UHD 目录第 392f 题 \cite{wow} 猜测
+\begin{equation}\label{eq:conj}
+   \gtwo(G)\le \mu(G)+\mu(G[B])+|U|.
+\end{equation}
+
+\begin{theorem}\label{thm:counter}
+对每个整数 $k\ge3$，存在 $9k+4$ 个顶点的连通图 $G_k$，满足
+\[
+ |U|=2,\qquad \mu(G_k[B])=0,\qquad \mu(G_k)=4k+2,\qquad
+ \gtwo(G_k)=5k+2.
+\]
+因此式 \eqref{eq:conj} 的左端比右端大 $k-2$。特别地，$G_3$ 有 $31$ 个顶点，且左右两端分别为 $17$ 和 $16$。
+\end{theorem}
+
+\section{反例的构造与参数}
+
+令 $H$ 为将 $K_{3,3}$ 的一条边 $ab$ 替换为四边路径 $a-x-h-y-b$ 所得的九顶点图。原二分部为 $\{a,\ell_1,\ell_2\}$、$\{b,r_1,r_2\}$；记 $L=\{\ell_1,\ell_2\}$、$R=\{r_1,r_2\}$。除删除 $ab$ 外，原完全二分图的边全部保留。
+
+\begin{center}
+\begin{tikzpicture}[x=11mm,y=7.2mm,
+  dot/.style={circle,draw=inkblue,line width=.7pt,minimum size=5.6pt,inner sep=0pt,fill=white},
+  every path/.style={line width=.64pt,draw=inkblue},
+  every label/.append style={font=\small}]
+\node[dot,label=left:$a$] (a) at (0,2) {};
+\node[dot,label=above:$x$] (x) at (1,2.5) {};
+\node[dot,label=above:$h$] (h) at (2,2.5) {};
+\node[dot,label=above:$y$] (y) at (3,2.5) {};
+\node[dot,label=right:$b$] (b) at (4,2) {};
+\node[dot,label=left:$\ell_1$] (l1) at (0,.9) {};
+\node[dot,label=left:$\ell_2$] (l2) at (0,0) {};
+\node[dot,label=right:$r_1$] (r1) at (4,.9) {};
+\node[dot,label=right:$r_2$] (r2) at (4,0) {};
+\draw (a)--(x)--(h)--(y)--(b);
+\draw (a)--(r1) (a)--(r2) (b)--(l1) (b)--(l2);
+\draw (l1)--(r1) (l1)--(r2) (l2)--(r1) (l2)--(r2);
+\end{tikzpicture}
+\par\smallskip{\small 图 1．九顶点块 $H$。边的交叉不代表顶点；各副本只有 $h$ 与外部相连。}
+\end{center}
+
+取 $k$ 个 $H$ 的不交副本；另取互不相邻的两个顶点 $s,t$，各接一片私有叶子，并使 $s,t$ 均与每个副本的 $h$ 相邻。所得图 $G_k$ 连通，且有 $9k+4$ 个顶点。
+
+图中仅两片私有叶子度为 $1$，所以 $N_G(A)=\{s,t\}$。每个 $h$ 与 $s,t$ 都相邻；只有两片叶子恰有一个 $N_G(A)$ 邻点，故 $|U|=2$。仅各副本的 $x,y$ 度为 $2$，因此 $B$ 是各副本的 $\{a,b,h\}$ 的并，为独立集。
+
+每个 $H$ 有一个四边匹配 $\{ax,hy,b\ell_1,\ell_2r_1\}$，且九个顶点不允许第五条匹配边。全图匹配至多有两边碰到 $s,t$，不碰它们的边只能在各副本内。反过来，将两条私有叶边与各块的四边匹配并用，故 $\mu(G_k)=4k+2$。
+
+\newpage
+\section{二重支配数的精确计算}
+
+\begin{lemma}\label{lem:local}
+即使免除 $H$ 中顶点 $h$ 的支配要求，只要求其他未选顶点各有两个已选邻点，仍至少要选五个顶点。
+\end{lemma}
+
+\begin{proof}
+假设只选至多四个顶点。构造关于交换两侧对称，因此只需分析只选 $a,b$ 之一时选 $a$ 的情形。
+
+\textbf{若 $h$ 未选，}则 $x,y$ 必须选，因为它们分别只有邻点 $\{a,h\}$、$\{b,h\}$。余下至多两个名额。
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item 若 $a,b$ 都选，则 $L,R$ 中各点都至多有一个已选邻点。
+\item 若只选 $a$，为了使 $b$ 有两个已选邻点，还须选一个 $L$ 中顶点。此时另一个 $L$ 顶点没有已选邻点。
+\item 若 $a,b$ 都未选，为支配它们须在 $L,R$ 各选一点。此时 $L$ 中余下的顶点仅有一个已选邻点。
+\end{itemize}
+
+\textbf{若 $h$ 已选，}则 $\{a,x\}$、$\{b,y\}$ 各至少要选一点；除 $h$ 外至多三个名额。
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item 若 $a,b$ 都未选，则 $x,y$ 必须选。为支配 $a,b$ 还需在 $L,R$ 各选一点，超出名额。
+\item 若只选 $a$，则须选 $y$，并从 $L$ 选一点来支配 $b$。这使 $L$ 中另一个顶点没有已选邻点。
+\item 若 $a,b$ 都选，则至多再选一点。若该点在 $L$ 中，$L$ 中另一未选点仅有 $b$ 这一已选邻点；若在 $R$ 中则对称。若不选 $L\cup R$ 中的点，两侧都不能满足要求。
+\end{itemize}
+每种情形均矛盾。
+\end{proof}
+
+在 $G_k$ 中，每块只有 $h$ 能从外部获得邻点。引理 \ref{lem:local} 因而可逐块使用，且两片叶子必须入选，得 $\gtwo(G_k)\ge5k+2$。反过来，选两片叶子，并从每块选 $\{a,b,\ell_1,\ell_2,h\}$，即可二重支配全图：$x,y$ 都有两个已选路径邻点，$R$ 中各点有 $a$ 和两个 $L$ 中的已选邻点，$s,t$ 各有自己的叶子及所选的 $h$ 作邻点。故 $\gtwo(G_k)=5k+2$，定理 \ref{thm:counter} 得证。不主张 $31$ 为最小反例阶数。
+
+\section{无叶子图：原界成立}
+
+\textbf{最小度至少为 $3$．}
+取全图最大割。翻转任一点不能增加割边数，故每点至少有两个割边邻点。由割边组成的二分图的最小顶点覆盖可二重支配原图，再由 König 定理得 $\gtwo(G)\le\mu(G)$。这是 Rautenbach 与 Volkmann \cite{rv} 的匹配上界在二重支配情形的结论。
+
+\begin{theorem}\label{thm:deg2}
+若 $\delta(G)=2$，则对 $G[B]$ 的任一极大匹配 $M$（边数不必最大），记其端点集为 $X$，令
+\[
+ U_M=\{v\in U\setminus X:\text{$v$ 唯一的 $B$ 邻点不在 $X$ 中}\},
+\]
+则 $\gtwo(G)\le\mu(G)+|M|+|U_M|$。特别地，定义 $\sat(F)$ 为图 $F$ 的最小极大匹配边数，则
+\[
+            \gtwo(G)\le\mu(G)+\sat(G[B])+|U|.
+\]
+\end{theorem}
+
+\begin{proof}
+选入 $S=X\cup U_M$，置 $F=G-S$、$B'=B\setminus S$。由极大性，$B'$ 独立。在 $F$ 中把 $B'$ 固定在割的第一侧，将其邻点固定在第二侧，在其余点的自由选择中取割边最多的方案；记只保留割边所得二分图为 $J$。
+
+下面每个剩余顶点的已选邻点与 $J$ 邻点合计至少两个。第一侧固定点的全部剩余边均跨割；第二侧固定点至少有一个剩余 $B$ 邻点，不可能仅有一个原 $B$ 邻点，否则早已进入 $U_M$。其至少两个原 $B$ 邻点均已选或在割的对侧。自由的原二度点的两个原邻点都在 $B$；它既无 $B'$ 邻点，二者便都已选。其余自由点原度至少为 $3$，最大性使至少一半剩余边跨割（向上取整），加上已选邻点即足够。
+
+由 König 定理，$J$ 的最小顶点覆盖 $C$ 有 $|C|=\mu(J)\le\mu(F)$，而 $S\cup C$ 二重支配 $G$。将 $M$ 与 $F$ 的最大匹配并用，有 $|M|+\mu(F)\le\mu(G)$。因而 $|S|+|C|\le2|M|+|U_M|+\mu(F)\le\mu(G)+|M|+|U_M|$，得所求。
+\end{proof}
+
+\newpage
+\section{有叶子情形的标记图表述}
+
+令 $H$ 是至少有两个顶点的有限连通图，$W$ 是包含其全部叶子的非空标记集。只要求 $W$ 以外的未选顶点各有两个已选邻点，记所需最少点数为 $g(H,W)$；令 $B_H$ 为所有\emph{未标记二度点}的邻域并。原式在所有有叶子图上成立，当且仅当任意这样的 $(H,W)$ 都满足
+\begin{equation}\label{eq:marked}
+          g(H,W)\le \mu(H)+\mu(H[B_H]).
+\end{equation}
+引理 \ref{lem:local} 已给出标记图反例：令 $W=\{h\}$，则 $g(H,W)=5$，而 $\mu(H)=4$、$\mu(H[B_H])=0$。
+
+\textbf{从标记图到有叶子图．}
+给定有叶子图 $G$，设 $P$ 为叶子集，$S=N_G(P)$，取 $H'=G-(P\cup S)$。在 $H'$ 中标记所有有 $S$ 邻点的顶点。每个分量至少有一个标记点；所有在 $H'$ 中成为叶子的顶点也都已标记，因为未标记点的度与原图相同。单点分量不需选点。对其余分量使用式 \eqref{eq:marked}；各分量内计入的二度点也是原图的二度点，故选点总数至多 $\mu(H')+\mu(G[B])$。额外选入 $P\cup S$ 和 $H'$ 中恰有一个 $S$ 邻点的顶点；其他标记点已有两个 $S$ 邻点。每个支撑点可匹配一片不同的叶子，且不碰 $S$ 的匹配边均在 $H'$，故 $\mu(G)=|S|+\mu(H')$。最后，叶子及额外选入的单邻点都属于 $U$，得式 \eqref{eq:conj}。
+
+\textbf{从标记图反例到有叶子图反例．}
+若式 \eqref{eq:marked} 不成立，取三个该标记图的不交副本，新增互不相邻的两个支撑点，使二者都接到各副本的所有标记点，并各接两片私有叶子。原标记点现在度至少为 $3$，未标记点度不变，故 $B$ 由各副本的 $B_H$ 组成，且无跨副本的 $B$ 边。全图有四片叶子，恰为 $U$；同样由私有叶边得 $\mu(G)=3\mu(H)+2$。任何二重支配集必须选四片叶子和每块至少 $g(H,W)$ 个点，于是
+\[
+ \gtwo(G)-\bigl(\mu(G)+\mu(G[B])+|U|\bigr)
+ \ \ge\ 3\bigl(g(H,W)-\mu(H)-\mu(H[B_H])\bigr)-2\ \ge\ 1.
+\]
+对引理 \ref{lem:local} 的特定标记图，每个支撑点只接一片叶子就已足够，给出了定理 \ref{thm:counter} 的较小图。
+
+\section{公开记录及一个区分性例子}
+
+目录 \cite{wow} 给出题面。{\latinfont Formal Conjectures} 第 9281 号合并请求 \cite{pr} 收录了陈述、有限阶核验与最小度至少 $3$ 的已知情形；公开的 {\latinfont c5-k4} 扫描记录 \cite{c5} 仅核验了样例 $C_5[K_4]$。这些材料不构成原题的全阶证明或其反例。本札记的反例和无叶子证明均不依赖有限枚举。
+
+删掉原界的 $|U|$ 项，即使在无叶子图上也不成立：将 $K_{3,3}$ 的一条边细分一次，记新增点为 $z$。仅 $z$ 度为 $2$，其两邻点不相邻，故 $\mu(G[B])=0$；原六点仍能完美匹配，故 $\mu(G)=3$。一个原二分部加 $z$ 是四点二重支配集。若只取三个点且不选 $z$，则须选它的两个邻点，剩一名额不足以补足两侧；若选 $z$，一个未选的原非端点迫使其余两点同时落到另一原二分部，这又使该部第三点的已选邻点不足。因此 $\gtwo(G)=4$。此图有 $|U|=4$，不是原题反例。
+
+\begin{thebibliography}{9}\small
+\setlength{\itemsep}{1pt}
+\bibitem{wow}
+{\latinfont University of Houston-Downtown. \emph{Written on the Wall II: Conjectures of Graffiti.pc}.}
+\href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{题库目录}及\href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json}{原始数据}，第 392f 题。
+\bibitem{rv}
+{\latinfont D.~Rautenbach and L.~Volkmann. New bounds on the $k$-domination number and the $k$-tuple domination number. \emph{Applied Mathematics Letters} \textbf{20} (2007), 98--102.}
+\href{https://doi.org/10.1016/j.aml.2006.03.006}{DOI}。
+\bibitem{pr}
+{\latinfont Formal Conjectures.}
+\href{https://github.com/google-deepmind/formal-conjectures/pull/9281}{合并请求第 9281 号}，含对最小度至少为 $3$ 情形的讨论。
+\bibitem{c5}
+{\latinfont Kuberwastaken, \emph{c5-k4}.}
+\href{https://github.com/Kuberwastaken/c5-k4/blob/9e7dd41d30613000d51fe5be49225c5a176442e5/results/open_sweep/batch3.jsonl#L33}{样例扫描记录，第 392f 项}。
+\end{thebibliography}
+\end{document}

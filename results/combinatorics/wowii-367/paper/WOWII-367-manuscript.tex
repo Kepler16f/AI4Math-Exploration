@@ -1,0 +1,187 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,includeheadfoot]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif CJK SC}
+\newfontfamily\latinfont{Latin Modern Roman}
+\setmonofont{Latin Modern Mono}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1.2pt
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,tikz,xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor=blue!48!black,citecolor=blue!48!black,urlcolor=blue!48!black,pdftitle={树的全支配数与度数众数：Graffiti.pc 第 367 号猜想}]{hyperref}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\proofname}{证明}
+\renewcommand{\figurename}{图}
+\renewcommand{\arraystretch}{1.14}
+\linespread{1.22}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\newtheoremstyle{zhplain}{7pt}{7pt}{\normalfont}{}{\bfseries}{．}{0.42em}{}
+\theoremstyle{zhplain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newcommand{\dd}{\operatorname{dd}}
+\newcommand{\gt}{\gamma_{\!t}}
+\newcommand{\pp}[1]{\left\lfloor #1\right\rfloor}
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries 树的全支配数与度数众数\par}
+\vspace{5pt}
+{\large Graffiti.pc 第 367 号猜想的证明与反例分类\par}
+\vspace{8pt}
+{\small 论文草稿 \quad·\quad 2026 年 12 月 7 日\par}
+\end{center}
+
+\vspace{2pt}
+\begin{quote}\small
+\textbf{摘要．}
+设 $T$ 为树，$\gt(T)$ 为其全支配数，$\dd(T)$ 为出现的不同度数的个数。Graffiti.pc 第 367 号猜想断言，当度数 $2$ 最常见时，$\gt(T)\ge \frac43\dd(T)$。本文区分两种解释：若度数 $2$ 是唯一众数，则不等式成立，且系数 $4/3$ 最优；若允许度数 $2$ 与其他度数并列，则不等式不成立，全部反例恰为四顶点路径和 $20$ 棵十二顶点非同构树。证明的关键是一个保留全支配集大小奇偶性的边计数引理，其等号条件也给出了所有十二顶点反例的结构。全部结论均不依赖计算机枚举。
+
+\smallskip
+\noindent\textbf{关键词：} 树；全支配数；度数众数；极值图论
+\end{quote}
+
+\section{问题与主要结果}
+
+对一棵至少有三个顶点的树 $T$，记 $n=|V(T)|$，$n_i=|\{v\in V(T):\deg_T(v)=i\}|$，并记 $\ell=n_1$、$\dd(T)=|\{i:n_i>0\}|$。集合 $D\subseteq V(T)$ 是\textbf{全支配集}，如果每个顶点（包括 $D$ 中的顶点）都有一个邻点在 $D$ 中。全支配集的最小大小记为 $\gt(T)$。用 $P_k$ 表示 $k$ 顶点路径。
+
+DeLaViña、Larson、Pepper 和 Waller 在文献 \cite[猜想 6]{dlpw} 中提出：如果树中最常见的度数为 $2$，则 $\gt(T)\ge 4\dd(T)/3$。这是休斯敦大学市中心分校所维护的 {\latinfont\emph{Written on the Wall II}} 中的第 367 题 \cite{wow}。题面未说明如何处理并列；本文分别处理唯一众数和允许并列的解释。
+
+\begin{theorem}\label{thm:strict}
+若度数 $2$ 是树 $T$ 的唯一众数，则
+\[
+   \gt(T)\ \ge\ \frac43\dd(T).
+\]
+常数 $4/3$ 不能提高。
+\end{theorem}
+
+\begin{theorem}\label{thm:weak}
+若只要求度数 $2$ 是树 $T$ 的一个众数，则在同构意义下，满足
+$\gt(T)<4\dd(T)/3$ 的树恰有 $21$ 棵：$P_4$，以及第 \ref{sec:class} 节构造的 $20$ 棵十二顶点树。
+\end{theorem}
+
+\section{保留奇偶性的全支配下界}
+
+\begin{lemma}\label{lem:count}
+设 $D$ 是树 $T$ 的全支配集，$t=|D|$，$p$ 是诱导子图 $T[D]$ 的连通分量数。则
+\begin{equation}\label{eq:count}
+ n-\ell+2 \ \le\ t+2p \ \le\ t+2\pp{t/2} \ =\ 2t-(t\bmod 2).
+\end{equation}
+\end{lemma}
+\begin{proof}
+因 $D$ 中的每个顶点也须被全支配，$T[D]$ 没有孤立点，故 $p\le \pp{t/2}$。令 $U=V(T)\setminus D$、$a=|U|$，并记 $A$ 为两端分别在 $U$ 与 $D$ 中的边数，$B$ 为 $T[U]$ 的边数。每个 $U$ 中的顶点至少有一个 $D$ 中的邻点，故 $A\ge a$。另一方面，$T[D]$ 是有 $t-p$ 条边的森林，从树的总边数得到
+\[
+ A+B=a+p-1,\qquad B\le p-1.
+\]
+于是
+\[
+ \sum_{u\in U}(\deg_T(u)-1)=A+2B-a=p-1+B\le 2p-2.
+\]
+左端的每个非叶子顶点至少贡献 $1$，每片叶子贡献 $0$。因此 $U$ 中至多有 $2p-2$ 个非叶子，而 $D$ 中至多有 $t$ 个非叶子。两部分相加即得 \eqref{eq:count}。
+\end{proof}
+
+舍去奇偶项后，\eqref{eq:count} 给出 Chellali 与 Haynes 的下界 $\gt(T)\ge(n-\ell+2)/2$ \cite{ch}。当 $t$ 为奇数时，保留奇偶项将允许的非叶子个数再减少一个；这恰是排除严格众数情形中 $t=5$ 的关键。
+
+度数和公式给出
+\begin{equation}\label{eq:leaves}
+ n_1=2+\sum_{i\ge 3}(i-2)n_i .
+\end{equation}
+因此，对每个 $i\ge3$ 都有 $n_1>n_i$。所以度数 $2$ 是唯一众数等价于 $n_2>n_1$；度数 $2$ 是一个众数等价于 $n_2\ge n_1$。以下在这两种假设下均令 $r=\dd(T)-2$，即出现的、至少为 $3$ 的不同度数的个数。若 $b=\sum_{i\ge3}n_i$，则
+\begin{equation}\label{eq:deg}
+ \ell\ge 2+\frac{r(r+1)}2,\qquad b\ge r,\qquad n-\ell=n_2+b.
+\end{equation}
+第一式源于 \eqref{eq:leaves}：$r$ 个不同的正整数 $i-2$ 的和至少是 $1+\cdots+r$。
+
+\section{唯一众数及最优常数}
+
+\begin{proof}[定理 \ref{thm:strict} 的证明]
+取最小全支配集，令 $t=\gt(T)$。由 $n_2\ge\ell+1$ 和 \eqref{eq:deg}，
+\begin{equation}\label{eq:strict}
+ n-\ell\ \ge\ 3+\frac{r(r+3)}2 .
+\end{equation}
+结合 \eqref{eq:count} 得 $t\ge (r^2+3r+10)/4$。当 $r\ge3$ 时，此下界与目标 $4(r+2)/3$ 之差为 $(3r^2-7r-2)/12\ge0$。当 $r=0,1$ 时，取整数后分别得到 $t\ge3,4$，已足够。若 $r=2$，粗下界只给出 $t\ge5$，但 $t=5$ 时，\eqref{eq:count} 给出 $n-\ell\le 7$，而 \eqref{eq:strict} 给出 $n-\ell\ge8$。故此时 $t\ge6$，证明了不等式。
+
+为证最优性，在七顶点路径 $x_1x_2\cdots x_7$ 的 $x_2$ 处加一片叶子。该树的度数频数为 $(n_1,n_2,n_3)=(3,4,1)$，而 $\{x_2,x_3,x_5,x_6\}$ 是全支配集。因此 $\gt(T)=4=(4/3)\dd(T)$。
+\end{proof}
+
+\section{允许并列时的反例}\label{sec:class}
+
+\subsection{反例的阶数与度数分布}
+
+此时由 $n_2\ge\ell$ 及 \eqref{eq:deg} 可得
+\begin{equation}\label{eq:weak}
+ n-\ell\ \ge\ 2+\frac{r(r+3)}2.
+\end{equation}
+把 \eqref{eq:weak} 代入 \eqref{eq:count} 得 $t\ge (r^2+3r+8)/4$。当 $r\ge4$ 时，该界至少为 $4(r+2)/3$，因为两者之差为 $(3r^2-7r-8)/12>0$。余下四种情况见下表；第三列把第二列的 $t$ 代入 \eqref{eq:count}，第四列来自 \eqref{eq:weak}。
+
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$r$ & 反例允许的最大 $t$ & $n-\ell$ 的上界 & $n-\ell$ 的下界\\
+\midrule
+$0$ & $2$ & $2$ & $2$\\
+$1$ & $3$ & $3$ & $4$\\
+$2$ & $5$ & $7$ & $7$\\
+$3$ & $6$ & $10$ & $11$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+$r=1,3$ 不可能产生反例。$r=0$ 时，$T$ 是恰有两个非叶子的路径，即 $P_4$，其全支配数为 $2<8/3$。$r=2$ 时，必须有 $t=5$ 及 $n-\ell=7$，并且 \eqref{eq:deg} 和 \eqref{eq:weak} 的下界同时取等：$\ell=5$，$n_2=5$，$b=2$。两个分支顶点的度数必须互异，且由 \eqref{eq:leaves} 知两个超额 $(i-2)$ 的和为 $3$，所以它们的度数分别为 $3$ 和 $4$。因此反例只能是十二顶点树，且度数频数为 $(5,5,1,1)$。
+
+\subsection{由等号条件确定非叶子诱导树}
+
+取上述十二顶点反例的一个最小全支配集 $D$。由于 \eqref{eq:count} 中的两个不等式均取等，$p=2$，而且 $D$ 的五个顶点都是非叶子。$T[D]$ 的两个连通分量没有孤立点，故必为 $P_2$ 和 $P_3$。补集 $U$ 中恰有两个非叶子，记其集合为 $C$。引理 \ref{lem:count} 的证明中，等号迫使 $B=p-1=1$、$A=a$，并迫使 $C$ 中每个顶点的度数恰为 $2$。每个 $U$ 中的顶点于是恰有一个 $D$ 中的邻点。$U$ 内唯一的边连接 $C$ 的两个顶点；它们在 $D$ 中的邻点必须处于不同的连通分量，否则原树有环。
+
+因此，删去所有叶子后，剩下的七顶点诱导树由 $P_2$ 与 $P_3$ 通过 $C$ 的两个相邻顶点连接而成。若连接落在 $P_3$ 的端点，则得到 $P_7$；若落在 $P_3$ 的中点，则得到臂长（按边数）为 $1,1,4$ 的三臂树。图 \ref{fig:cores} 标出了两种类型的 $C$；路径型另一种位置由镜像得到。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=7.5mm,y=7.5mm, every path/.style={line width=.6pt},
+  v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=5.5pt},
+  c/.style={v,fill=black}]
+\draw (0,0)--(6,0);
+\foreach \i in {0,1,4,5,6} \node[v] at (\i,0) {};
+\foreach \i in {2,3} \node[c] at (\i,0) {};
+\node[below=7pt] at (3,0) {\small 路径型};
+\begin{scope}[xshift=68mm]
+\draw (-.70,.64)--(0,0)--(4,0);
+\draw (0,0)--(-.70,-.64);
+\foreach \i in {0,3,4} \node[v] at (\i,0) {};
+\foreach \i in {1,2} \node[c] at (\i,0) {};
+\node[v] at (-.70,.64) {}; \node[v] at (-.70,-.64) {};
+\node[below=7pt] at (2,0) {\small 三臂型};
+\end{scope}
+\end{tikzpicture}
+\caption{十二顶点反例的两种非叶子诱导树；实心点是 $C$。}\label{fig:cores}
+\end{figure}
+
+\clearpage
+\subsection{计数与反向验证}
+
+给定其中任一种七顶点诱导树及允许的 $C$，从 $C$ 外的顶点中挑选两个，分别指定其在原树中的度数为 $3$ 和 $4$，其余顶点指定为度数 $2$。在三臂型中，中心必须得到 $3$ 或 $4$。给每个顶点补接恰好满足指定度数的叶子。这共补接五片叶子，且没有叶子接在 $C$ 上。反过来，该构造必给出反例：取 $D$ 为七个非叶子中不在 $C$ 的五个顶点，则 $T[D]$ 的两块为 $P_2$ 和 $P_3$，$C$ 和所有新叶子也都有 $D$ 中的邻点。于是 $\gt(T)\le5<16/3$，且由 \eqref{eq:count} 可知 $\gt(T)=5$。
+
+\begin{itemize}
+\item \textbf{路径型。} 沿路径编号 $1,\dots,7$。$C$ 只能取 $\{3,4\}$ 或 $\{4,5\}$，因为删去它后剩下的路径块大小必须为 $2,3$。对每一种 $C$，度数 $3,4$ 的有序放置有 $5\cdot4=20$ 种；两种 $C$ 皆允许的放置有 $4\cdot3=12$ 种。同构只可能来自路径反转，而反转不可能同时固定两个各自有不同指定度数的顶点。因此非同构树共有 $(20+20-12)/2=14$ 棵。
+\item \textbf{三臂型。} $C$ 是从中心沿长臂数的第一、第二个顶点。中心的指定度数可为 $3$ 或 $4$；另一种度数的位置在自同构下有三种选择：一条短臂的末端（两个末端等价）、长臂末端，或长臂末端的前一个顶点。故有 $2\cdot3=6$ 棵非同构树。
+\end{itemize}
+
+原树的同构必须诱导其非叶子诱导树的同构；反之，保留指定度数的诱导树同构可以延伸到所有叶子。因此上述计数既不漏也不重，共得 $14+6=20$ 棵十二顶点反例。一个简单例子是在七顶点路径的两端分别接两片和三片叶子。此时 $\{x_1,x_2,x_3,x_6,x_7\}$ 是一个五顶点全支配集。这完成了定理 \ref{thm:weak} 的证明。\hfill$\square$
+
+\begin{thebibliography}{9}\small
+\bibitem{dlpw}
+{\latinfont E. DeLaViña, C. E. Larson, R. Pepper, and B. Waller,
+\emph{Graffiti.pc on the total domination number of a tree}, preprint, 2009.}
+第 12 页，猜想 6。
+\href{https://math1um.github.io/Research/r05.pdf\#page=12}{作者存档}。
+\bibitem{wow}
+{\latinfont University of Houston-Downtown, \emph{Written on the Wall II: Conjectures of Graffiti.pc},}
+第 367 题。\href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{在线目录}。
+\bibitem{ch}
+{\latinfont M. Chellali and T. W. Haynes,
+A note on the total domination number of a tree,
+\emph{J. Combin. Math. Combin. Comput.} \textbf{58} (2006), 189--193.}
+\end{thebibliography}
+\end{document}

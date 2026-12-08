@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+$ lean -o HallCover392.olean HallCover392.lean
+
+$ lean -o DemandCore392.olean DemandCore392.lean
+
+$ lean -o Demand392.olean Demand392.lean
+
+$ lean -o Wow392d.olean Wow392d.lean
+'Wow392d.conjecture392d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow392d.conjecture392d_strengthened' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+$ lean -o Induced392.olean Induced392.lean
+'Wow392d.conjecture392d_induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+All five modules compiled (exit 0).

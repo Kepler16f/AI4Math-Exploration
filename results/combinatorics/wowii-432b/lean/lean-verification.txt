@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'WOWII432b.Graph.leaves_nonadjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOWII432b.Graph.nonparity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOWII432b.Graph.support_count_le_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOWII432b.Graph.walk_even_iff_color' depends on axioms: [propext, Quot.sound]
+'WOWII432b.Graph.wowii432b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOWII432b.Graph.conjecture432b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOWII432b.Graph.equality_bipartite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOWII432b.Graph.equality_nonbipartite' depends on axioms: [propext, Classical.choice, Quot.sound]

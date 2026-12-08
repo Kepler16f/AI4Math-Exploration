@@ -1,0 +1,138 @@
+% !TeX program = xelatex
+% Compile twice with XeLaTeX. Requires Noto Serif CJK SC and Latin Modern.
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=22mm,vmargin=18mm,includeheadfoot]{geometry}
+\usepackage{fontspec}
+\setmainfont[ItalicFont={Noto Serif CJK SC}]{Noto Serif CJK SC}
+\newfontfamily\latinfont{Latin Modern Roman}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1.2pt
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor,tikz}
+\definecolor{inkblue}{HTML}{264760}
+\usepackage[unicode,colorlinks=true,allcolors=inkblue,pdftitle={二重支配与极大匹配：WOWII 第 392d 题}]{hyperref}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\proofname}{证明}
+\linespread{1.12}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\newtheoremstyle{zhplain}{7pt}{7pt}{\normalfont}{}{\bfseries}{．}{0.42em}{}
+\theoremstyle{zhplain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newcommand{\sat}{\operatorname{sat}}
+\newcommand{\gtwo}{\gamma_2}
+
+\begin{document}
+\begin{center}
+{\small\color{inkblue}\bfseries 图论研究札记}\par
+\vspace{4pt}
+{\LARGE\bfseries 二重支配与极大匹配}\par
+\vspace{4pt}
+{\large WOWII 第 392d 题的证明及改进}\par
+\vspace{6pt}
+\end{center}
+
+\begin{quote}\small
+\textbf{摘要．}
+本文证明 {\latinfont\emph{Written on the Wall II}} 第 392d 题，并将其中一个最大匹配数改进为最小极大匹配的大小。关键是一个允许不同顶点有不同支配需求的引理：先选定高需求顶点之间的一个极大匹配，再用二分子图的顶点覆盖满足剩余需求。我们给出原界与改进界同时取等的无限图族。
+\end{quote}
+
+\section{记号与主要结果}
+
+设 $G=(V,E)$ 为 $n>2$ 的有限连通简单图。对 $S\subseteq V$，令 $N_G(S)$ 为所有与 $S$ 中某点相邻的顶点；若 $S$ 内有边，$N_G(S)$ 可以和 $S$ 相交。记 $P$ 为度为 $1$ 的顶点集，$A_\delta$ 为最小度顶点集，并设
+\[
+ S=N_G(P),\qquad R=V\setminus N_G(S).
+\]
+$\gtwo(G)$ 为最小二重支配集的大小：每个\emph{未入选}顶点至少有两个入选邻点。对图 $F$，$\mu(F)$ 表示最大匹配的边数，$\sat(F)$ 表示\emph{最小}极大匹配的边数。这里极大是指不能再添边，并不要求边数最大；无边图的两种数均为零。
+
+\begin{theorem}\label{thm:main}
+在上述条件下，
+\begin{equation}\label{eq:main}
+ \gtwo(G)\le |P|+\mu(G)+\sat(G[R])
+ \le |A_\delta|+\mu(G)+\mu(G[R]).
+\end{equation}
+最后一项即 WOWII 第 392d 题的上界 \cite{wow}。
+\end{theorem}
+
+\section{混合需求的匹配引理}
+
+\begin{lemma}\label{lem:mixed}
+设 $H$ 为有限简单图，每个顶点 $v$ 有整数需求 $0\le t(v)\le \deg_H(v)$。设 $B=\{v:t(v)\ge 2\}$。存在 $D\subseteq V(H)$，使每个 $v\notin D$ 至少有 $t(v)$ 个邻点在 $D$ 中，且
+\[
+ |D|\le \mu(H)+\sat(H[B]).
+\]
+\end{lemma}
+
+\begin{proof}
+取 $H[B]$ 中一个边数最少的极大匹配 $M$，先选入其所有端点 $W$。令 $F=H-W$，未选顶点的剩余需求为 $t'(v)=\max(0,t(v)-|N_H(v)\cap W|)$。由 $t(v)\le\deg_H(v)$ 得 $t'(v)\le\deg_F(v)$。由于 $M$ 极大，$B\setminus W$ 独立，故 $B'=\{v:t'(v)\ge2\}$ 也独立。
+
+将 $B'$ 中顶点染为白色，其所有邻点染为蓝色，这两条规则不冲突。在其余顶点上选择使异色边最多的染法。任意度大于零的自由染色顶点必有一条异色边，否则翻转其颜色可增加异色边。保留全部异色边，得到二分生成子图 $J$。它保留了 $B'$ 顶点的\emph{全部}邻边，其余正需求顶点也至少留有一条边。因此 $\deg_J(v)\ge t'(v)$。
+
+由 König 定理，$J$ 有一个大小等于 $\mu(J)\le\mu(F)$ 的顶点覆盖 $C$。每个 $v\in V(F)\setminus C$ 的所有 $J$ 邻点都在 $C$ 中，故 $D=W\cup C$ 满足原需求。$M$ 可与 $F$ 的最大匹配并用，因此
+\[
+ |D|\le 2|M|+\mu(F)\le |M|+\mu(H)=\sat(H[B])+\mu(H).
+\]
+\end{proof}
+
+\section{证明第 392d 题}
+
+先选入 $P\cup S$。由于 $n>2$ 且 $G$ 连通，两片叶子不相邻，所以 $P\cap S=\varnothing$。令 $H=G[V\setminus(P\cup S)]$。$H$ 内顶点没有叶子邻点，在 $G$ 中度至少为 $2$，故其剩余需求
+\[
+ t(v)=\max\bigl(0,\,2-|N_G(v)\cap S|\bigr)
+\]
+满足 $0\le t(v)\le\deg_H(v)$。其中 $t(v)=2$ 的顶点集为 $B=V(H)\cap R$。每片叶子都在 $N_G(S)$ 中，而 $R\cap S$ 中的顶点在 $G[R]$ 内孤立：$R$ 的任何顶点都没有 $S$ 邻点。因此 $\sat(H[B])=\sat(G[R])$。
+
+又有 $\mu(G)=|S|+\mu(H)$。任意匹配中，与 $S$ 相交的边至多有 $|S|$ 条，其余边都在 $H$ 中，因为每条与 $P$ 相交的边也与 $S$ 相交。反过来，为每个支撑点各选一条相邻叶边，所得叶边两两不交，可以和 $H$ 的最大匹配并用。引理 \ref{lem:mixed} 所给顶点集与 $P\cup S$ 合并后，二重支配全图，总大小至多
+\[
+ |P|+|S|+\mu(H)+\sat(H[B])=|P|+\mu(G)+\sat(G[R]).
+\]
+若 $P=\varnothing$，论证仍适用，此时 $S=\varnothing$、$H=G$、$R=V$。最后，若 $P\ne\varnothing$ 则 $P=A_\delta$，否则 $|P|=0\le |A_\delta|$，再用 $\sat(G[R])\le\mu(G[R])$ 即得式 \eqref{eq:main}。\hfill$\square$
+
+\section{取等与严格改进}
+
+\par\noindent
+\begin{minipage}[c]{.27\linewidth}
+\centering
+\begin{tikzpicture}[x=9mm,y=7.4mm,
+  v/.style={circle,draw=inkblue,line width=.7pt,minimum size=5.6pt,inner sep=0pt,fill=white},
+  s/.style={v,fill=inkblue},
+  every path/.style={line width=.7pt,draw=inkblue}]
+\draw (-1,0)--(0,1.45)--(1,0)--cycle (0,1.45)--(0,2.6);
+\node[v] at (1,0) {};
+\foreach \x/\y in {-1/0,0/1.45,0/2.6} \node[s] at (\x,\y) {};
+\end{tikzpicture}
+\par\smallskip{\small 图 1．$G_1$ 的二重支配集。}
+\end{minipage}\hfill
+\begin{minipage}[c]{.69\linewidth}
+\textbf{取等族．}
+对 $p\ge1$，将 $p$ 片叶子全部接到三角形的同一个顶点 $a$，得 $G_p$。设另外两个三角形顶点为 $b,c$。若只在叶子之外选至多一个顶点，至少有一个未选的 $b,c$ 无法得到两个入选邻点。选全部叶子及 $a,b$ 则可行，所以 $\gtwo(G_p)=p+2$。另一方面，$A_\delta=P$、$R=\{a\}$，且 $\mu(G_p)=2$：取一条叶边和边 $bc$ 可达成，除 $bc$ 外每条边都经过 $a$。因此式 \eqref{eq:main} 各项相等。
+\end{minipage}\par\medskip
+
+\textbf{严格改进例．}
+取十顶点路径 $P_{10}$。两端点是叶子，$R$ 诱导出一条四顶点路径及两个孤立点。该四顶点路径的最大匹配有两条边，而只选中间一条边已是极大匹配，所以 $\mu(G[R])=2$、$\sat(G[R])=1$，式 \eqref{eq:main} 的上界由 $9$ 降至 $8$。这个例子显示，改进在有叶子的图上同样有效，而不只是去掉了无叶图的 $|A_\delta|$ 项。
+
+\section{相关文献与公开记录}
+
+Rautenbach 与 Volkmann \cite{rv} 的结果在最小度至少为 $3$ 时给出更强的 $\gtwo(G)\le\mu(G)$。{\latinfont Formal Conjectures} 第 9281 号合并请求的讨论 \cite{pr} 指出此结论对第 392d 题的部分覆盖，同时报告了有限阶数的核验。公开的 {\latinfont c5-k4} 扫描记录 \cite{c5} 也验证了单个样例 $C_5[K_4]$；这些核验不是任意阶证明。DeLaViña 等 \cite{dlpw} 给出另一类由指定顶点集构造二重支配集的界（特别见定理 21、23 和推论 29）。本文使用混合需求引理直接处理第 392d 题的所有情形。
+
+\begin{thebibliography}{9}\small
+\setlength{\itemsep}{1pt}
+\bibitem{wow}
+{\latinfont University of Houston-Downtown. \emph{Written on the Wall II: Conjectures of Graffiti.pc}.}
+\href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{在线目录}及\href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json}{原始数据}，第 392d 题。
+\bibitem{rv}
+{\latinfont D.~Rautenbach and L.~Volkmann. New bounds on the $k$-domination number and the $k$-tuple domination number. \emph{Applied Mathematics Letters} \textbf{20} (2007), 98--102.}
+\href{https://doi.org/10.1016/j.aml.2006.03.006}{DOI}。
+\bibitem{pr}
+{\latinfont Formal Conjectures.}
+\href{https://github.com/google-deepmind/formal-conjectures/pull/9281}{合并请求第 9281 号}，含 Kino1994 于 2026 年 12 月 7 日对最小度至少为 $3$ 的讨论。
+\bibitem{c5}
+{\latinfont Kuberwastaken, \emph{c5-k4}.}
+\href{https://github.com/Kuberwastaken/c5-k4/blob/9e7dd41d30613000d51fe5be49225c5a176442e5/results/open_sweep/batch3.jsonl#L31}{样例扫描记录，第 392d 项}。
+\bibitem{dlpw}
+{\latinfont E.~DeLaVi\~na, C.~E.~Larson, R.~Pepper, and B.~Waller. Graffiti.pc on the 2-domination number of a graph. \emph{Congressus Numerantium} \textbf{203} (2010), 15--32.}
+\href{https://www.uhd.edu/documents/academics/sciences/gpcon2-dominmay17.pdf}{全文}。
+\end{thebibliography}
+\end{document}

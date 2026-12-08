@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'WOWII367.tree_leaf_identity' depends on axioms: [propext, Quot.sound]
+'WOWII367.concrete_minima_no_smaller' depends on axioms: [propext, Quot.sound]
+'WOWII367.strict_mode_from_edge_data' depends on axioms: [propext, Quot.sound]
+'WOWII367.twelve_tight_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOWII367.concrete_minima_search' does not depend on any axioms
+'WOWII367.labeled_core_counts' does not depend on any axioms
+'WOWII367.min_sum_of_branching_excesses' depends on axioms: [propext, Quot.sound]
+'WOWII367.parity_bound_from_counts' depends on axioms: [propext, Quot.sound]
+'WOWII367.strict_mode_from_counts' depends on axioms: [propext, Quot.sound]
+'WOWII367.weak_mode_failure_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOWII367.path4_witness' does not depend on any axioms
+'WOWII367.sharp8_witness' does not depend on any axioms
+'WOWII367.tied12_witness' does not depend on any axioms
