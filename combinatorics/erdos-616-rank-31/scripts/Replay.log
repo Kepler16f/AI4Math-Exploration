@@ -1,0 +1,7 @@
+proof.events: OK
+Distinct stars at the next center 36
+Surviving choices after testing twelve neighboring centers 0
+Completions per directed step 36
+Synchronous rounds until an empty domain [(1, 24), (2, 12)]
+All second fans excluded 36
+Pinned Stone replay completed.

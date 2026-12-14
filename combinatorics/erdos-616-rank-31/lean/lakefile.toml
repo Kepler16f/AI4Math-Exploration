@@ -1,0 +1,12 @@
+name = "erdos616_rank31"
+version = "0.1.0"
+defaultTargets = ["Rank31"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Rank31"
+roots = ["Rank31", "Star", "Finish", "Prelude31", "Compact31", "Bounded31", "Lower", "LowerBridge", "Geometry", "Original31", "Minimum", "Sharp", "Thresholds31", "StoneInputs", "Exact31"]
