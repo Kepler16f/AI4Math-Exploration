@@ -1,0 +1,10 @@
+Initial labeled quartets = 14362
+4,5: 43276 fifth traces
+  Root request with 13 possible witnesses (by trace), masks 5 7 11 13 13 13 13
+  Refuted root request #1 (zero based), all 13 traces.
+Excluded after 63 nodes.
+5,5: 34454 fifth traces
+  Root request with 14 possible witnesses (by trace), masks 3 3 3 3 3 7 11
+  Refuted root request #1 (zero based), all 14 traces.
+Excluded after 366 nodes.
+Both exclusions verified.

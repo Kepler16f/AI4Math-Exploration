@@ -1,0 +1,12 @@
+name = "erdos616_rank36"
+version = "0.1.0"
+defaultTargets = ["Rank36"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Rank36"
+roots = ["Rank36", "Rank36Base", "Rank36Balanced", "Rank36Close", "Rank36Compact", "Rank36Critical", "Rank36Lower", "Rank36Minimum", "Rank36NoExterior", "Rank36Original", "Rank36Project", "Rank36Star", "Rank36Swap", "Rank36TransferGates", "Rank36Types", "Rank36Witnesses", "Rank36FullCore", "Rank36Gap", "Rank36Certified"]

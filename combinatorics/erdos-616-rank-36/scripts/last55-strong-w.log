@@ -1,0 +1,6 @@
+Initial labeled quartets = 9753
+5,5: 14804 fifth traces
+  Root request with 11 possible witnesses (by trace), masks 5 7 13 13 13 13 13
+  Refuted root request #0 (zero based), all 11 traces.
+Excluded after 36 nodes.
+Last nonminimum companion type refuted.
