@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\archive}{https://github.com/Kepler16f/AI4Math-Exploration/tree/main/combinatorics/erdos-616-rank-31}
+\title{The local transversal number at rank 31}
+\author{Tianze Hu}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For an $r$-uniform family in which any nonempty subfamily spanning at most
+$3r-3$ points has a common point, Erd\H{o}s Problem 616 asks for the largest
+possible transversal number. We show that this number is six for $r=31$,
+without restricting the ground set. The upper bound uses Blake Stone's
+computer-assisted rank-31 reduction and a new analytic contradiction
+obtained by changing the anchor pair. The lower bound is the classical
+Erd\H{o}s--Hajnal--Tuza construction. The upper proof needs the local
+condition only on subfamilies of at most seven members.
+\end{abstract}
+
+\section{Statement and reduction}
+A transversal of a set family is a set meeting every member. Write
+$\tau(\mathcal F)$ for its minimum size. The local condition used below has
+two budgets: a subfamily may use at most seven members and at most 90
+points in its union. The original problem~\cite{problem,eht} uses the
+same point budget, but does not bound the number of members.
+
+\begin{theorem}
+Every $31$-uniform family satisfying the two local budgets has a
+transversal of size at most six. There are $31$-uniform families with
+transversal number six satisfying the original local condition.
+Consequently $t(31)=6$.
+\end{theorem}
+
+A failure of the existence of a transversal of size at most $k$ is
+witnessed by a finite subfamily. For $k=0$, retain one edge. For $k>0$,
+retain an edge $A$ and, for each $a\in A$, a finite witness at budget
+$k-1$ from the family of edges avoiding $a$. A proposed $k$-point transversal
+must hit $A$, and deleting one such hit gives a smaller transversal for
+the corresponding witness, a contradiction. This explains why finite
+certificates and a finite-family proof suffice for arbitrary ground
+sets.
+
+Assume now that $\tau(\mathcal F)>6$. An edge can be chosen to avoid
+any prescribed set of at most six points. We use the following
+consequences of Stone's minimum-pair geometry and rank-31
+reduction~\cite{geometry,stone}. We state them separately to locate the
+external computational input.
+\begin{enumerate}
+\item Distinct edges meet in at least seven points, and some meet in
+exactly seven. A pair meeting in seven is called minimum.
+If a triple has common intersection of size $u\le6$, the sum of
+any two of its pair intersection sizes is at most $13+u$.
+\item For each pivot $q$ of a minimum pair $C,D$, a companion $E_q$
+can be chosen which meets $C\cap D$ just at $q$ and meets each
+anchor in seven points. In a collection with one companion per pivot,
+the parts outside $C\cup D$ are pairwise disjoint. Each companion
+projects to a six-set on either shore $C\setminus D,D\setminus C$.
+On each shore two rows have overlap three or four, and every point
+occurring in a row occurs in at least three rows.
+\item There is a minimum pair $A,B$ with two companions $C,D$ at
+different pivots whose projected overlaps are $3$ on the $A$ shore
+and $4$ on the $B$ shore.
+\end{enumerate}
+The minimum-pair and small-triple facts and the disjoint-exterior
+property have analytic derivations. The bounds on projected rows and
+the existence of the last configuration use Stone's companion-type,
+pivot and forced-mixed results. We use the weaker consequence of the
+last result that the entire family cannot be all-balanced. No bound on
+ground-set size and no computation for a new rank enter these inputs.
+
+\section{The repeated-point contradiction}
+
+\begin{lemma}
+Fix any minimum pair $C,D$ and any companions $E_q$, one per pivot.
+Let $W$ be the points belonging to at least two of the $E_q$. Then
+$W\subseteq C\mathbin{\triangle}D$, and every edge meets $W$ in at least
+seven points.
+\end{lemma}
+
+\begin{proof}
+The distinct pivots and disjoint exterior parts give the first
+assertion. Suppose an edge $R$ meets $W$ in at most six points,
+and choose an edge $G$ avoiding $R\cap W$. Set $m=\card{R\cap G}$,
+where $7\le m\le31$. The seven traces $R\cap G\cap E_q$ are
+pairwise disjoint. Each has size at least $\min(7,m-6)$: for a
+trace of size $u\le6$, the small-triple inequality gives
+$m+\card{R\cap E_q}\le13+u$. If two labels coincide, the common
+intersection already has at least seven points.
+It follows that $m\ge7\min(7,m-6)$, which forces $m=7$.
+All seven traces are singletons and cover $R\cap G$. Therefore the
+same companions form a star at the new anchors $R,G$.
+The union of any two projected rows on $R\setminus G$ has size at
+least $6+6-4=8$. Every point of that union is repeated among the
+same companions, so it lies in $R\cap W$. This contradicts the
+choice of $R$.
+\end{proof}
+
+Use the mixed configuration in item 3. The companions $C,D$ form a
+minimum pair: their two shores contribute $3+4$ and their pivots and
+exteriors do not intersect. Apply the lemma at $C,D$ and take $R=B$.
+As $B$ meets both companions in seven points,
+\[
+ \card{B\cap W}\le\card{B\cap(C\mathbin{\triangle}D)}
+ =7+7-2\cdot4=6 .
+\]
+The contradiction proves the upper bound.
+
+\section{Sharpness}
+Take every $11$-subset of a $16$-point core and append $20$ new points
+private to that edge. Up to three core sets intersect, because their
+complements have size five. Four or more distinct edges span at least
+$4\cdot20+11=91$ points. Moving any private hit to the core of its
+edge cannot increase a transversal size. The transversal number on
+the core is six, which proves the lower bound.
+
+Neither of the two local budgets can be decreased with the other
+unchanged. All $31$-sets on $37$ points meet six-wise and need seven
+hits. For the point budget, use all $13$-subsets of a $19$-point core
+with $18$ private points per edge. Its transversal number is seven.
+An empty-intersection quartet has at least $\lceil52/3\rceil=18$
+core points and thus spans at least 90 points; five or more already
+span more than 89. The archive includes formal witnesses for both
+obstructions.
+
+\clearpage
+\section{Verification and availability}
+The \href{\archive}{rank-31 archive} contains the sources, Lean project
+and validation report. From that directory, run
+\begin{verbatim}
+bash scripts/replay-stone.sh
+\end{verbatim}
+to fetch the pinned upstream inputs, check hashes, replay the exact
+C++ verifier and run the two Fano checks. The Lean theorem
+\texttt{Rank31.t31\_eq\_six} in \texttt{Exact31.lean} takes the external
+reduction as an explicit hypothesis. The companion-type, pivot and
+all-balanced obstructions are not proved by the Lean kernel.
+The lower bound, analytic finish and local-budget counterexamples
+are formalized. This work resolves rank 31 only.
+
+\paragraph{Attribution and disclosure.}
+The lower construction is due to Erd\H{o}s, Hajnal and Tuza.
+Stone supplies the pinned geometric and computational reduction.
+The present contribution is the repeated-point argument above.
+ChatGPT (GPT-6.3 Astra Ultra) assisted the research, writing and verification.
+
+\begin{thebibliography}{9}
+\bibitem{eht} P. Erd\H{o}s, A. Hajnal and Zs. Tuza, Local constraints
+ensuring small representing sets, \emph{J. Combin. Theory Ser. A}
+58 (1991), 78--84. \href{https://doi.org/10.1016/0097-3165(91)90074-Q}{DOI}.
+\bibitem{problem} T. F. Bloom, \href{https://www.erdosproblems.com/616}{Erd\H{o}s Problem 616}.
+\bibitem{geometry} B. Stone, \href{https://github.com/blakestone-x/math/blob/b8ae5f522b0b09efde8330a20f97182941fa734c/Erdos-616-rank-26/geometry.md}{A forced quartet and a lower bound on the number of vertices}, pinned notes, 2026.
+\bibitem{stone} B. Stone, \href{https://github.com/blakestone-x/math/tree/b8ae5f522b0b09efde8330a20f97182941fa734c/Erdos-616-rank-31}{Rank-31 reduction, forced mixed quartet and certificates}, pinned sources, 2026.
+\end{thebibliography}
+\end{document}

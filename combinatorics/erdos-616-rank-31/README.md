@@ -1,5 +1,7 @@
 # Erdős #616, rank 31: formalization and adversarial audit
 
+[返回 Erdős #616 项目总览](../erdos-616/README.md) · [论文 PDF](paper/manuscript.pdf) · [LaTeX 源码](paper/manuscript.tex)
+
 The rank-31 theorem concerns any 31-uniform
 family, with no bound on its number of vertices and no geometric
 representation hypothesis. It does not settle the all-rank problem.

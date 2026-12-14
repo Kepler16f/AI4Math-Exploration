@@ -1,4 +1,4 @@
-89a15eaf78cd4c059486d68551b1ed015607ff9a6d77b3671c66aa417d992f09  ./README.md
+51f7f4d628348d980d36bee947487ebffe0aeeb1bc38b37278bc90962f2fb712  ./README.md
 477a965634cc35d95d0e221c18068de9abaabc75ed4da503990689d43d8393cf  ./lean/Formalization36.md
 1159add4ede22b57d6ed1295f0f631203bfc0cd0949051b004784eeee07efc84  ./lean/Lean-verification.txt
 ebbf9345f1edccbe720c495666bd2972aea801a570754a6664bb3a0ac23efc03  ./lean/Rank36.lean
@@ -33,6 +33,8 @@ b6ce6d43577cc514323b66e6ae780b58aaa7aaf2d386937473c5fbc71dd1e9a8  ./paper/PairCa
 5ce4e92927ef43179759512812fe7aefa91b04c3e21ee94afb25dcbadd30d739  ./paper/Resolution36.md
 93118d1df78a54e09c7208f8467d81f8ce582f2135217e0d5617ac4d57ad9b11  ./paper/Shortest-route.md
 d1596473bd9606497c05ae99a1ec99ebb437ebf6c7665dad2ffdfaa63edce233  ./paper/SwapSaturation.md
+c5a483ab7abfbca11c44f77b8d79124ebe021e2e35cae5edc74dcd409f363f00  ./paper/manuscript.pdf
+d200764d79ba4f4d118bca0c3cfbbaf7e105df033781090421ce197996cdf3e1  ./paper/manuscript.tex
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./scripts/APACHE-2.0.txt
 183d4c07aaed8903d28a7aa312248b0673809eafb133866125205b56359e838b  ./scripts/AuditTrees/DamageTests.py
 9eeb7997e10ecddbb1e00dbe559f882abd17ddd6e4ce0092f8d796e0985a27d7  ./scripts/AuditTrees/Independent.cpp

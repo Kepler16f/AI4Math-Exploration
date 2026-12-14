@@ -17,8 +17,7 @@ This repository documents AI-assisted mathematical exploration. Each entry state
 
 | 成果 | 结论与贡献 | 形式化核验及边界 |
 | --- | --- | --- |
-| [Erdős #616：一般 31 阶的精确值](combinatorics/erdos-616-rank-31/README.md) | 证明 $t(31)=6$，不限制总点数；新增解析计数排除 Stone 归约留下的混合构型。不解决其他阶。 | Lean 核验解析证明、经典下界和局部阈值的反例；上界显式依赖 Stone 的三项计算归约，固定版本已复跑。 |
-| [Erdős #616：一般 36 阶的精确值](combinatorics/erdos-616-rank-36/README.md) | 证明 $t(36)=7$，不限制总点数；结合新的星形重定位论证与精确有限排除，将该阶上界从 8 降到 7。不解决任意阶原题。 | Lean 核验下界和解析推导；五项有限排除仍是显式前提，由独立 C++ 检验器逐节点复验证书。 |
+| [Erdős #616：局部相交与全局击中集](combinatorics/erdos-616/README.md) | 确定一般 31 阶和 36 阶的精确值：$t(31)=6$、$t(36)=7$，不限制总点数；两篇论文分别说明重复点计数和星形重定位／有限证书方法。任意阶仍未解决。 | 两阶的下界和解析部分均经 Lean 核验；31 阶的三项 Stone 归约与 36 阶的五项有限排除分别外部复核，详见项目页。 |
 | [Friedman 2019 年 11 月：矩形多连方铺砌的平衡邻接谱](combinatorics/friedman-november-2019/README.md) | 原表 28 个问号全部判定：4 项可行并确定最小矩形，24 项不可行；另判定 Friedman #32 的五项条件。 | 四个正例的存在性通过 Lean 内核核验；279 个有限无解公式通过 Lean 的 LRAT 检查器复验。部分几何归约与最小性仍依赖手写证明和外部穷举。 |
 | [Friedman #17：35 种自由六连方的最小辨识框](combinatorics/friedman-17-hexominoes/README.md) | 确定全部 35 种的最小辨识框面积（15 至 22 格，允许有孔），并给出基于平面铺砌的存在性定理。 | Lean 核验 35 个上界见证及 5 个 15 格的精确最小值。其余 30 个最小值的排除用 C++／JavaScript 穷举；无限平铺论证未整体形式化。 |
 | [Friedman #17：七连方的辨识框与四个精确最小面积](combinatorics/friedman-17-heptominoes/README.md) | 证明全部 108 种自由七连方都存在辨识框，面积至多 5,621 格；四种非平铺七连方的精确最小面积为 20、18、20、18 格。 | 存在性和上述四个最小值经过 Lean 4.19 核验，其中有限计算使用 `native_decide`。其余 104 种未声称求得最小面积。 |

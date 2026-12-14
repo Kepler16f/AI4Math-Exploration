@@ -1,0 +1,249 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\archive}{https://github.com/Kepler16f/AI4Math-Exploration/tree/main/combinatorics/erdos-616-rank-36}
+\title{The local transversal number at rank 36}
+\author{Tianze Hu}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The unrestricted rank-36 value in Erd\H{o}s Problem 616 is seven.
+For the upper bound it suffices to test the common-intersection
+condition on at most seven edges spanning at most $105$ points.
+A star transfer gives a repetition bound, and finite avoidance
+certificates rule out five projected overlap types. An analytic
+closure rules out a sixth type and a degree count excludes the last.
+Lean checks the analytic deductions; the finite exclusions are
+separately checked by a standalone C++ certificate verifier.
+\end{abstract}
+
+\section{Statement}
+For an $r$-uniform set family $\mathcal F$, a transversal is a set that
+meets every edge. Write $t(r)$ for the largest possible transversal
+number among families satisfying the original local condition:
+every nonempty subfamily spanning at most $3r-3$ vertices has a common
+point~\cite{problem,eht}.
+
+\begin{theorem}
+Let $\mathcal F$ be $36$-uniform. If every nonempty subfamily of at most
+seven edges spanning at most $105$ points has a common point, then
+$\mathcal F$ has a transversal of size at most seven. The original
+local condition does not imply a smaller transversal. Thus $t(36)=7$.
+\end{theorem}
+
+For the lower bound, append $23$ private points to each $13$-set of a
+$19$-point core. Up to three edges meet on the core because the
+complements have size six. Four distinct edges span at least
+$4\cdot23+14=106$ points, and larger subfamilies exceed the budget too.
+A private hit can be replaced by a core hit in its unique edge. The
+complete $13$-uniform core has transversal number seven. This is the
+classical construction of Erd\H{o}s, Hajnal and Tuza~\cite{eht}.
+
+\section{Minimum pairs and transfer}
+
+Assume there is no transversal of size at most seven. By finite
+avoidance compactness, take a finite edge-minimal such family.
+For completeness, to find a finite obstruction at budget $k>0$,
+fix one edge and, for each of its points $p$, apply induction at
+budget $k-1$ to the family of edges avoiding $p$. The union of those
+finite witnesses and the first edge has no $k$-transversal. At
+budget zero, retain one edge. Edge minimality now says that deleting
+any one edge admits a seven-point transversal.
+
+Use the minimum-pair geometry at $r=5x+1$ with $x=7$, due to
+Stone~\cite{geometry}; the exterior-petal geometry also has earlier
+antecedents in Davis's notes~\cite{davis}. All triples meet, all
+pairs of distinct edges meet in at least eight points, and some meet
+in eight. A pair meeting in eight is called minimum. Through each
+of its eight intersection points, called pivots, one can choose a
+companion meeting the common part just at that pivot and meeting
+each anchor in eight points. Distinct-pivot companions have disjoint
+exteriors. The family of eight chosen companions is a star. Its
+two sets of projections, on the two anchor differences or shores,
+have size seven per row. We also use two elementary consequences
+of that geometry:
+\begin{enumerate}
+\item In a triple of common size $u\le7$, the sum of any two pair
+intersections is at most $15+u$.
+\item For a pair with intersection of size $7+j$, $1\le j\le7$,
+each $j$-subset of the intersection occurs as the trace of a
+third edge meeting both anchors minimally.
+\end{enumerate}
+
+\begin{lemma}
+For a star at minimum anchors $X,Y$, let $W$ consist of points
+occurring in at least two of its rows. Every edge $R$ satisfies
+$\card{R\cap W}\ge7$. In particular
+$\card{R\cap(X\mathbin{\triangle}Y)}\ge7$.
+\end{lemma}
+
+\begin{proof}
+Distinct pivots and disjoint exteriors give $W\subseteq
+X\mathbin{\triangle}Y$. If $\card{R\cap W}\le6$, first avoid
+$R\cap W$ with an edge. By triple intersection with any two
+companions, this yields a point $w\in W\setminus R$.
+Next choose $G$ avoiding $(R\cap W)\cup\{w\}$.
+The eight traces $R\cap G\cap E_i$ are disjoint, and each has size
+at least $\min(8,m-7)$ for $m=\card{R\cap G}$, by the small-triple
+inequality (or immediately if two labels coincide). Thus
+$m\ge8\min(8,m-7)$ and $8\le m\le36$ force $m=8$ and eight
+distinct singleton traces. These same companions form a star at
+$R,G$, so $W\subseteq R\mathbin{\triangle}G$, contrary to the
+choice of $w$.
+\end{proof}
+
+For two different companions of one star, write $(a,b)$ for their
+projected overlaps. Applying the spread inequality to a minimum
+anchor--companion pair and the other companion gives
+$8+b-a\ge7$ and $8+a-b\ge7$. Thus, up to exchanging shores,
+\[
+ (a,b)\in\{(4,4),(4,5),(5,5),(5,6),(6,6),(6,7),(7,7)\}.
+\]
+We will also use the equality case of the spread bound: if
+$\card{R\cap(X\mathbin{\triangle}Y)}=7$ and $G$ avoids those
+seven points, the same disjoint-trace count transfers \emph{any}
+star at $X,Y$ to $R,G$. A prescribed singleton companion, or two
+prescribed companions at different pivots, may be retained by
+including them in the chosen star.
+
+\paragraph{Cap on distinct intersections.}
+Fix $A$ with a minimum neighbor, and let $V$ be the union of its
+minimum traces. The prescribed trace lemma places every
+$A\cap D$ of size at most fourteen in $V$. An edge $D\ne A$
+meeting $A$ in at least fifteen contains $V$: missing a point of
+a minimum trace would produce a triple of common size at most
+seven with pair sum at least $15+8$, which is impossible.
+A seven-transversal for the family without $D$ avoids $D$, hence
+hits $A$ at a point $y$ outside $V$. Every edge containing $y$
+contains $V$ (including $A$). Replacing $y$ by any point of $V$
+gives a transversal that also hits $D$, a contradiction. Every
+other edge now has a minimum neighbor by the trace lemma, so this
+argument gives a uniform cap of fourteen.
+
+\section{Finite exclusions and the analytic gap}
+An empty-intersection quartet has at most $38$ repeated incidences,
+where repetitions are the sum of edge sizes minus union size.
+The finite calculation works with integer sizes of exact incidence
+cells, rather than vertices of an assumed bounded ground set.
+A node prescribes an avoidance set of seven points by its counts
+in those cells. A response must exist; the verifier generates all
+admissible cell counts, including counts for new points outside
+the current union. Known cells split when a response is appended.
+If all responses to one avoidance request are impossible, the
+node is refuted. The accompanying
+\href{\archive/paper/Local-proof.md}{cell-reduction note} describes
+the enumeration and the necessary small-triple and quartet tests.
+The late search additionally uses the equality-case transfer above.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Stage & Types excluded & Method \\
+\midrule
+Early & $(6,7),(6,6),(5,6)$ & finite avoidance trees \\
+Intermediate & $(7,7)$ & core propagation \\
+Late & $(4,5),(5,5)$ & finite trees with transfer \\
+Final & $(4,4)$ & degree count \\
+\bottomrule
+\end{tabular}
+\end{center}
+The early exclusions are sequential. The late calculation uses
+the cap fourteen and the completed intermediate step, and excludes
+$(4,5)$ before $(5,5)$. It does not require the stronger cap of
+eleven from an alternative route.
+
+\paragraph{Excluding $(7,7)$.}
+Suppose two distinct-pivot companions have the same seven-set
+on each shore, $U,V$. Together with the eight-point anchor
+intersection $P$, these form a $22$-point core $K$. Write the
+anchors as $A,B$ and these companions as $C,D$, with pivots $i,j$.
+For a companion $G$ at a pivot $z\in U$ of the minimum pair
+$A,D$, edge $B$ is another companion at $j$.
+Let $q=\card{V\cap G}$ and $p=\card{P\cap G}$.
+The common size of $C,D,G$ is $1+q$ and the first two pair sizes
+$\card{C\cap D}$, $\card{D\cap G}$ are $14,8$.
+When $q\le6$, the small-triple inequality gives $q\ge6$.
+The early exclusions and $\card{p-q}\le1$ then force $p=q=7$.
+Consequently the new star at $A,D$ has the same core: each pivot
+is realized by a companion whose trace consists of both full
+seven-point shores in $K$ and that pivot.
+
+The same argument applies after retaining either anchor and
+replacing the other by a companion, keeping $K$ fixed.
+An anchor misses a seven-set of $K$, and the two anchors miss
+disjoint seven-sets. Holding one anchor fixed, the other can
+reach each seven-set disjoint from the first: a pair of seven-sets
+differing by one point has a common disjoint seven-set in the
+remaining $15$ points. By also switching the fixed anchor, all
+seven-sets of $K$ are realized as omissions.
+
+Choose four seven-sets containing a common point and covering
+$K$, which is possible since $4\cdot6\ge21$. Two of the omissions
+can be chosen with union of size at most thirteen, and their
+realizations chosen as minimum neighbors of the same auxiliary
+anchor missing a seven-set disjoint from that union. Their
+intersection is entirely in $K$: if their triple with the
+auxiliary anchor meets in $u$ points, then the two neighbors
+already share $7+u$ core points, while the small-triple inequality
+bounds their total overlap by $7+u$ (here $1\le u\le7$).
+The four realized edges therefore have empty common
+intersection globally. They have at least
+$4\cdot15-21=39$ repeated core incidences, a contradiction.
+The \href{\archive/lean/Rank36Gap.lean}{formal version}
+derives this step from the early exclusions only.
+
+\section{The final contradiction}
+After the late exclusions, all $28$ pairs of companions in a
+star have type $(4,4)$ and are minimum. Every companion triple
+has size at most four: the spread inequality at a pair of
+companions gives $8+8-2u\ge7$.
+Let $d$ range over the positive column degrees on both shores.
+There are $112$ total incidences and $448$ ordered pair incidences.
+Accordingly,
+\[
+6\sum\binom d3=1344+\sum d(d-5)^2.
+\]
+The left side is at most $6\cdot4\binom83=1344$ by the triple
+cap. Hence every positive $d$ would be five, impossible because
+$5$ does not divide $112$. This proves the upper bound.
+
+\section{Reproduction and scope}
+The \href{\archive}{rank-36 archive} contains the proof notes,
+sources and explicit trees. From that directory, run
+\begin{verbatim}
+bash scripts/replay.sh
+\end{verbatim}
+to replay the searches and independently check the trees.
+The primary trees have $1023$ avoidance nodes. The independent
+checker enumerates responses afresh rather than trusting the
+search logs or search limits; it also rejects the supplied
+damaged-certificate controls.
+
+Lean checks the lower example, the analytic reductions, the
+intermediate core propagation and the closing contradiction.
+The theorem
+\texttt{Rank36.t36\_eq\_seven\_of\_bare\_checks}
+has five explicit finite exclusion hypotheses. The C++ checker
+is not proved sound in Lean. This is a computer-assisted proof
+for rank 36, not a claim about the optimum at every rank.
+
+\paragraph{Attribution and disclosure.}
+The classical lower bound is due to Erd\H{o}s, Hajnal and Tuza,
+and the geometric and checker antecedents are credited above.
+ChatGPT (GPT-6.3 Astra Ultra) assisted the research, writing and verification.
+
+\begin{thebibliography}{9}
+\bibitem{eht} P. Erd\H{o}s, A. Hajnal and Zs. Tuza, Local constraints
+ensuring small representing sets, \emph{J. Combin. Theory Ser. A}
+58 (1991), 78--84. \href{https://doi.org/10.1016/0097-3165(91)90074-Q}{DOI}.
+\bibitem{problem} T. F. Bloom, \href{https://www.erdosproblems.com/616}{Erd\H{o}s Problem 616}.
+\bibitem{geometry} B. Stone, \href{https://github.com/blakestone-x/math/blob/b8ae5f522b0b09efde8330a20f97182941fa734c/Erdos-616-rank-26/geometry.md}{A forced quartet and a lower bound on the number of vertices}, pinned notes, 2026.
+\bibitem{davis} C. Davis, \href{https://github.com/1337isnot1337/solved-conjectures/blob/3761aa49084594e3031ea4cfbc2a66aecefe63c5/research/erdos-hajnal-tuza-local-transversals/NEAR-THRESHOLD-PETALS.md}{Near-threshold petal geometry}, pinned notes, 2026.
+\end{thebibliography}
+\end{document}
