@@ -1,0 +1,20 @@
+/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/graph_hashing.py:211: UserWarning: The hashes produced for graphs without node or edge attributes changed in v3.5 due to a bugfix (see documentation).
+  node_labels = _init_node_labels(G, edge_attr, node_attr)
+1 1
+2 2
+3 3
+4 7
+5 14
+6 38
+7 107
+PASS order 7 classes 6 sha256 e1f3773a84328cd2eb50c29626d14969af75ba397e52a7dfa28d831912c5e738
+1 1
+2 2
+3 3
+4 7
+5 14
+6 38
+7 107
+8 410
+9 1897
+PASS order 9 classes 170 sha256 fe8ccd4309e71349d3c9d15998b2d6639453b6e95075548070671ebff54f94ce

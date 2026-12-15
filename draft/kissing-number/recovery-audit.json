@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-15",
+  "scope": "archive integrity and selected R21 replay, not global mathematical verification",
+  "archives": [
+    {
+      "archive": "Kissing-number-R10-proofs-and-certificates.zip",
+      "bytes": 2807515,
+      "sha256": "af297c40cbc7a8a43373e9ed0dc95fa105e96dffd5c80eb5791e4b3bfc12c4e5",
+      "member_count": 145,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 144,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round10/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R11-proofs-and-certificates.zip",
+      "bytes": 3183186,
+      "sha256": "8bd4ab0bb82d5270ec838c1bae4699c968aa38ecf69039134025f8bdd267cc1e",
+      "member_count": 161,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 160,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round11/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R12-proofs-and-certificates.zip",
+      "bytes": 3446366,
+      "sha256": "35ee588ae725416a441f083f3bbb86a6ef06d06347f62884a24816c37a2fa4b0",
+      "member_count": 165,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 164,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round12/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R13-proofs-and-certificates.zip",
+      "bytes": 3802641,
+      "sha256": "40c2365f456dd257c039b95e1a665959939a7feead52e46e61e012ceab1273db",
+      "member_count": 81,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 80,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round13/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R14-proofs.zip",
+      "bytes": 89655,
+      "sha256": "89ecf40750c5f27294117417b5ebbc62451194de19be48504abc7a01529dca28",
+      "member_count": 21,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 20,
+      "manifest_failures": [],
+      "manifest_files": [
+        "MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R15-proofs.zip",
+      "bytes": 29263,
+      "sha256": "f85fc81f563f8cc36ff0f35f100d2cab7eb3dfef0097373f986313418fd985d1",
+      "member_count": 11,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 10,
+      "manifest_failures": [],
+      "manifest_files": [
+        "r15/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R16-proofs.zip",
+      "bytes": 46077,
+      "sha256": "15317e5af80d9de996306ef426b6d6724bc4436b1049ef3334f856a51d4a7618",
+      "member_count": 6,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 5,
+      "manifest_failures": [],
+      "manifest_files": [
+        "r16/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R18-proofs.zip",
+      "bytes": 17411,
+      "sha256": "539f7681687924140e9fd55db8c1a46e9311d894cb034916c78406f339fed54a",
+      "member_count": 9,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 8,
+      "manifest_failures": [],
+      "manifest_files": [
+        "r18/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R19-proofs.zip",
+      "bytes": 29226,
+      "sha256": "35f4d25755bce2171993c51fc6cfd4753e5a62ca01ca91853fa24e5aa262341e",
+      "member_count": 18,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 17,
+      "manifest_failures": [],
+      "manifest_files": [
+        "r19/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R2-continuous-cores-and-projection.zip",
+      "bytes": 312828,
+      "sha256": "10cc26e151996be56a73300e9f95a0b0f8a831747e2bafb46847267a530c03c4",
+      "member_count": 102,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 145,
+      "manifest_failures": [],
+      "manifest_files": [
+        "Kissing-number-R2/kissing/manifest.json",
+        "Kissing-number-R2/kissing_round2/delivery_manifest.json"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R20-proofs.zip",
+      "bytes": 19352,
+      "sha256": "80dfb1f5d7fa18b1c48fe6f7f5fee30c62480891a56c72e3a1bd65e7a3cf0cda",
+      "member_count": 9,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 8,
+      "manifest_failures": [],
+      "manifest_files": [
+        "r20/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R22-proofs.zip",
+      "bytes": 26843,
+      "sha256": "23394ce588d67fecc8590a935e51a02e909a25dc0c895ee9c72cd5d61c2b5d9e",
+      "member_count": 12,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 11,
+      "manifest_failures": [],
+      "manifest_files": [
+        "r22/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R23-proofs.zip",
+      "bytes": 21294,
+      "sha256": "51a13e29cb215bb7ad5286b047a878088435088b36a659faf243ea40c3436452",
+      "member_count": 8,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 7,
+      "manifest_failures": [],
+      "manifest_files": [
+        "r23/SHA256SUMS"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R24-proofs.zip",
+      "bytes": 60341,
+      "sha256": "840ffeac9960f94286aea7b8c491d16620fe6bc5801f30bf54609f456dcc3e1f",
+      "member_count": 19,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 18,
+      "manifest_failures": [],
+      "manifest_files": [
+        "r24/SHA256SUMS"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R3-proofs-and-certificates.zip",
+      "bytes": 340121,
+      "sha256": "954b1bb20b1b64bc437c4b4c8fe997a071c314c04591cba1568cf51b8098371e",
+      "member_count": 88,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 87,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round3/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R4-proofs-and-certificates.zip",
+      "bytes": 663311,
+      "sha256": "e37ecbe64dfb5bba9265cd72a3d3e54c5c60ec804d7d60d5393fc9163f1da4d1",
+      "member_count": 103,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 102,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round4/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R5-proofs-and-certificates.zip",
+      "bytes": 377499,
+      "sha256": "a80096f504d16133092c3374b9b229061f258fe87abbbb7bac3465fb98261a79",
+      "member_count": 117,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 116,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round5/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R6-proofs-and-certificates.zip",
+      "bytes": 560862,
+      "sha256": "d6775d6773d1681acc34422d240c6d46dd35411409fd28d9622974d9715eac94",
+      "member_count": 107,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 106,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round6/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R7-proofs-and-certificates.zip",
+      "bytes": 1361869,
+      "sha256": "154dae289277c4cc55e59c5937694052844ac3e333a64ee09853ec07845cdfd7",
+      "member_count": 104,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 103,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round7/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R8-proofs-and-certificates.zip",
+      "bytes": 1530061,
+      "sha256": "45066ce1640a10eeb65351cc8673626163aaed3b774f7c796d9fe32eae3cbc54",
+      "member_count": 72,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 71,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round8/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-R9-proofs-and-certificates.zip",
+      "bytes": 1830564,
+      "sha256": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3",
+      "member_count": 103,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 102,
+      "manifest_failures": [],
+      "manifest_files": [
+        "kissing_round9/MANIFEST.sha256"
+      ]
+    },
+    {
+      "archive": "Kissing-number-research-2026-12-13.zip",
+      "bytes": 98547,
+      "sha256": "7c74eb08fa76fc887f7de5acdf22a347f3596757161d297c3cd10f13300736f3",
+      "member_count": 46,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 45,
+      "manifest_failures": [],
+      "manifest_files": [
+        "Kissing-number-research-2026-12-13/manifest.json"
+      ]
+    },
+    {
+      "archive": "Kissing5-recovered-geometry-2026-12-15.tar.gz",
+      "bytes": 24479,
+      "sha256": "09242055bc67868447b692925959982105483eb32de71acf9f6ac9c6e8b97419",
+      "member_count": 15,
+      "archive_integrity": "PASS",
+      "manifest_entries_checked": 0,
+      "manifest_failures": [],
+      "manifest_files": []
+    }
+  ],
+  "external_records": [
+    {
+      "file": "Kissing-number-R10-verification.json",
+      "archive_digest_matches": [
+        {
+          "archive": "Kissing-number-R10-proofs-and-certificates.zip",
+          "matches": true,
+          "expected": "af297c40cbc7a8a43373e9ed0dc95fa105e96dffd5c80eb5791e4b3bfc12c4e5",
+          "actual": "af297c40cbc7a8a43373e9ed0dc95fa105e96dffd5c80eb5791e4b3bfc12c4e5"
+        }
+      ]
+    },
+    {
+      "file": "Kissing-number-R11-verification.json",
+      "archive_digest_matches": []
+    },
+    {
+      "file": "Kissing-number-R12-verification.json",
+      "archive_digest_matches": [
+        {
+          "archive": "Kissing-number-R12-proofs-and-certificates.zip",
+          "matches": true,
+          "expected": "35ee588ae725416a441f083f3bbb86a6ef06d06347f62884a24816c37a2fa4b0",
+          "actual": "35ee588ae725416a441f083f3bbb86a6ef06d06347f62884a24816c37a2fa4b0"
+        }
+      ]
+    },
+    {
+      "file": "Kissing-number-R13-verification.json",
+      "archive_digest_matches": []
+    },
+    {
+      "file": "Kissing-number-R19-verification.json",
+      "archive_digest_matches": []
+    },
+    {
+      "file": "Kissing-number-R20-verification.json",
+      "archive_digest_matches": []
+    },
+    {
+      "file": "Kissing-number-R22-verification.json",
+      "archive_digest_matches": []
+    },
+    {
+      "file": "Kissing-number-R24-verification.json",
+      "archive_digest_matches": []
+    },
+    {
+      "file": "Kissing-number-R8-verification.json",
+      "archive_digest_matches": []
+    },
+    {
+      "file": "Kissing-number-R9-verification.json",
+      "archive_digest_matches": [
+        {
+          "archive": "Kissing-number-R9-proofs-and-certificates.zip",
+          "matches": true,
+          "expected": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3",
+          "actual": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3"
+        }
+      ]
+    }
+  ],
+  "r21_python_replay": "both exact runs reproduced original JSON byte-for-byte",
+  "r21_cpp_independent_exhaustive_rewards": {
+    "full": 91,
+    "zero": 30
+  },
+  "missing_or_not_independently_recovered": [
+    "R17 original round archive",
+    "additional Dots-only certificates not present in recovered archives"
+  ],
+  "not_replayed": "Other archive mathematical proof jobs have not been fully rerun in this turn."
+}

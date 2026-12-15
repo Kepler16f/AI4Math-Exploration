@@ -1,0 +1,15 @@
+B degree 3 Bernstein lower bound >= 125000000 / 10^9
+B+C*t degree 5 Bernstein lower bound >= 0 / 10^9
+budget degree 16 Bernstein lower bound >= 236448 / 10^9
+offdiag upper (0, 1) degree 8 Bernstein lower bound >= 607172935 / 10^9
+offdiag upper (0, 2) degree 8 Bernstein lower bound >= 8500000 / 10^9
+offdiag lower (0, 2) degree 8 Bernstein lower bound >= 418835 / 10^9
+offdiag upper (1, 2) degree 8 Bernstein lower bound >= 748262 / 10^9
+offdiag lower (1, 2) degree 8 Bernstein lower bound >= 29000000 / 10^9
+offdiag upper (2, 3) degree 8 Bernstein lower bound >= 8253940 / 10^9
+offdiag lower (2, 3) degree 8 Bernstein lower bound >= 14414000 / 10^9
+diag upper 1 degree 8 Bernstein lower bound >= 1137750000 / 10^9
+diag upper 2 degree 16 Bernstein lower bound >= 12894500 / 10^9
+diag upper 3 degree 24 Bernstein lower bound >= 737979 / 10^9
+diag lower 1 degree 12 Bernstein lower bound >= 331280446 / 10^9
+diag lower 2 degree 20 Bernstein lower bound >= 6651874 / 10^9
