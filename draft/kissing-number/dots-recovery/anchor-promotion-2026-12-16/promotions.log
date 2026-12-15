@@ -1,0 +1,9 @@
+PASS promoted energy bounds for 17,18,19,20 anchors
+PASS 18-pair contradiction margin 401/60192
+PASS unique cubic order-eight type: Wagner graph; all 8 cycle edges protected
+PASS Wagner uniform energy upper 2350433/12500000 gap 594539693/84737500000
+PASS global near-antipode caps .998 (17 pairs), .994 (independent triple), .996 (16 pairs + independent four)
+PASS two disjoint deep pairs of magnitude >= .9995 excluded with 16 exact pairs
+order 7 edges 51 cap methods {'five-point': 11, 'lens-neighbor': 40} strict caps 51
+order 9 edges 2185 cap methods {'independent': 131, 'lens-neighbor': 1182, 'none': 872} strict caps 1313
+ALL EXACT PROMOTION CHECKS PASSED
