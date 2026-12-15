@@ -1,0 +1,8 @@
+PASS FCR`o nodes 245 leaves 123 maxdepth 11 minimum margin / 1e10 >= 12 /1e6
+PASS FCpr_ nodes 477 leaves 239 maxdepth 13 minimum margin / 1e10 >= 6 /1e6
+PASS FCrb_ nodes 673 leaves 337 maxdepth 14 minimum margin / 1e10 >= 2 /1e6
+PASS FCzb_ nodes 177 leaves 89 maxdepth 9 minimum margin / 1e10 >= 18 /1e6
+PASS FCR`o nodes 245 leaves 123 maxdepth 11 min integer margin 2593956264920000000
+PASS FCpr_ nodes 477 leaves 239 maxdepth 13 min integer margin 35533386403808640000
+PASS FCrb_ nodes 673 leaves 337 maxdepth 14 min integer margin 6152249930792064000
+PASS FCzb_ nodes 177 leaves 89 maxdepth 9 min integer margin 5307749970445952000
