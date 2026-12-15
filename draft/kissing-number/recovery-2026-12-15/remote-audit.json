@@ -1,0 +1,1067 @@
+{
+  "date": "2026-12-15",
+  "scope": "Git object identity / archive transport audit, not full mathematical verification",
+  "audited_commit": "cd69b43dc67aa3b3593fd30d8a94a2d5d02d3865",
+  "audited_tree": "2bd218b8cb0488adbc5e6fcedc5aff31bc976e98",
+  "tree_truncated": false,
+  "remote_file_count_before_final_index": 145,
+  "transport_entries": [
+    {
+      "source": "R01/Kissing-number-research-2026-12-13.zip",
+      "path": "R01/Kissing-number-research-2026-12-13.zip",
+      "expected": "8febbef66ae2ad0b5b3249ef3151983f0295a3a8",
+      "actual": "8febbef66ae2ad0b5b3249ef3151983f0295a3a8",
+      "sha256": "7c74eb08fa76fc887f7de5acdf22a347f3596757161d297c3cd10f13300736f3",
+      "bytes": 98547,
+      "status": "MATCH"
+    },
+    {
+      "source": "R02/Kissing-number-R2-continuous-cores-and-projection.zip",
+      "path": "R02/Kissing-number-R2-continuous-cores-and-projection.zip",
+      "expected": "351771bf13b0917a256aec5836a1a5270aae13f2",
+      "actual": "351771bf13b0917a256aec5836a1a5270aae13f2",
+      "sha256": "10cc26e151996be56a73300e9f95a0b0f8a831747e2bafb46847267a530c03c4",
+      "bytes": 312828,
+      "status": "MATCH"
+    },
+    {
+      "source": "R03/Kissing-number-R3-proofs-and-certificates.zip",
+      "path": "R03/Kissing-number-R3-proofs-and-certificates.zip",
+      "expected": "9ccf39288137d1d1447228def962274a4d6c6ed8",
+      "actual": "9ccf39288137d1d1447228def962274a4d6c6ed8",
+      "sha256": "954b1bb20b1b64bc437c4b4c8fe997a071c314c04591cba1568cf51b8098371e",
+      "bytes": 340121,
+      "status": "MATCH"
+    },
+    {
+      "source": "R04/Kissing-number-R4-proofs-and-certificates.zip",
+      "path": "R04/Kissing-number-R4-proofs-and-certificates.zip",
+      "expected": "334f518458c0ac31ac38a5971f994b5ef3e3c21b",
+      "actual": "334f518458c0ac31ac38a5971f994b5ef3e3c21b",
+      "sha256": "e37ecbe64dfb5bba9265cd72a3d3e54c5c60ec804d7d60d5393fc9163f1da4d1",
+      "bytes": 663311,
+      "status": "MATCH"
+    },
+    {
+      "source": "R05/Kissing-number-R5-proofs-and-certificates.zip",
+      "path": "R05/Kissing-number-R5-proofs-and-certificates.zip",
+      "expected": "4a206bfd23d605502c5a7ac0ebedc136ab80e7ed",
+      "actual": "4a206bfd23d605502c5a7ac0ebedc136ab80e7ed",
+      "sha256": "a80096f504d16133092c3374b9b229061f258fe87abbbb7bac3465fb98261a79",
+      "bytes": 377499,
+      "status": "MATCH"
+    },
+    {
+      "source": "R06/Kissing-number-R6-proofs-and-certificates.zip",
+      "path": "R06/Kissing-number-R6-proofs-and-certificates.zip",
+      "expected": "06ee58d879c02563f14a5048e18ca9c1059da975",
+      "actual": "06ee58d879c02563f14a5048e18ca9c1059da975",
+      "sha256": "d6775d6773d1681acc34422d240c6d46dd35411409fd28d9622974d9715eac94",
+      "bytes": 560862,
+      "status": "MATCH"
+    },
+    {
+      "source": "R14/Kissing-number-R14-proofs.zip",
+      "path": "R14/Kissing-number-R14-proofs.zip",
+      "expected": "14b59241466bd44302cd3d88d7c22e4784089761",
+      "actual": "14b59241466bd44302cd3d88d7c22e4784089761",
+      "sha256": "89ecf40750c5f27294117417b5ebbc62451194de19be48504abc7a01529dca28",
+      "bytes": 89655,
+      "status": "MATCH"
+    },
+    {
+      "source": "R15/Kissing-number-R15-proofs.zip",
+      "path": "R15/Kissing-number-R15-proofs.zip",
+      "expected": "87959939da25ae6171e09dc209a9bfe1c434c14f",
+      "actual": "87959939da25ae6171e09dc209a9bfe1c434c14f",
+      "sha256": "f85fc81f563f8cc36ff0f35f100d2cab7eb3dfef0097373f986313418fd985d1",
+      "bytes": 29263,
+      "status": "MATCH"
+    },
+    {
+      "source": "R16/Kissing-number-R16-proofs.zip",
+      "path": "R16/Kissing-number-R16-proofs.zip",
+      "expected": "4142e03e8d61b72f2cef8d3c79227afd036ca9a1",
+      "actual": "4142e03e8d61b72f2cef8d3c79227afd036ca9a1",
+      "sha256": "15317e5af80d9de996306ef426b6d6724bc4436b1049ef3334f856a51d4a7618",
+      "bytes": 46077,
+      "status": "MATCH"
+    },
+    {
+      "source": "R18/Kissing-number-R18-proofs.zip",
+      "path": "R18/Kissing-number-R18-proofs.zip",
+      "expected": "81930df72f8ac42b45fbdfef693fe386d3514d3f",
+      "actual": "81930df72f8ac42b45fbdfef693fe386d3514d3f",
+      "sha256": "539f7681687924140e9fd55db8c1a46e9311d894cb034916c78406f339fed54a",
+      "bytes": 17411,
+      "status": "MATCH"
+    },
+    {
+      "source": "R19/Kissing-number-R19-proofs.zip",
+      "path": "R19/Kissing-number-R19-proofs.zip",
+      "expected": "d9ed2ac01787f871d6b0c132fd8b4a76fff30974",
+      "actual": "d9ed2ac01787f871d6b0c132fd8b4a76fff30974",
+      "sha256": "35f4d25755bce2171993c51fc6cfd4753e5a62ca01ca91853fa24e5aa262341e",
+      "bytes": 29226,
+      "status": "MATCH"
+    },
+    {
+      "source": "R20/Kissing-number-R20-proofs.zip",
+      "path": "R20/Kissing-number-R20-proofs.zip",
+      "expected": "f5fc9b4ffb8117cd4c4173c98112fa97070e7fd6",
+      "actual": "f5fc9b4ffb8117cd4c4173c98112fa97070e7fd6",
+      "sha256": "80dfb1f5d7fa18b1c48fe6f7f5fee30c62480891a56c72e3a1bd65e7a3cf0cda",
+      "bytes": 19352,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/replay-2026-12-15/cpp_full.in",
+      "path": "R21/replay-2026-12-15/cpp_full.in",
+      "expected": "1b5a1732c65c21d17de29bb0e85927fe8b9ba836",
+      "actual": "1b5a1732c65c21d17de29bb0e85927fe8b9ba836",
+      "sha256": "c9765d9530328eef4bdc39ab7a08a3172046e329e497d58cff459dc7ac7c5782",
+      "bytes": 19471,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/replay-2026-12-15/cpp_full.log",
+      "path": "R21/replay-2026-12-15/cpp_full.log",
+      "expected": "f35230ab91237307b7aa3d56b9322f13210b8db3",
+      "actual": "f35230ab91237307b7aa3d56b9322f13210b8db3",
+      "sha256": "829f8cef0fa4375ade96b4fd950dae8e5c1274c971c8f6e70a78cd4622afc6e3",
+      "bytes": 57,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/replay-2026-12-15/cpp_zero.in",
+      "path": "R21/replay-2026-12-15/cpp_zero.in",
+      "expected": "df5e399b4ca4073504783fc43c387500e69ad306",
+      "actual": "df5e399b4ca4073504783fc43c387500e69ad306",
+      "sha256": "ab3318272719ab1cfb979565912c821d1a01728c9068a2da6427249b1f9a9a6c",
+      "bytes": 2876,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/replay-2026-12-15/cpp_zero.log",
+      "path": "R21/replay-2026-12-15/cpp_zero.log",
+      "expected": "c910e925ff8501352c00c932f02dce2d2c1431f7",
+      "actual": "c910e925ff8501352c00c932f02dce2d2c1431f7",
+      "sha256": "bb7c18f597260b586d512fb4c5e49ea56967e4fa070be889a953000177044917",
+      "bytes": 49,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/replay-2026-12-15/full.log",
+      "path": "R21/replay-2026-12-15/full.log",
+      "expected": "5335c06ebcc1c7010ad0cd476c56342a791d54bd",
+      "actual": "5335c06ebcc1c7010ad0cd476c56342a791d54bd",
+      "sha256": "bed5d623ce05030ea7aaadb87a6ad25d39cfb44e350c2dbc24b188c4055b0907",
+      "bytes": 3507,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/replay-2026-12-15/full.status",
+      "path": "R21/replay-2026-12-15/full.status",
+      "expected": "bab5fb226501fa00828c40cdda3c2f4866da1526",
+      "actual": "bab5fb226501fa00828c40cdda3c2f4866da1526",
+      "sha256": "05b0d8c74eb9515715e5246f0ecc15f6a2ca7ecabf5ce55de0f055858a7ccd7d",
+      "bytes": 44,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/replay-2026-12-15/zero.log",
+      "path": "R21/replay-2026-12-15/zero.log",
+      "expected": "57d751df9e347d5cb0584049bbb28b1f84548fdd",
+      "actual": "57d751df9e347d5cb0584049bbb28b1f84548fdd",
+      "sha256": "b3846cb3ebbd702131d3312f593272583f09c43f56936b7ebd1ebe5b7271bf54",
+      "bytes": 3462,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/replay-2026-12-15/zero.status",
+      "path": "R21/replay-2026-12-15/zero.status",
+      "expected": "0a0b53dbbeab2b54e9893d77e1c9cfa037fe9da1",
+      "actual": "0a0b53dbbeab2b54e9893d77e1c9cfa037fe9da1",
+      "sha256": "32c4eec5f183404c92a6d21eb55ca6e3b975ca3938614836f456302d1b95fc9f",
+      "bytes": 44,
+      "status": "MATCH"
+    },
+    {
+      "source": "R22/Kissing-number-R22-proofs.zip",
+      "path": "R22/Kissing-number-R22-proofs.zip",
+      "expected": "3032956b12598b8512ad2dad3b62bb085b1cef03",
+      "actual": "3032956b12598b8512ad2dad3b62bb085b1cef03",
+      "sha256": "23394ce588d67fecc8590a935e51a02e909a25dc0c895ee9c72cd5d61c2b5d9e",
+      "bytes": 26843,
+      "status": "MATCH"
+    },
+    {
+      "source": "R23/Kissing-number-R23-proofs.zip",
+      "path": "R23/Kissing-number-R23-proofs.zip",
+      "expected": "fc0d7c59a97082d83b34e25d86151376258fbf11",
+      "actual": "fc0d7c59a97082d83b34e25d86151376258fbf11",
+      "sha256": "51a13e29cb215bb7ad5286b047a878088435088b36a659faf243ea40c3436452",
+      "bytes": 21294,
+      "status": "MATCH"
+    },
+    {
+      "source": "R24/Kissing-number-R24-proofs.zip",
+      "path": "R24/Kissing-number-R24-proofs.zip",
+      "expected": "42a7dffe76d739c62ed0c1424e6440a17e342532",
+      "actual": "42a7dffe76d739c62ed0c1424e6440a17e342532",
+      "sha256": "840ffeac9960f94286aea7b8c491d16620fe6bc5801f30bf54609f456dcc3e1f",
+      "bytes": 60341,
+      "status": "MATCH"
+    },
+    {
+      "source": "recovery-2026-12-15/original-README.md",
+      "path": "recovery-2026-12-15/original-README.md",
+      "expected": "9ebb86d5f9a6660099b391044c42a8b8dd0e1d45",
+      "actual": "9ebb86d5f9a6660099b391044c42a8b8dd0e1d45",
+      "sha256": "eaf6839f6bc2e908f9230dbaca36498c64703d6b6ca7e137ffa2eb11db727b62",
+      "bytes": 2563,
+      "status": "MATCH"
+    },
+    {
+      "source": "recovery-2026-12-15/original-SHA256SUMS",
+      "path": "recovery-2026-12-15/original-SHA256SUMS",
+      "expected": "ec51b328d6d57bc334bc0e91fb29b41262014401",
+      "actual": "ec51b328d6d57bc334bc0e91fb29b41262014401",
+      "sha256": "08547529ba2a5a6c28fef3913fb546f16804317b19b738b2689856e8787a962c",
+      "bytes": 7365,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/Kissing5-recovered-geometry-2026-12-15.tar.gz",
+      "path": "geometry-recovery-2026-12-15/Kissing5-recovered-geometry-2026-12-15.tar.gz",
+      "expected": "b0f26bf15f9565711782bc648c8a0ec6038e1d05",
+      "actual": "b0f26bf15f9565711782bc648c8a0ec6038e1d05",
+      "sha256": "09242055bc67868447b692925959982105483eb32de71acf9f6ac9c6e8b97419",
+      "bytes": 24479,
+      "status": "MATCH"
+    },
+    {
+      "source": "recovery-audit.json",
+      "path": "recovery-audit.json",
+      "expected": "4d62fcc13e5c50e11da26d688bf50916e5d74964",
+      "actual": "4d62fcc13e5c50e11da26d688bf50916e5d74964",
+      "sha256": "b74ccc232c1187ba11b510972557e11df3a76465ef25e18f3b385a795839957a",
+      "bytes": 11309,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/Foundations.md",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/Foundations.md",
+      "expected": "63f326660a3ced27fce868df67e3a0311711ac17",
+      "actual": "63f326660a3ced27fce868df67e3a0311711ac17",
+      "sha256": "e0490f5ec57f0cafabe6b207c50f53717793a53aaf978281b84c7ae93e5f9866",
+      "bytes": 8246,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/Geo16.md",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/Geo16.md",
+      "expected": "6369a5cce176b09ed1f7aa647155ee3f07366274",
+      "actual": "6369a5cce176b09ed1f7aa647155ee3f07366274",
+      "sha256": "fcaa17f00947ec98ba5be0d085d8d03350640ab47f2ff75cdc0cc978ba126b61",
+      "bytes": 8441,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/Geo16B.md",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/Geo16B.md",
+      "expected": "3b391889d483f24b42df84fa1b0b7fcdefe6f218",
+      "actual": "3b391889d483f24b42df84fa1b0b7fcdefe6f218",
+      "sha256": "ca9191c69414aaac8009614910db57359e17692588d3f32997d2dacdb88e6a8b",
+      "bytes": 2545,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/Geo16C.md",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/Geo16C.md",
+      "expected": "2bad46caf3a11f88212a23714d29819ff76d6306",
+      "actual": "2bad46caf3a11f88212a23714d29819ff76d6306",
+      "sha256": "4afa0a1f560829bf1336380a556b7c5765de344b6936e89911a8a4fbd80c76d1",
+      "bytes": 5465,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/Lens70.md",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/Lens70.md",
+      "expected": "ca36e5907bfbf3775212a7d84b29c174b9e15cf2",
+      "actual": "ca36e5907bfbf3775212a7d84b29c174b9e15cf2",
+      "sha256": "056d5812e2b8f0f969dceb2e667fcb0103fad1ba3c8684f994412decb8dc4fa9",
+      "bytes": 7284,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/Lens72.md",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/Lens72.md",
+      "expected": "a563efcc853e926752eda625ae8989e3692beb32",
+      "actual": "a563efcc853e926752eda625ae8989e3692beb32",
+      "sha256": "7b4b45ffdd83aab051da4e0aa32fdf55aade45f3f15cd1d86fd93f887540f332",
+      "bytes": 4994,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/checklens.py",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/checklens.py",
+      "expected": "960d079d3924f8e40a16ad2b4eb55836495cc4a5",
+      "actual": "960d079d3924f8e40a16ad2b4eb55836495cc4a5",
+      "sha256": "8d76e5b39fbdf518455e317df493ebb3e69a86bc1ec10ca184b6ad026e490936",
+      "bytes": 1874,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/checklens3.py",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/checklens3.py",
+      "expected": "c4929768da4d5def010f774673152c4628943323",
+      "actual": "c4929768da4d5def010f774673152c4628943323",
+      "sha256": "6865387e21af0cae8c6d174ff78e966d6316e5ff2407221d3c380b965a2ae6fd",
+      "bytes": 1880,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/checklens4.py",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/checklens4.py",
+      "expected": "b5ce2e823fe0ac0216bfdaa8757b9c3069749d68",
+      "actual": "b5ce2e823fe0ac0216bfdaa8757b9c3069749d68",
+      "sha256": "26e3f99649f2988fa612de812995e4d76cd4b259ac8456187de398b0f98eb371",
+      "bytes": 2181,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/lens1.cpp",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/lens1.cpp",
+      "expected": "a7895c979f367cf4fbef362582ddfa189e460112",
+      "actual": "a7895c979f367cf4fbef362582ddfa189e460112",
+      "sha256": "0a630fda12580d57bd76fb7299fbce5dffdef61d06f494a71858e0b8facc9a32",
+      "bytes": 9168,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/lens3.cpp",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/lens3.cpp",
+      "expected": "3ab0323530fbd496e64b403f95f2c36e1d613ec2",
+      "actual": "3ab0323530fbd496e64b403f95f2c36e1d613ec2",
+      "sha256": "754b75df963689c40e96725c5d4ae27e9805d878d769c781ee7348b2bf7fb19f",
+      "bytes": 9919,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/triverify.cpp",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/triverify.cpp",
+      "expected": "0d7b08411fc8a9440949fba325d9e02fe72411e8",
+      "actual": "0d7b08411fc8a9440949fba325d9e02fe72411e8",
+      "sha256": "97aa43344ca4ec75b9ba141b48c40483791a91d10365f55d7fcbec964dcb6c8d",
+      "bytes": 3044,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/v11.cpp",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/v11.cpp",
+      "expected": "7ee87db3cea1326c7bf3f9c16ec30280d0a31a56",
+      "actual": "7ee87db3cea1326c7bf3f9c16ec30280d0a31a56",
+      "sha256": "68ba3898c0cab4fca5d29307d76afac639880698b6d38cc2754e88e5b34b3f31",
+      "bytes": 10690,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/v3.cpp",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/v3.cpp",
+      "expected": "9e273dc515bc33f83985206262ec0adf76a9aceb",
+      "actual": "9e273dc515bc33f83985206262ec0adf76a9aceb",
+      "sha256": "01b26c9b4e30fca5f7fac8f3420fbe98927b9275c85b3b530573891500ddc293",
+      "bytes": 9778,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/rebuilt_geo16/v4.cpp",
+      "path": "geometry-recovery-2026-12-15/rebuilt_geo16/v4.cpp",
+      "expected": "d46f9cbe9955d16c7122ac10c475df577ffa27ff",
+      "actual": "d46f9cbe9955d16c7122ac10c475df577ffa27ff",
+      "sha256": "5cba9c93d5e67906b8ad2a0cebfded9512565a616116d087ec8a14fc401a4f6b",
+      "bytes": 10033,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/checklens.py.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/checklens.py.log",
+      "expected": "219ea5cb7d0bd78992ded1b45405aa8ed1a46a96",
+      "actual": "219ea5cb7d0bd78992ded1b45405aa8ed1a46a96",
+      "sha256": "6861811b33923ef9ac2166f4f6ab833203f5437a2f7bf87f62f778adafdc719a",
+      "bytes": 969,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/checklens3.py.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/checklens3.py.log",
+      "expected": "4ac34dc1dea58eae271bc8080e3aa470c8d0d114",
+      "actual": "4ac34dc1dea58eae271bc8080e3aa470c8d0d114",
+      "sha256": "d7672a51a1921a1ab4e69cae265ffe0689b760f329a9f0215f80775706b7c0d7",
+      "bytes": 971,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/checklens4.py.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/checklens4.py.log",
+      "expected": "b356ac6849275a15adab061bb29ef031d4c0c27b",
+      "actual": "b356ac6849275a15adab061bb29ef031d4c0c27b",
+      "sha256": "72f92001e66c509d907149c36b6efd7c83ef0845302b2d170d8d0ef3db09a5b3",
+      "bytes": 1267,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/enumeration_status.tsv",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/enumeration_status.tsv",
+      "expected": "5376187abfd386c30c266d484a0529e7425817f0",
+      "actual": "5376187abfd386c30c266d484a0529e7425817f0",
+      "sha256": "93cfa1fcb4aa3c0fd2fd1a76b6ee5520e40cbfef7f218160afd5357e16893a3e",
+      "bytes": 97,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/lens1.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/lens1.log",
+      "expected": "0d65ae71d7522acb73d28f40ecf3c1ab9eef721b",
+      "actual": "0d65ae71d7522acb73d28f40ecf3c1ab9eef721b",
+      "sha256": "536d94c320bb07783446b74de9325fc58af41c846787ca63605bbfc6744cbaf7",
+      "bytes": 308,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/lens3.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/lens3.log",
+      "expected": "17c9eae8513fd2370a5ab734b00b904f8110e18f",
+      "actual": "17c9eae8513fd2370a5ab734b00b904f8110e18f",
+      "sha256": "f6d84c7fa49d3267068a41261206e104eef14dbccf48a365023cde197acc8d60",
+      "bytes": 266,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-0_1450.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-0_1450.log",
+      "expected": "16aea86bff196447288a2a81df866159f72a1f7b",
+      "actual": "16aea86bff196447288a2a81df866159f72a1f7b",
+      "sha256": "354b42c8d79e24a7a0515d19b0dbe5df48e8e906936c5f164000601a54f96a33",
+      "bytes": 95,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-1_2330.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-1_2330.log",
+      "expected": "c439b57e0796e42619553d1368f658c9a88e7f7c",
+      "actual": "c439b57e0796e42619553d1368f658c9a88e7f7c",
+      "sha256": "3bf9d7d4348f77dd1af2f6b2ca4c64cbbf70c2bf362f3c24e84e56abfde63025",
+      "bytes": 90,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-1_2540_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-1_2540_easy.log",
+      "expected": "9f6b4631789b101fac03c8c77d2b1e349ac70867",
+      "actual": "9f6b4631789b101fac03c8c77d2b1e349ac70867",
+      "sha256": "1f70f27ad3c3a9654c52e87759daa29a979bc6e8cec1db58681ba037dfeb3022",
+      "bytes": 64,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-2_3120.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-2_3120.log",
+      "expected": "616c06c3bc6fc510d774cef3b38c891bccf4d86a",
+      "actual": "616c06c3bc6fc510d774cef3b38c891bccf4d86a",
+      "sha256": "f129d0fed5ceaf8d111ed1e30c1dff7ce4210706e8dc7d9e0e280f101110cdc0",
+      "bytes": 90,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-2_3730_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-2_3730_easy.log",
+      "expected": "515c9388e0f39da927422df50b667d92962b8d7f",
+      "actual": "515c9388e0f39da927422df50b667d92962b8d7f",
+      "sha256": "4b220ffa3c4ab969ac10594e5de529ba1c5fd310ce804b7a447fab9e97d4cde9",
+      "bytes": 62,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-3_3900.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-3_3900.log",
+      "expected": "2239f997384ac5420db77246eb1bc3c0ba679a67",
+      "actual": "2239f997384ac5420db77246eb1bc3c0ba679a67",
+      "sha256": "a440e55772bd8a80359e3e4d73fd38a6679a205f0f4322db01e8fa8bcf7afb70",
+      "bytes": 89,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-3_4650_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-3_4650_easy.log",
+      "expected": "2a592daeb1c4b14f172d651a20d681a7698f6053",
+      "actual": "2a592daeb1c4b14f172d651a20d681a7698f6053",
+      "sha256": "c937877d137502c122e9554b028bd7b95fec23577f867223cf128dc0f8cd4333",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-3_5100_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-3_5100_easy.log",
+      "expected": "0838179be2b1e493feccf5d4dbbf81fa82d63dcf",
+      "actual": "0838179be2b1e493feccf5d4dbbf81fa82d63dcf",
+      "sha256": "206e466efc056155891a8b7f73955bd88ddfd2af9c17c679a3df3bb621f7719c",
+      "bytes": 64,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-4_4650.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-4_4650.log",
+      "expected": "30a297d1a4f8c4da96f66c42ba8bd518ec677105",
+      "actual": "30a297d1a4f8c4da96f66c42ba8bd518ec677105",
+      "sha256": "5d1310b716e89738fd3c439306def67bfb7f0a68d5f6cf1b04dc057280856900",
+      "bytes": 88,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-4_5300_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-4_5300_easy.log",
+      "expected": "8382e11f992be645156ed06061fc461e98c07e34",
+      "actual": "8382e11f992be645156ed06061fc461e98c07e34",
+      "sha256": "7efe7a57ffe77ab0744bfcaaf910444afe668ff4a53f5202d47181c761f97157",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-4_5450_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-4_5450_easy.log",
+      "expected": "0665e60f3f4d82613f5dbaf4b14c59252b205f38",
+      "actual": "0665e60f3f4d82613f5dbaf4b14c59252b205f38",
+      "sha256": "71cb14fa3e66a738cbf1000892bac29895ab78dffdbadb947ebea6b8c897d387",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-4_5850_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-4_5850_easy.log",
+      "expected": "5cc616f42275304d17c41f4606bedb9bf8d27460",
+      "actual": "5cc616f42275304d17c41f4606bedb9bf8d27460",
+      "sha256": "aef3217c0acc21ca98371a2e81308df979ce1eefcf301fe89e60c34acd81bfc2",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_5300.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_5300.log",
+      "expected": "d5c991e3457251912714f42442de6f08c750e862",
+      "actual": "d5c991e3457251912714f42442de6f08c750e862",
+      "sha256": "d232bf78bd247cc57ba2b58367bb350afa7efdb61bb6001279df73dc4df63477",
+      "bytes": 86,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_5450.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_5450.log",
+      "expected": "0ab63431ec4266e5d34017a268d92a395c71d6eb",
+      "actual": "0ab63431ec4266e5d34017a268d92a395c71d6eb",
+      "sha256": "9c6a77f6b278ca3fd532ac2331aa3e11ff9dbf8b5344767c3e149ac2ec6496ea",
+      "bytes": 89,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_5450_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_5450_easy.log",
+      "expected": "766df6b7885cf178d34262fd31e762c61ae24bb3",
+      "actual": "766df6b7885cf178d34262fd31e762c61ae24bb3",
+      "sha256": "795740a5e56950cd1ac6bab59b1a0f5abd042dff3ae8a45c8573259115101924",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_5850_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_5850_easy.log",
+      "expected": "6acaf3317df1b47b9a5bdd6bf2af925b20df60f1",
+      "actual": "6acaf3317df1b47b9a5bdd6bf2af925b20df60f1",
+      "sha256": "d2f0592d4226749988866a15651be5f5abccbe6ccd39ac578b9cf4162006e89f",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_6950_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-5_6950_easy.log",
+      "expected": "5913089aa830f6f7d50ff53fd3ec37672ff74708",
+      "actual": "5913089aa830f6f7d50ff53fd3ec37672ff74708",
+      "sha256": "0c1aa2c3bcc9e57e4569628bbc7da5a1256e59ee85c12ddd3bd36f5bf430c187",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-6_5450.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-6_5450.log",
+      "expected": "cb5d69f431c5acc532a40de55fd5093c26a24979",
+      "actual": "cb5d69f431c5acc532a40de55fd5093c26a24979",
+      "sha256": "1180cb6dc26da0cdada90c763c447234732c12aaacc711ee6c82dfa3a018ad37",
+      "bytes": 83,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-6_5850.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-6_5850.log",
+      "expected": "b17d095114e480722ccf07d82f67ffc88e8c3dc7",
+      "actual": "b17d095114e480722ccf07d82f67ffc88e8c3dc7",
+      "sha256": "39efc298af1c7021604cf43ee07df8f8e9c3138edf0cab6cbe0d6b97fdd45bc3",
+      "bytes": 85,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-6_6245.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-6_6245.log",
+      "expected": "d9ae074730297f44130f7c0f9bba2be7b779d7dd",
+      "actual": "d9ae074730297f44130f7c0f9bba2be7b779d7dd",
+      "sha256": "193412cd0b824d886e2ac90590e6c9214a4b86b0f62931ffd4f496864f8fc4c4",
+      "bytes": 89,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-6_7500_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-6_7500_easy.log",
+      "expected": "2c043ce3e5ca4e2ca5c3fee69311ea0c31d86e8b",
+      "actual": "2c043ce3e5ca4e2ca5c3fee69311ea0c31d86e8b",
+      "sha256": "80fbd27a70c2251ef48b1b7bbdef2fb02c1e306cb6d416cbf83dc3641d66d365",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-7_6650.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-7_6650.log",
+      "expected": "aa5fb9b51ca4c596210eb4dbc4c9ca76217c3669",
+      "actual": "aa5fb9b51ca4c596210eb4dbc4c9ca76217c3669",
+      "sha256": "2f78ff60f784878115d3fd29b0c12f83b6c7246fdbd6e743eeb3712c986fcb15",
+      "bytes": 85,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-7_7000.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-7_7000.log",
+      "expected": "49d02f5492ba6939c7f719b407180d219f56bea2",
+      "actual": "49d02f5492ba6939c7f719b407180d219f56bea2",
+      "sha256": "cf1359bfbf760aa5bf4ed6d31eccaebb5f5767fd4654c812ff4bdecd06655743",
+      "bytes": 88,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-7_7850_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-7_7850_easy.log",
+      "expected": "7ddbe7f4a96298c1ee4ba4c6394315fdb3bc98e6",
+      "actual": "7ddbe7f4a96298c1ee4ba4c6394315fdb3bc98e6",
+      "sha256": "0ac26445f4aa87666422c6cdcb5219283f6ce05baafb97b238e5d5cf67074978",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-8_7750.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-8_7750.log",
+      "expected": "e85eb11a64b9413e45e6e8ede2c2028e7d2f38a2",
+      "actual": "e85eb11a64b9413e45e6e8ede2c2028e7d2f38a2",
+      "sha256": "38406fef82aef44a88ce1bdecf2a3f1b975c6b764cb71ebf90b318f0a07dd771",
+      "bytes": 87,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-8_7850_easy.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-8_7850_easy.log",
+      "expected": "e9af204445b5ad916ceb608f6e1ce876892159b0",
+      "actual": "e9af204445b5ad916ceb608f6e1ce876892159b0",
+      "sha256": "5867626e5b0b079a7a468800d6bb215607b537fc4083d66fda1da4301483fa71",
+      "bytes": 61,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-9_7850.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/tri-9_7850.log",
+      "expected": "93f83a6d20e569da4f558a6876cbc997bc750f82",
+      "actual": "93f83a6d20e569da4f558a6876cbc997bc750f82",
+      "sha256": "a1f1bf00f74b0e39c3657e6d5906d6f319442d3a3e32e7e246d4f03ab411b3e6",
+      "bytes": 83,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/triangle_status.tsv",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/triangle_status.tsv",
+      "expected": "f69515804fb2d9e7b93167edd5702402a01394f0",
+      "actual": "f69515804fb2d9e7b93167edd5702402a01394f0",
+      "sha256": "a742d7a9637179e0de62131f9cedd6718cfd09de1d761830254d929fb01a915f",
+      "bytes": 468,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/v11.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/v11.log",
+      "expected": "d2e1ccfe2afcedce15ad9172998817006b4e69bf",
+      "actual": "d2e1ccfe2afcedce15ad9172998817006b4e69bf",
+      "sha256": "738249bac16cf99f7d73e7dfc55ad427073e308087fc4c3000b2047df9a969fd",
+      "bytes": 270,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/v3.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/v3.log",
+      "expected": "9cace65f8fba6bacae1c78e2da0b0d621ceac7dd",
+      "actual": "9cace65f8fba6bacae1c78e2da0b0d621ceac7dd",
+      "sha256": "5490c01470bcf558104a6adefc61b765c37e78fd4f9a7d72930efb91f01e1ea8",
+      "bytes": 272,
+      "status": "MATCH"
+    },
+    {
+      "source": "geometry-recovery-2026-12-15/replay-2026-12-15/v4.log",
+      "path": "geometry-recovery-2026-12-15/replay-2026-12-15/v4.log",
+      "expected": "726a6e2dc218d97de9ed5032477d5cb5ce5ab823",
+      "actual": "726a6e2dc218d97de9ed5032477d5cb5ce5ab823",
+      "sha256": "a8d8bcffdafabf83787f6d50dbbdeb83cca5fb3a9e3ae7ef18dc7679550da9f4",
+      "bytes": 233,
+      "status": "MATCH"
+    },
+    {
+      "source": "R21/make_audit_input.py",
+      "path": "R21/make_audit_input.py",
+      "expected": "aa3174aa6752a9f683f1e0988c8ede2fcf187b25",
+      "actual": "aa3174aa6752a9f683f1e0988c8ede2fcf187b25",
+      "sha256": "568c8eba2b0906e2ce2a975b8814288204ffe5635e42499d31be686899425f28",
+      "bytes": 825,
+      "status": "MATCH"
+    },
+    {
+      "source": "dots-recovery/graph-census/verification.log",
+      "path": "dots-recovery/graph-census/verification.log",
+      "expected": "d2045aaa52a926f1896acebb5b620d5d3d12cf3d",
+      "actual": "d2045aaa52a926f1896acebb5b620d5d3d12cf3d",
+      "sha256": "47cb04e1be5012e01d413b81bbcd59d4a3e2881d944b496e1627fc54168539c8",
+      "bytes": 540,
+      "status": "MATCH"
+    },
+    {
+      "source": "R07/Kissing-number-R7-proofs-and-certificates.zip",
+      "path": "R07/Kissing-number-R7-proofs-and-certificates.zip",
+      "expected": "538316d443d3bc713019ef02770dd2edb4c85bb3",
+      "actual": "538316d443d3bc713019ef02770dd2edb4c85bb3",
+      "sha256": "154dae289277c4cc55e59c5937694052844ac3e333a64ee09853ec07845cdfd7",
+      "bytes": 1361869,
+      "status": "MATCH"
+    },
+    {
+      "source": "R08/Kissing-number-R8-proofs-and-certificates.zip",
+      "path": "R08/Kissing-number-R8-proofs-and-certificates.zip",
+      "expected": "d1d190db65b18c137248fa8fcedcae02c5af046e",
+      "actual": "d1d190db65b18c137248fa8fcedcae02c5af046e",
+      "sha256": "45066ce1640a10eeb65351cc8673626163aaed3b774f7c796d9fe32eae3cbc54",
+      "bytes": 1530061,
+      "status": "MATCH"
+    },
+    {
+      "source": "R09/Kissing-number-R9-proofs-and-certificates.zip",
+      "path": "R09/Kissing-number-R9-proofs-and-certificates.zip",
+      "expected": "06217951cc7fa2965e571294835f4336b336afa3",
+      "actual": "06217951cc7fa2965e571294835f4336b336afa3",
+      "sha256": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3",
+      "bytes": 1830564,
+      "status": "MATCH"
+    },
+    {
+      "source": "R10/Kissing-number-R10-proofs-and-certificates.zip",
+      "path": "R10/Kissing-number-R10-proofs-and-certificates.zip",
+      "expected": "bf951e56565eb345a5ebfdbfc205d63a54f104f1",
+      "actual": "bf951e56565eb345a5ebfdbfc205d63a54f104f1",
+      "sha256": "af297c40cbc7a8a43373e9ed0dc95fa105e96dffd5c80eb5791e4b3bfc12c4e5",
+      "bytes": 2807515,
+      "status": "MATCH"
+    },
+    {
+      "source": "R11/Kissing-number-R11-proofs-and-certificates.zip",
+      "sha256": "8bd4ab0bb82d5270ec838c1bae4699c968aa38ecf69039134025f8bdd267cc1e",
+      "original_git_blob": "f19a3a5cc4518cc1e46a3d9158cccfd21873e177",
+      "bytes": 3183186,
+      "parts": [
+        {
+          "path": "R11/Kissing-number-R11-proofs-and-certificates.zip.parts/part-000.bin",
+          "expected": "75d68d179a1483d4d1085722d6c0595da2cdf2e3",
+          "actual": "75d68d179a1483d4d1085722d6c0595da2cdf2e3",
+          "bytes": 1500000
+        },
+        {
+          "path": "R11/Kissing-number-R11-proofs-and-certificates.zip.parts/part-001.bin",
+          "expected": "5da950780786125e6a9764d2dbfd87548d3e7454",
+          "actual": "5da950780786125e6a9764d2dbfd87548d3e7454",
+          "bytes": 1500000
+        },
+        {
+          "path": "R11/Kissing-number-R11-proofs-and-certificates.zip.parts/part-002.bin",
+          "expected": "a2e95ceb0a6bb34fe934463334607675a8614180",
+          "actual": "a2e95ceb0a6bb34fe934463334607675a8614180",
+          "bytes": 183186
+        }
+      ],
+      "status": "MATCH_SPLIT"
+    },
+    {
+      "source": "R12/Kissing-number-R12-proofs-and-certificates.zip",
+      "sha256": "35ee588ae725416a441f083f3bbb86a6ef06d06347f62884a24816c37a2fa4b0",
+      "original_git_blob": "96435aa780edaa234efe63dbde8d9db6012c878f",
+      "bytes": 3446366,
+      "parts": [
+        {
+          "path": "R12/Kissing-number-R12-proofs-and-certificates.zip.parts/part-000.bin",
+          "expected": "bcc700c830bde9ef8a1f226d62a4a25bd4836518",
+          "actual": "bcc700c830bde9ef8a1f226d62a4a25bd4836518",
+          "bytes": 1500000
+        },
+        {
+          "path": "R12/Kissing-number-R12-proofs-and-certificates.zip.parts/part-001.bin",
+          "expected": "9cc605613f791da9cd6d08bea19f286656b1aee2",
+          "actual": "9cc605613f791da9cd6d08bea19f286656b1aee2",
+          "bytes": 1500000
+        },
+        {
+          "path": "R12/Kissing-number-R12-proofs-and-certificates.zip.parts/part-002.bin",
+          "expected": "e040da94257f2e00de522e66db1324534e71da35",
+          "actual": "e040da94257f2e00de522e66db1324534e71da35",
+          "bytes": 446366
+        }
+      ],
+      "status": "MATCH_SPLIT"
+    },
+    {
+      "source": "R13/Kissing-number-R13-proofs-and-certificates.zip",
+      "sha256": "40c2365f456dd257c039b95e1a665959939a7feead52e46e61e012ceab1273db",
+      "original_git_blob": "8f5c582a5d56905a0cee98b151f848a461bc5697",
+      "bytes": 3802641,
+      "parts": [
+        {
+          "path": "R13/Kissing-number-R13-proofs-and-certificates.zip.parts/part-000.bin",
+          "expected": "4d14cbba178171c12cd5f239c46ab3ad4cbae2ed",
+          "actual": "4d14cbba178171c12cd5f239c46ab3ad4cbae2ed",
+          "bytes": 1500000
+        },
+        {
+          "path": "R13/Kissing-number-R13-proofs-and-certificates.zip.parts/part-001.bin",
+          "expected": "34c49e344722461b2bd029cf6b592ccf005a73e4",
+          "actual": "34c49e344722461b2bd029cf6b592ccf005a73e4",
+          "bytes": 1500000
+        },
+        {
+          "path": "R13/Kissing-number-R13-proofs-and-certificates.zip.parts/part-002.bin",
+          "expected": "1eda628d6fe30d354e12ddfe7532b3683f1c6a99",
+          "actual": "1eda628d6fe30d354e12ddfe7532b3683f1c6a99",
+          "bytes": 802641
+        }
+      ],
+      "status": "MATCH_SPLIT"
+    }
+  ],
+  "summary": {
+    "transport_entries": 88,
+    "whole_file_matches": 85,
+    "lossless_split_matches": 3,
+    "split_parts_matched": 9,
+    "standalone_original_text_matches": 39,
+    "mismatches": 0
+  },
+  "standalone_originals": [
+    {
+      "path": "R01/Kissing-number-research-2026-12-13.md",
+      "git_blob": "969fb01c65173b361721f0ec1eff885d1d611ceb",
+      "bytes": 21580
+    },
+    {
+      "path": "R02/Kissing-number-R2-report.md",
+      "git_blob": "41dffb5f0006c219748f9102c4082e15924d7ab5",
+      "bytes": 21859
+    },
+    {
+      "path": "R03/Kissing-number-R3-report.md",
+      "git_blob": "42186272424411f3de66735610a79db68b031601",
+      "bytes": 17054
+    },
+    {
+      "path": "R04/Kissing-number-R4-report.md",
+      "git_blob": "0a24a03c0612500e3d87179c945bc0d2bf5fb901",
+      "bytes": 12930
+    },
+    {
+      "path": "R05/Kissing-number-R5-report.md",
+      "git_blob": "bd5d3bb894fa0a74b9799ae40df19c4d5f5cb09f",
+      "bytes": 15780
+    },
+    {
+      "path": "R06/Kissing-number-R6-report.md",
+      "git_blob": "86d5eff99705072da774b9c45486c4d41178bcae",
+      "bytes": 19624
+    },
+    {
+      "path": "R07/Kissing-number-R7-report.md",
+      "git_blob": "1fb721814b09080e494532e78efb072b39975f08",
+      "bytes": 12584
+    },
+    {
+      "path": "R08/Kissing-number-R8-report.md",
+      "git_blob": "c7a0bdc89e9299df2f3c7780c9503287e4dce242",
+      "bytes": 17874
+    },
+    {
+      "path": "R08/Kissing-number-R8-verification.json",
+      "git_blob": "d5f8f937d82f65f34376484c1077776075426bcc",
+      "bytes": 11125
+    },
+    {
+      "path": "R09/Kissing-number-R9-report.md",
+      "git_blob": "1a684461a96686e4cc2b147c4d29555c5d47e009",
+      "bytes": 11562
+    },
+    {
+      "path": "R09/Kissing-number-R9-verification.json",
+      "git_blob": "7a71e9c6bedacd3221419afa0e1366a578230db8",
+      "bytes": 7683
+    },
+    {
+      "path": "R10/Kissing-number-R10-report.md",
+      "git_blob": "16854803617255b72eac947122031002c665fc95",
+      "bytes": 14354
+    },
+    {
+      "path": "R10/Kissing-number-R10-verification.json",
+      "git_blob": "2b47d6a48f569459dd84e09f65a67f8df02c4c26",
+      "bytes": 8381
+    },
+    {
+      "path": "R11/Kissing-number-R11-report.md",
+      "git_blob": "ab7ac429155e76eac48c44ee31c5f36151e0b7bc",
+      "bytes": 19043
+    },
+    {
+      "path": "R11/Kissing-number-R11-verification.json",
+      "git_blob": "f2136d6fc480d852493bdabf17a05aa91c003c14",
+      "bytes": 9815
+    },
+    {
+      "path": "R12/Kissing-number-R12-report.md",
+      "git_blob": "3c5d135bef691802c4525c62f46c50f05ee7d49a",
+      "bytes": 21864
+    },
+    {
+      "path": "R12/Kissing-number-R12-verification.json",
+      "git_blob": "cbbc81a6f5d8653cb236afdb7d075fd931716cf8",
+      "bytes": 10606
+    },
+    {
+      "path": "R13/Kissing-number-R13-report.md",
+      "git_blob": "d12bc117bd89a9aa8558077f83d904469725f5aa",
+      "bytes": 16997
+    },
+    {
+      "path": "R13/Kissing-number-R13-verification.json",
+      "git_blob": "95164a592cb2f2aef06762c01f55ba33d694949b",
+      "bytes": 15825
+    },
+    {
+      "path": "R14/Kissing-number-R14-report.md",
+      "git_blob": "57b0d4966c2fd335891aaa435a0508683d970f48",
+      "bytes": 10533
+    },
+    {
+      "path": "R15/Kissing-number-R15-report.md",
+      "git_blob": "f4948a23c958289fd532ed0a15fcdf7537e0ae70",
+      "bytes": 22641
+    },
+    {
+      "path": "R16/Kissing-number-R16-report.md",
+      "git_blob": "91bb7ad2e3968206966678fc4507e7b4ed8af818",
+      "bytes": 20047
+    },
+    {
+      "path": "R18/Kissing-number-R18-report.md",
+      "git_blob": "1c4c50ba54bfeecf20e8a051c0f9e4a207fe90ce",
+      "bytes": 12868
+    },
+    {
+      "path": "R19/Kissing-number-R19-report.md",
+      "git_blob": "d018a838804cc5a0c53b901cfe91a5dea86fccfa",
+      "bytes": 14223
+    },
+    {
+      "path": "R19/Kissing-number-R19-verification.json",
+      "git_blob": "7405e95a5b66df5c2ea02849ccfaba8ee2bf23d9",
+      "bytes": 30052
+    },
+    {
+      "path": "R20/Kissing-number-R20-report.md",
+      "git_blob": "3a61bdab196697cfb335b23dcc0a1bcef4d14eb3",
+      "bytes": 10834
+    },
+    {
+      "path": "R20/Kissing-number-R20-verification.json",
+      "git_blob": "4cb2f6bc5e7b273fc1c99377faf1afc4411ad94d",
+      "bytes": 92305
+    },
+    {
+      "path": "R21/audit_joint.cpp",
+      "git_blob": "a0b2eef941596f86200fab5c81d156912e1b3312",
+      "bytes": 1292
+    },
+    {
+      "path": "R21/exact.py",
+      "git_blob": "0454cdbddf7dcbbd4e7da7d4d4de861e7bce0b45",
+      "bytes": 2232
+    },
+    {
+      "path": "R21/shift_data.json",
+      "git_blob": "f428859cbc65b5607abb74310a18af25314418ea",
+      "bytes": 28038
+    },
+    {
+      "path": "R21/verification_full.json",
+      "git_blob": "c8e122816095a242417daba49ea71ef93982e3e6",
+      "bytes": 149541
+    },
+    {
+      "path": "R21/verification_zero.json",
+      "git_blob": "ed671747abcea65f20ee0495a10e551686211d64",
+      "bytes": 116073
+    },
+    {
+      "path": "R21/verify_r21.py",
+      "git_blob": "3f861598b8a12887127b49d056977f71586bfbf1",
+      "bytes": 11714
+    },
+    {
+      "path": "R21/zero_data.json",
+      "git_blob": "0fe3433506d8a2e4e9bb9c3aca7f19ad8bac801b",
+      "bytes": 28009
+    },
+    {
+      "path": "R22/Kissing-number-R22-report.md",
+      "git_blob": "0d0ffd6742d49d93c9fbf07f4ed915d341653e2a",
+      "bytes": 24618
+    },
+    {
+      "path": "R22/Kissing-number-R22-verification.json",
+      "git_blob": "26fc1b5ba9808914528b2c4ce51dc2b56e727029",
+      "bytes": 8194
+    },
+    {
+      "path": "R23/Kissing-number-R23-report.md",
+      "git_blob": "2bf6f7205c5f973f8933c6eacef668a97dca310d",
+      "bytes": 22746
+    },
+    {
+      "path": "R24/Kissing-number-R24-report.md",
+      "git_blob": "927721d13e5b6e1cf79d87ad719ae57b68a9326e",
+      "bytes": 20620
+    },
+    {
+      "path": "R24/Kissing-number-R24-verification.json",
+      "git_blob": "544b53fa3bd8aed761cf5883979c8904df8f5eef",
+      "bytes": 7053
+    }
+  ],
+  "notes": [
+    "Standalone files were independently compared with their locally computed Git blob hashes in the preceding audit; all 39 matched.",
+    "R11–R13 were locally reassembled from the same nine chunks; complete original SHA-256 and ZIP CRC checks passed.",
+    "The original 72-entry recovery SHA-256 manifest is preserved separately. The 88 transport entries additionally cover new replay and extracted geometry material.",
+    "No inference of geometric exclusion follows from file integrity. See MISSING_CERTIFICATES.md."
+  ]
+}

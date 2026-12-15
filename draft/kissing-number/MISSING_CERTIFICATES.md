@@ -1,0 +1,14 @@
+# Unresolved certificate recovery — 2026-12-15
+
+All located original R01–R24 evidence and the located geometry bundle have been archived losslessly (R17 has an analytic reconstruction rather than an original archive). This closes the located-file transport backlog, not every mathematical proof gap.
+
+| Item | Current evidence | Required closure |
+|---|---|---|
+| 17 antipodal pairs, C7 residual graph | Fresh graph census finds six order-7 candidates. The earlier Dots discussion reported 54 contact arrangements and an interval certificate with 105001 leaves. The original exact arrangement definitions, complete leaf data and checker have not been located together. | Recover original source/data or independently derive complete arrangements and rerun a sound exact interval proof. Do not treat the reported count as a verified certificate. |
+| Remaining order-7 geometric cases | The six graph classes are verified, but the full set of geometric exclusions for the other five has not been independently reconstructed here. | Recover and replay individual geometric proofs. |
+| 16 antipodal pairs, nine residual points | All 170 candidate graph classes are reconstructed. Earlier Dots reported 87 geometric exclusions and a later recovery of 56; exact original graph-ID correspondence and complete per-class proof data are not available in this archive. | Establish a canonical graph mapping, recover or regenerate each exact geometric exclusion, and produce a per-class independently checked ledger. Do not infer that exactly 31 files are missing from those historical counts. |
+| C9 shallow-depth interval certificate | Earlier Dots reported a 55330-leaf certificate; the original standalone checker/leaf data and exact domain specification were not located as a complete reproducible proof in this recovery. | Recover or regenerate the full domain, interval cover, leaf data and verifier. |
+| Consequence for 42 points and antipodal-pair bounds | Earlier claims depend on the geometric exclusion chain. | Re-establish the prerequisite certificates and audit the logical implications before treating the consequence as independently verified. |
+| Geometry enumeration replays | Fresh polynomial checks and 27 interval tests passed, six C++ sources compiled; five main enumeration replays timed out at the short time limit. | Run longer, preserve complete outputs and verify exact correspondence to the claimed results. |
+
+The historical counts above are recovery targets from prior research discussions, not newly established theorems. No global proof or new unconditional kissing-number bound is claimed by this archival audit.
