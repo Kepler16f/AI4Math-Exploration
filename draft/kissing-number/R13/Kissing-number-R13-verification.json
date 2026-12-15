@@ -1,0 +1,356 @@
+{
+  "status": "PASS",
+  "research_round": 13,
+  "target_kissing_dimension": 5,
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "new_exact_jobs": 7,
+  "inherited_exact_jobs": 64,
+  "complete_exact_jobs": 71,
+  "source_and_fresh_certificates_identical": true,
+  "all_final_source_and_fresh_manifest_entries_rechecked": 80,
+  "archive_entries": 81,
+  "release_files": {
+    "Kissing-number-R13-report.md": {
+      "bytes": 16997,
+      "sha256": "f4d2fb1dae8e7a26de4eefcde0109e19fe5ab8bc483819ffa73a1a46e28f01d7"
+    },
+    "Kissing-number-R13-proofs-and-certificates.zip": {
+      "bytes": 3802641,
+      "sha256": "40c2365f456dd257c039b95e1a665959939a7feead52e46e61e012ceab1273db"
+    }
+  },
+  "manifest_sha256": "84f7aa03de1be96559665a9839b0b993944939f095ac6a9dcf35d38cc1d2ae3e",
+  "runtime": {
+    "python": "3.12.16",
+    "sympy": "1.14.0",
+    "python_flint": "0.9.0"
+  },
+  "principal_mathematical_results": [
+    {
+      "name": "Full antisymmetric-singular reflection positive-moment exclusion",
+      "domain": "0<s=(1+t)/2<1/4, p^2<s, k!=0; original odd 2x2 block singular",
+      "conclusion": "Every compatible solution has invertible even block. If mu>=1/4, L(X^4)<0 or L(X^2(Y-Z)^2)<0. All odd affine parameters included.",
+      "proof_certificate_nodes": 2599,
+      "main_tree_leaves": 1299,
+      "canonical_named_checks": 80,
+      "independent_named_checks": 116
+    },
+    {
+      "name": "Negative-b zero-endpoint restrictions",
+      "conclusions": [
+        "b=-1/2 excluded",
+        "For -1/2<b<0, negative node4 sheet and B outside [min(A,C),max(A,C)]",
+        "For b<-1/2, positive node4 sheet, two allowed orders, and tau^2>T(-b)"
+      ],
+      "identity_checks": 34,
+      "whole_single_zero_branch_excluded": false
+    },
+    {
+      "name": "Actual weights and stress restrictions",
+      "conclusions": [
+        "Four circle equations uniquely determine actual normalized weights when positive solution exists in general position",
+        "D012*D134>0 and D123*D024>0 under the inherited rank2 PSD stress",
+        "Xi*J>0 and min(hprime(g03),hprime(g24),hprime(g14))<0"
+      ],
+      "exact_checks": 55
+    },
+    {
+      "name": "Positive-b actual-weight elimination and derivative sign",
+      "conclusions": [
+        "Actual weights, residual root and curvature threshold have explicit rational expressions",
+        "Endpoint3 contact derivative is negative throughout the stated continuous chart domain",
+        "The residual root must satisfy 0<rho<min(t3,U)"
+      ],
+      "identity_checks": [
+        36,
+        7
+      ],
+      "full_reduced_system_infeasibility_proved": false
+    },
+    {
+      "name": "Compatible symmetric-only singular formal witness",
+      "exact_parameter": "s=1/5; v is a degree17 polynomial root isolated in (7/500,3/200)",
+      "even_rank": 4,
+      "homogeneous_even_rank": 3,
+      "odd_block_invertible": true,
+      "original_seven_affine_equations_reconstructed": true,
+      "selected_representative_mu_strictly_above_one_quarter": true,
+      "selected_representative_has_negative_principal_moment_minor": true,
+      "positive_measure_or_five_node_support_claimed": false
+    }
+  ],
+  "scope": {
+    "analytic_proofs_are_required": true,
+    "numerical_search_used_as_nonexistence_proof": false,
+    "lean_formalization": false,
+    "external_peer_review": false,
+    "priority_claim": false,
+    "full_five_point_auxiliary_inequality_proved": false,
+    "general_41_point_bridge_proved": false,
+    "new_kissing_number_bound": false,
+    "public_repository_modified": false,
+    "remaining_branches": [
+      "double-positive-multiplier single-zero and zero-free cases",
+      "single-positive-multiplier general nonsingular and singular moment families",
+      "positivity and all support conditions on compatible affine solutions",
+      "arbitrary 41-point configurations beyond the existing antipodal-pair bridge"
+    ]
+  },
+  "source_replay": {
+    "status": "PASS",
+    "new_exact_jobs": 7,
+    "inherited_exact_jobs": 64,
+    "total_exact_jobs": 71,
+    "distribution_manifest_files_verified": 0,
+    "new_jobs": [
+      {
+        "name": "01_full_reflection_odd_singular",
+        "script": "moments/verify_full_reflection_singular.py",
+        "certificate": "moments/full_reflection_singular_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "513533a77b7d867a293067c34b2b5882696ae82565a58b926ada6fc75af66c84",
+        "canonical_certificate_sha256": "557780b2dce043b0eaa88f63f8b95b317d67d43e5bf4dcb9f5e662c6e65f488b",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "02_negative_b_single_zero",
+        "script": "main/verify_negative_b_single_zero.py",
+        "certificate": "main/negative_b_single_zero_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "0d25d3cf85936edbb48c390509d63f68c05326d05af7da6a8ab62bb937303004",
+        "canonical_certificate_sha256": "300ff0808de03a100814e3c94a8dea1404d678e6d0c1d696f257eec79cf0a71b",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "03_contact_weight_and_stress",
+        "script": "stationary/verify_contact_weight_and_stress_restrictions.py",
+        "certificate": "stationary/contact_weight_and_stress_restrictions_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "e50de32d0f5a94d0fcea88dade2e9899c63fcef2375812c39e7010488ab27ec9",
+        "canonical_certificate_sha256": "84cc795c8204733219d1540534371247fb5ef0266f7564b42d39cc6169e68eec",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "04_positive_b_actual_weight_elimination",
+        "script": "single_positive/verify_actual_weight_rational_elimination.py",
+        "certificate": "single_positive/actual_weight_rational_elimination_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "54f1cf55023a92df2c87dc5e3a088eb6458c74af6c6d960643630c3033d07522",
+        "canonical_certificate_sha256": "f5a4775a689e0bb641fcd4ff0368eaa8579560eded5c0239cd9e850a30f79736",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "05_positive_b_endpoint3_jet",
+        "script": "single_positive/verify_endpoint3_jet_negative.py",
+        "certificate": "single_positive/endpoint3_jet_negative_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "f8b7624e28b1f3eba3631ea2d11bb6a2e862293236eb2653c548fbbe3b885906",
+        "canonical_certificate_sha256": "b33348598dc45e13f718932ab0671c496544d99d4e1edf6964278f72e2d44446",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "06_full_reflection_independent_audit",
+        "script": "stationary/audit_full_reflection_singular.py",
+        "certificate": "stationary/full_reflection_singular_independent_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "99c43f52387a73dec61fca55828b99ffd5da74330d0a4e7b2b9560397e2ca880",
+        "canonical_certificate_sha256": "65af8c407789b91b4eb6ae0c88abcd98e48f1dd5cd2d598485f1e09b68244bca",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "07_symmetric_only_compatible_formal_witness",
+        "script": "moments/next_symmetric_only_witness.py",
+        "certificate": "moments/next_symmetric_only_witness.json",
+        "arithmetic": "sympy",
+        "source_sha256": "c7ca18a3ff93b4531fddd8aaf682d6cc1a54cdb744c68008977b3083d48b2d9a",
+        "canonical_certificate_sha256": "62c403e16761e435c155d7893464de71969ea3ac4e778cdfbe171ebf3f138125",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      }
+    ],
+    "baseline": {
+      "status": "PASS",
+      "job_count": 64,
+      "R12_archive_sha256": "35ee588ae725416a441f083f3bbb86a6ef06d06347f62884a24816c37a2fa4b0",
+      "R12_manifest_entries": 164,
+      "older_baseline": {
+        "status": "PASS",
+        "job_count": 55,
+        "R11_archive_sha256": "8bd4ab0bb82d5270ec838c1bae4699c968aa38ecf69039134025f8bdd267cc1e",
+        "R11_manifest_entries": 160,
+        "older_baseline": {
+          "status": "PASS",
+          "job_count": 43,
+          "R10_archive_sha256": "af297c40cbc7a8a43373e9ed0dc95fa105e96dffd5c80eb5791e4b3bfc12c4e5",
+          "R10_manifest_entries": 144,
+          "older_baseline": {
+            "status": "PASS",
+            "job_count": 32,
+            "R9_archive_sha256": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3",
+            "R9_manifest_entries": 102,
+            "older_baseline": {
+              "status": "PASS",
+              "job_count": 21,
+              "R8_archive_sha256": "45066ce1640a10eeb65351cc8673626163aaed3b774f7c796d9fe32eae3cbc54",
+              "R8_manifest_entries": 71,
+              "older_manifest_entries": {
+                "R7": 103,
+                "R6": 106
+              },
+              "details": "r8/validation_summary.json"
+            },
+            "details": "r9/validation_summary.json"
+          },
+          "details": "r10/validation_summary.json"
+        },
+        "details": "r11/validation_summary.json"
+      },
+      "details": "r12/validation_summary.json"
+    },
+    "all_rebuilt_certificates_match_shipped": true,
+    "runtime_seconds": 204.9919457270007,
+    "scope": "Exact algebra and finite certificates plus authenticated dependency replay. The analytic proofs remain necessary. No Lean formalization, global five-point proof, or new kissing-number bound is claimed."
+  },
+  "fresh_extraction_replay": {
+    "status": "PASS",
+    "new_exact_jobs": 7,
+    "inherited_exact_jobs": 64,
+    "total_exact_jobs": 71,
+    "distribution_manifest_files_verified": 80,
+    "new_jobs": [
+      {
+        "name": "01_full_reflection_odd_singular",
+        "script": "moments/verify_full_reflection_singular.py",
+        "certificate": "moments/full_reflection_singular_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "513533a77b7d867a293067c34b2b5882696ae82565a58b926ada6fc75af66c84",
+        "canonical_certificate_sha256": "557780b2dce043b0eaa88f63f8b95b317d67d43e5bf4dcb9f5e662c6e65f488b",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "02_negative_b_single_zero",
+        "script": "main/verify_negative_b_single_zero.py",
+        "certificate": "main/negative_b_single_zero_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "0d25d3cf85936edbb48c390509d63f68c05326d05af7da6a8ab62bb937303004",
+        "canonical_certificate_sha256": "300ff0808de03a100814e3c94a8dea1404d678e6d0c1d696f257eec79cf0a71b",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "03_contact_weight_and_stress",
+        "script": "stationary/verify_contact_weight_and_stress_restrictions.py",
+        "certificate": "stationary/contact_weight_and_stress_restrictions_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "e50de32d0f5a94d0fcea88dade2e9899c63fcef2375812c39e7010488ab27ec9",
+        "canonical_certificate_sha256": "84cc795c8204733219d1540534371247fb5ef0266f7564b42d39cc6169e68eec",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "04_positive_b_actual_weight_elimination",
+        "script": "single_positive/verify_actual_weight_rational_elimination.py",
+        "certificate": "single_positive/actual_weight_rational_elimination_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "54f1cf55023a92df2c87dc5e3a088eb6458c74af6c6d960643630c3033d07522",
+        "canonical_certificate_sha256": "f5a4775a689e0bb641fcd4ff0368eaa8579560eded5c0239cd9e850a30f79736",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "05_positive_b_endpoint3_jet",
+        "script": "single_positive/verify_endpoint3_jet_negative.py",
+        "certificate": "single_positive/endpoint3_jet_negative_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "f8b7624e28b1f3eba3631ea2d11bb6a2e862293236eb2653c548fbbe3b885906",
+        "canonical_certificate_sha256": "b33348598dc45e13f718932ab0671c496544d99d4e1edf6964278f72e2d44446",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "06_full_reflection_independent_audit",
+        "script": "stationary/audit_full_reflection_singular.py",
+        "certificate": "stationary/full_reflection_singular_independent_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "99c43f52387a73dec61fca55828b99ffd5da74330d0a4e7b2b9560397e2ca880",
+        "canonical_certificate_sha256": "65af8c407789b91b4eb6ae0c88abcd98e48f1dd5cd2d598485f1e09b68244bca",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      },
+      {
+        "name": "07_symmetric_only_compatible_formal_witness",
+        "script": "moments/next_symmetric_only_witness.py",
+        "certificate": "moments/next_symmetric_only_witness.json",
+        "arithmetic": "sympy",
+        "source_sha256": "c7ca18a3ff93b4531fddd8aaf682d6cc1a54cdb744c68008977b3083d48b2d9a",
+        "canonical_certificate_sha256": "62c403e16761e435c155d7893464de71969ea3ac4e778cdfbe171ebf3f138125",
+        "returncode": 0,
+        "matches_shipped_certificate": true,
+        "isolated_workspace": true
+      }
+    ],
+    "baseline": {
+      "status": "PASS",
+      "job_count": 64,
+      "R12_archive_sha256": "35ee588ae725416a441f083f3bbb86a6ef06d06347f62884a24816c37a2fa4b0",
+      "R12_manifest_entries": 164,
+      "older_baseline": {
+        "status": "PASS",
+        "job_count": 55,
+        "R11_archive_sha256": "8bd4ab0bb82d5270ec838c1bae4699c968aa38ecf69039134025f8bdd267cc1e",
+        "R11_manifest_entries": 160,
+        "older_baseline": {
+          "status": "PASS",
+          "job_count": 43,
+          "R10_archive_sha256": "af297c40cbc7a8a43373e9ed0dc95fa105e96dffd5c80eb5791e4b3bfc12c4e5",
+          "R10_manifest_entries": 144,
+          "older_baseline": {
+            "status": "PASS",
+            "job_count": 32,
+            "R9_archive_sha256": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3",
+            "R9_manifest_entries": 102,
+            "older_baseline": {
+              "status": "PASS",
+              "job_count": 21,
+              "R8_archive_sha256": "45066ce1640a10eeb65351cc8673626163aaed3b774f7c796d9fe32eae3cbc54",
+              "R8_manifest_entries": 71,
+              "older_manifest_entries": {
+                "R7": 103,
+                "R6": 106
+              },
+              "details": "r8/validation_summary.json"
+            },
+            "details": "r9/validation_summary.json"
+          },
+          "details": "r10/validation_summary.json"
+        },
+        "details": "r11/validation_summary.json"
+      },
+      "details": "r12/validation_summary.json"
+    },
+    "all_rebuilt_certificates_match_shipped": true,
+    "runtime_seconds": 155.09796527700018,
+    "scope": "Exact algebra and finite certificates plus authenticated dependency replay. The analytic proofs remain necessary. No Lean formalization, global five-point proof, or new kissing-number bound is claimed."
+  }
+}

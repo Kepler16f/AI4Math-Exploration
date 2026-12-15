@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "round": "R12",
+  "date": "2026-12-14",
+  "target_dimension": 5,
+  "artifacts": {
+    "report": {
+      "filename": "Kissing-number-R12-report.md",
+      "bytes": 21864,
+      "sha256": "82c6e740a9c4c9040b53cb7a5e970f95e95395bc93dac4aea6137f87ef98d9b1"
+    },
+    "proof_archive": {
+      "filename": "Kissing-number-R12-proofs-and-certificates.zip",
+      "bytes": 3446366,
+      "sha256": "35ee588ae725416a441f083f3bbb86a6ef06d06347f62884a24816c37a2fa4b0",
+      "zip_entries": 165,
+      "manifest_entries": 164,
+      "manifest_sha256": "c2a52b19ca4e84dec2e21f50913adfad50bdbd38b32013441e52c1f95c83c604"
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "sympy": "1.14.0",
+    "python_flint": "0.9.0",
+    "assertions_enabled": true
+  },
+  "source_replay": {
+    "status": "PASS",
+    "new_exact_jobs": 9,
+    "inherited_exact_jobs": 55,
+    "total_exact_jobs": 64,
+    "all_rebuilt_certificates_match_shipped": true,
+    "runtime_seconds": 46.18652823000048,
+    "summary_sha256": "f72eb2479d4663988a7df6f081dd0ea83c2561537c1ef9d5091d96548e6bf387",
+    "in_archive_logs": "kissing_round12/validation/source",
+    "manifest_phase": "Source replay preceded final distribution manifest; freshly extracted replay verifies every final manifest entry."
+  },
+  "fresh_archive_replay": {
+    "status": "PASS",
+    "new_exact_jobs": 9,
+    "inherited_exact_jobs": 55,
+    "total_exact_jobs": 64,
+    "distribution_manifest_files_verified": 164,
+    "new_jobs": [
+      {
+        "name": "01_positive_rank_fiber",
+        "script": "main/verify_positive_fiber.py",
+        "certificate": "main/positive_fiber_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "ab3bd89d3ae0e969e0feff99ea46ddfcb870f63878c9118d825eeea825ee7996",
+        "canonical_certificate_sha256": "66892f367cfe4f478a55618ab48698b1115360207de6b852deb7d012f29f41f4",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      },
+      {
+        "name": "02_positive_reverse_jet",
+        "script": "positive/verify_no_positive_Y_zero.py",
+        "certificate": "positive/no_positive_Y_zero_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "f65c37c0ac55229d13c9d43d1095900bf5f81e4e011bac1cb127854425016c51",
+        "canonical_certificate_sha256": "06d6dbb2c8be1ef08dad12087304c44d1f09604a4a3caace11659cb01b7995a8",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      },
+      {
+        "name": "03_negative_outer_first_order",
+        "script": "negative/verify_negative_outer_first_order_exclusion.py",
+        "certificate": "negative/negative_outer_first_order_exclusion_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "71818807dece661e322480783f4a86ef9618131104d8ca69e5569b5dac67eb64",
+        "canonical_certificate_sha256": "a16d8c8c3198cc1c588b688e0cb6b0f79431b595690dc8f363cbe0f1c14cf934",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      },
+      {
+        "name": "04_negative_outer_independent_audit",
+        "script": "positive/audit_negative_first_order.py",
+        "certificate": "positive/negative_first_order_independent_audit.json",
+        "arithmetic": "sympy",
+        "source_sha256": "053b9a1d6aedb55fbb5cfb8c84e87fd4feeaf29d5032ea0d39f57018fb8cd919",
+        "canonical_certificate_sha256": "81b3a8a0804725e9f9937dcc07c8006c4811d9978ffff9914cba3cfff8b8fb7f",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      },
+      {
+        "name": "05_contact_circle_orientation",
+        "script": "positive/verify_contact_circle_orientation_obstruction.py",
+        "certificate": "positive/contact_circle_orientation_obstruction_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "2e657e4acfbf386611b7b25288d595c9495442f14890e4866b13b4269db462e2",
+        "canonical_certificate_sha256": "32aa4c90d64fd8eb9dd39a9274f50d1824194c8557507569dc6e8bbf1324dd64",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      },
+      {
+        "name": "06_single_zero_positive_b_order",
+        "script": "positive/verify_single_zero_positive_b_order.py",
+        "certificate": "positive/single_zero_positive_b_order_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "ae7bdc7fcc7b3280fc108cc8abf1e5842448c7ec6209c76a5dddd411fa276ad2",
+        "canonical_certificate_sha256": "baa9c34e4a9d8f8a82c4a3d97241091a27c38bf2265d50f0bcfd03607ade259d",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      },
+      {
+        "name": "07_reflection_singular_wedge",
+        "script": "singular/verify_reflection_singular_wedge.py",
+        "certificate": "singular/reflection_singular_wedge_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "eb6af9a7b01633f5350f1d03f15cef3825299d4a39f8704a7c0f9a8ad044c43e",
+        "canonical_certificate_sha256": "bcbc57349c5b93de7d18c32402aaa612bc6866ab9304cbb2878e4e0b8ac353ad",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      },
+      {
+        "name": "08_reflection_wedge_independent_audit",
+        "script": "negative/audit_reflection_singular_wedge.py",
+        "certificate": "negative/reflection_singular_wedge_independent_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "32cc8c502a3b46fade73dab6e3c01a9035d6fb97c476b84d8c3468730fb893ce",
+        "canonical_certificate_sha256": "5689e492666f4b8ce9bab4c29e2acc67cdb8ac47eedfacd6d5515c6ea929c4c4",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      },
+      {
+        "name": "09_single_zero_residual_reduction",
+        "script": "positive/verify_single_zero_positive_b_residual.py",
+        "certificate": "positive/single_zero_positive_b_residual_verification.json",
+        "arithmetic": "sympy",
+        "source_sha256": "40f5cd5d9bbd687a240e9008c9a0db3a961f964caf7b3b3dd5410dd9173ec6f1",
+        "canonical_certificate_sha256": "e884f6bd0e11f7ad12a5352bb50bb290dbea3cdcca7a9e7d389d5de4c43c1384",
+        "returncode": 0,
+        "matches_shipped_certificate": true
+      }
+    ],
+    "baseline": {
+      "status": "PASS",
+      "job_count": 55,
+      "R11_archive_sha256": "8bd4ab0bb82d5270ec838c1bae4699c968aa38ecf69039134025f8bdd267cc1e",
+      "R11_manifest_entries": 160,
+      "older_baseline": {
+        "status": "PASS",
+        "job_count": 43,
+        "R10_archive_sha256": "af297c40cbc7a8a43373e9ed0dc95fa105e96dffd5c80eb5791e4b3bfc12c4e5",
+        "R10_manifest_entries": 144,
+        "older_baseline": {
+          "status": "PASS",
+          "job_count": 32,
+          "R9_archive_sha256": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3",
+          "R9_manifest_entries": 102,
+          "older_baseline": {
+            "status": "PASS",
+            "job_count": 21,
+            "R8_archive_sha256": "45066ce1640a10eeb65351cc8673626163aaed3b774f7c796d9fe32eae3cbc54",
+            "R8_manifest_entries": 71,
+            "older_manifest_entries": {
+              "R7": 103,
+              "R6": 106
+            },
+            "details": "r8/validation_summary.json"
+          },
+          "details": "r9/validation_summary.json"
+        },
+        "details": "r10/validation_summary.json"
+      },
+      "details": "r11/validation_summary.json"
+    },
+    "all_rebuilt_certificates_match_shipped": true,
+    "runtime_seconds": 62.07656759499969,
+    "scope": "Exact algebra and finite certificates plus authenticated dependency replay. The analytic proofs remain necessary. No Lean formalization, global five-point proof, or new kissing-number bound is claimed."
+  },
+  "fresh_replay_summary_sha256": "7f949c5a37b3fcbac2c1f946780100bfc8d8e7d6dc2da2c43e437f59adc2b9c4",
+  "source_and_fresh_job_records_identical": true,
+  "source_and_fresh_baseline_records_identical": true,
+  "standalone_report_identical_to_archived_report": true,
+  "independent_internal_audits": [
+    {
+      "record": "negative/positive_branch_independent_audit.json",
+      "status": "INDEPENDENT_ANALYTIC_POSITIVE_BRANCH_AUDIT_PASS",
+      "sha256": "c41fd62af7694c416f8d1b138d903fae1d8ed722542dd3e206d68c97efa83c5f"
+    },
+    {
+      "record": "positive/fiber_continuation_independent_audit.json",
+      "status": "INDEPENDENT_CONTINUOUS_PROOF_AUDIT_PASS",
+      "sha256": "48c13dc4e5ee5865714ca334a0288124e360755d6d81723b71a6914d78f3a166"
+    },
+    {
+      "record": "positive/negative_first_order_independent_audit.json",
+      "status": "INDEPENDENT_NEGATIVE_OUTER_FIRST_ORDER_AUDIT_PASS",
+      "sha256": "1312731edfb5d127ff6f5e9155584c6ede052771ad54c9c12b845ef1e38de8cb"
+    },
+    {
+      "record": "negative/reflection_singular_wedge_independent_audit.json",
+      "status": "INDEPENDENT_ANALYTIC_AND_EXACT_REFLECTION_SINGULAR_WEDGE_AUDIT_PASS",
+      "sha256": "8ee00ae7c2a6fddec8ead49904ec6b7cc8e94f85ac0385e7a27f99ae10937447"
+    },
+    {
+      "record": "negative/single_zero_positive_b_independent_audit.json",
+      "status": "INDEPENDENT_ANALYTIC_SINGLE_ZERO_POSITIVE_B_REDUCTIONS_AUDIT_PASS",
+      "sha256": "3b3611c5ef0cbef8c1027fafb0da9278e82931e0eb7a0aeb349027c8714a36ca"
+    }
+  ],
+  "supplemental_diagnostic": {
+    "status": "EXACT_EXCLUDED_BOUNDARY_COMMON_ZERO_CONFIRMED",
+    "certificate": "singular/two_square_boundary_obstruction.json",
+    "sha256": "6646ecc463214c6b7d831ac2b312d57651cf9fc484c94808e46784376498e16b",
+    "counted_as_an_additional_exclusion": false,
+    "point_is_outside_physical_domain": true
+  },
+  "claims": {
+    "all_outer_double_zero_ratios_excluded": true,
+    "at_most_one_contact_zero_in_two_positive_multiplier_branch": true,
+    "orientation_necessity_proved": true,
+    "single_zero_order_and_true_residual_necessary_conditions_proved": true,
+    "whole_single_zero_branch_excluded": false,
+    "antisymmetric_singular_wedge_mu_strictly_below_one_quarter": true,
+    "wedge_main_tree_nodes": 151,
+    "wedge_main_tree_leaves": 76,
+    "wedge_root_bound_tree_nodes": 1,
+    "all_affine_parameters_retained": true,
+    "full_five_point_inequality_proved": false,
+    "global_kissing_number_solved": false,
+    "global_bound_improved": false,
+    "lean_formalization": false,
+    "external_peer_review": false,
+    "comprehensive_originality_certified": false,
+    "public_repository_modified": false
+  },
+  "scope": "Exact algebra, finite certificates, authenticated R11--R6 dependencies and independent internal analytic reviews. Written proofs and their inherited hypotheses remain necessary. The global 41-point bridge is still restricted to antipodal or near-antipodal structures."
+}

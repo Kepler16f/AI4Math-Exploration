@@ -1,0 +1,228 @@
+{
+  "research_round": "R11",
+  "date": "2026-12-14",
+  "target_dimension": 5,
+  "status": "PASS",
+  "scope": "Exact symbolic/rational certificates plus written analytic proofs and internal independent review; no Lean proof or new global kissing-number bound.",
+  "completed_results": [
+    "Middle deep contact-zero pair {1,2} excluded at the inherited full-support high maximum.",
+    "Outer double-zero local-maximum branch excluded for every r<=-2, including r=-2 and D=+/-1/2.",
+    "All singular seven-variable moment charts on B12=B13=0, B23=t in (-1,-1/2), q=(k,1,1), k!=0 are incompatible with a true nonnegative probability measure on at most five support zeros.",
+    "Exact outer Gram relation and boundary separator, PSD-minus-rank-one reduction, rational determinant obstruction, and positive-r three-variable reduction with a rank-four relaxed obstruction."
+  ],
+  "unresolved": {
+    "full_five_point_auxiliary_inequality": true,
+    "kissing_number_5_equals_40": true,
+    "outer_double_zero_ratio_ranges": [
+      "-2<r<-1",
+      "r>1"
+    ],
+    "two_positive_multiplier_zero_sets": [
+      "empty",
+      "{0}",
+      "{1}",
+      "{2}",
+      "{3}",
+      "{0,1}: remaining ratios",
+      "{2,3}: reflected remaining ratios"
+    ],
+    "one_positive_multiplier_general_singular_and_nonsingular_systems": true,
+    "global_41_point_coverage_beyond_18_antipodal_or_near_antipodal_pairs": true
+  },
+  "source_replay": {
+    "status": "PASS",
+    "new_exact_jobs": 12,
+    "inherited_exact_jobs": 43,
+    "total_exact_jobs": 55,
+    "distribution_manifest_files_verified": 98,
+    "runtime_seconds": 37.25818050400039,
+    "all_rebuilt_certificates_match_shipped": true
+  },
+  "fresh_archive_replay": {
+    "status": "PASS",
+    "new_exact_jobs": 12,
+    "inherited_exact_jobs": 43,
+    "total_exact_jobs": 55,
+    "distribution_manifest_files_verified": 160,
+    "runtime_seconds": 42.05374206799979,
+    "all_rebuilt_certificates_match_shipped": true
+  },
+  "new_jobs": [
+    {
+      "name": "01_middle_deep_double_zero",
+      "script": "deep_zeros/verify_middle_deep_double_zero_exclusion.py",
+      "certificate": "deep_zeros/middle_deep_double_zero_verification.json",
+      "arithmetic": "sympy",
+      "source_sha256": "0ddd037a85413c4fc4f5f9a609d3e3f290eaca2e238ac24a87b798013052336d",
+      "canonical_certificate_sha256": "614c49957af98a348b17b819d9445cf3e3d52b33c941428fe81561ef09d0f656",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "02_outer_deep_double_zero",
+      "script": "deep_zeros/verify_outer_deep_double_zero_reduction.py",
+      "certificate": "deep_zeros/outer_deep_double_zero_reduction_verification.json",
+      "arithmetic": "sympy",
+      "source_sha256": "af73a649d0b27065c72924d5c26ec0e5aae7e115226692ea324d9c76adfc7374",
+      "canonical_certificate_sha256": "f6e9c91e2d24c4cbdd0158b4362e8890b2db4e256a020cc4dc6011183e938dda",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "03_reflection_singular_chart",
+      "script": "moments/verify_reflection_singular_chart.py",
+      "certificate": "moments/reflection_singular_chart_certificate.json",
+      "arithmetic": "sympy",
+      "source_sha256": "cff3d3bd7b8bcb4e055e2bc44b9317de49704f67b0e180c0102f1f37a6f37855",
+      "canonical_certificate_sha256": "560958340c1a876cc74e2c9f2b7e3d6b8bf25e8be4bd15f26911ae07953ff30b",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "04_reflection_extension_obstruction",
+      "script": "moments/verify_reflection_extension_obstruction.py",
+      "certificate": "moments/reflection_extension_obstruction_certificate.json",
+      "arithmetic": "sympy",
+      "source_sha256": "7a08312b7bddb8d753e23d1545f2d0d1cf0cdc15e8e97d91cb890663299ef1e4",
+      "canonical_certificate_sha256": "75eef3b3e5d3f8b374515d03f19f518c00dce9c8b4b9bee44c6393aa57f85728",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "05_copositive_obstruction",
+      "script": "copositive/verify_determinant_obstruction.py",
+      "certificate": "copositive/determinant_obstruction_certificate.json",
+      "arithmetic": "stdlib",
+      "source_sha256": "ae6d589011752a1a89b3d79a32774f67784f60e22fe473e5a016bdecd3e6ffcc",
+      "canonical_certificate_sha256": "282a0d163db39accb9aa04e5dfed596605b488212007c0281a168dc7eb7a7289",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "06_middle_independent_audit",
+      "script": "copositive/audit_middle_pair_independent.py",
+      "certificate": "copositive/middle_pair_independent_audit.json",
+      "arithmetic": "sympy",
+      "source_sha256": "a0ecfe7add2a58d0c92879648d770d60486eff8329ffb5e31a771907bc7f7eec",
+      "canonical_certificate_sha256": "f2b45e5a3e4b1745f4e2ffba7266ab761cd3544f8635197a8b585f84e728e509",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "07_outer_independent_audit",
+      "script": "copositive/audit_outer_pair_independent.py",
+      "certificate": "copositive/outer_pair_independent_audit.json",
+      "arithmetic": "sympy",
+      "source_sha256": "8b64285cd7947472f43a35419ed1a831b9e58160a8899b12831848917addf1bb",
+      "canonical_certificate_sha256": "7c3f86c8c1781e1fb68c93cac01f8cd8ef3917f7117c6786187d5dfea36d8f1a",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "08_tensor_and_face_independent_audit",
+      "script": "main/audit_new_certificates.py",
+      "certificate": "main/independent_audit_certificate.json",
+      "arithmetic": "sympy",
+      "source_sha256": "4fbadeb1b36b19df22348215ef7ded08953dd0f71a2126e1de89be9cc383e53e",
+      "canonical_certificate_sha256": "e993c276621e1bf36c7c27a3dadaa774fc839112ecb0ffb7e42000c83a70c770",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "09_outer_boundary_separator",
+      "script": "deep_zeros/verify_outer_boundary_separator.py",
+      "certificate": "deep_zeros/outer_boundary_separator_verification.json",
+      "arithmetic": "sympy",
+      "source_sha256": "6e44a4cb4e0a06ed77ed4afe0918b951f40993992acfb8f1e1c80658358a3e49",
+      "canonical_certificate_sha256": "420e7cb09292938ee52b916ca6c2f7e5b4f12d971b9269476947d6806109dbb7",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "10_outer_negative_cap_exclusion",
+      "script": "moments/outer_sign_probe.py",
+      "certificate": "moments/outer_sign_probe.json",
+      "arithmetic": "sympy",
+      "source_sha256": "f5eefe9fa5ac1a9f1ec645697b20db1d15a5e2479bf2f19d3d5ebbac3126e734",
+      "canonical_certificate_sha256": "507e03c61c5694a96f93539344a34b59909c41b422e6d2e1f8e6178909dcba9e",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "11_outer_negative_cap_independent_audit",
+      "script": "deep_zeros/audit_outer_negative_cap.py",
+      "certificate": "deep_zeros/outer_negative_cap_independent_audit.json",
+      "arithmetic": "sympy",
+      "source_sha256": "5e9bcd34e80d9e005a010574cc99eb2e414cad759a340f4d877dbdba9ad49bc4",
+      "canonical_certificate_sha256": "a1781422e1a162b93de2f133333e4e534f1baf3fb472a613d4271fef82809e46",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "12_positive_ratio_reduction",
+      "script": "copositive/verify_positive_ratio_reduction.py",
+      "certificate": "copositive/positive_ratio_reduction_verification.json",
+      "arithmetic": "sympy",
+      "source_sha256": "c3f46ef4e136ce9820f88c3c30bbd27a9bf0fd032b3cd67d4c70cd8ab31178c4",
+      "canonical_certificate_sha256": "52fc79530975cc1632f199b9bf176887c4bbf92eed8b0258c387ae8cae19ce9d",
+      "returncode": 0,
+      "matches_shipped_certificate": true
+    }
+  ],
+  "baseline": {
+    "status": "PASS",
+    "job_count": 43,
+    "R10_archive_sha256": "af297c40cbc7a8a43373e9ed0dc95fa105e96dffd5c80eb5791e4b3bfc12c4e5",
+    "R10_manifest_entries": 144,
+    "older_baseline": {
+      "status": "PASS",
+      "job_count": 32,
+      "R9_archive_sha256": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3",
+      "R9_manifest_entries": 102,
+      "older_baseline": {
+        "status": "PASS",
+        "job_count": 21,
+        "R8_archive_sha256": "45066ce1640a10eeb65351cc8673626163aaed3b774f7c796d9fe32eae3cbc54",
+        "R8_manifest_entries": 71,
+        "older_manifest_entries": {
+          "R7": 103,
+          "R6": 106
+        },
+        "details": "r8/validation_summary.json"
+      },
+      "details": "r9/validation_summary.json"
+    },
+    "details": "r10/validation_summary.json"
+  },
+  "distribution": {
+    "archive_name": "Kissing-number-R11-proofs-and-certificates.zip",
+    "archive_sha256": "8bd4ab0bb82d5270ec838c1bae4699c968aa38ecf69039134025f8bdd267cc1e",
+    "archive_bytes": 3183186,
+    "zip_entries": 161,
+    "manifest_files_verified": 160,
+    "report_name": "Kissing-number-R11-report.md",
+    "report_sha256": "2799a0c124cc5461e4111ae3a1d392fa888a75e3f7613e1b26723b9fce799737",
+    "report_bytes": 19043,
+    "manifest_sha256": "e83499551ad54734a656f5020faecc223841402eafefec676ab542720174415f",
+    "archive_report_matches_separate_report": true
+  },
+  "toolchain": {
+    "python": "3.12.16",
+    "sympy": "1.14.0",
+    "python_flint": "0.9.0"
+  },
+  "bounded_smt_queries": {
+    "count": 5,
+    "timeout_seconds_each": 30,
+    "all_results": "UNKNOWN(timeout)",
+    "used_as_proof": false
+  },
+  "proof_review": {
+    "internal_independent_review": true,
+    "external_peer_review": false,
+    "lean_formalization": false,
+    "exhaustive_originality_review": false
+  },
+  "public_github_mutations": false,
+  "replay_command": "python kissing_round11/run_exact_checks.py --workers 4"
+}
