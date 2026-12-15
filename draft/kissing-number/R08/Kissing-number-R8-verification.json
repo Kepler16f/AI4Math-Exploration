@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-14",
+  "status": "PASS_FRESH_ARCHIVE_REPLAY",
+  "archive": "Kissing-number-R8-proofs-and-certificates.zip",
+  "archive_bytes": 1530061,
+  "archive_sha256": "45066ce1640a10eeb65351cc8673626163aaed3b774f7c796d9fe32eae3cbc54",
+  "report": "Kissing-number-R8-report.md",
+  "report_sha256": "491807d17b15d131ccce43117f92a7144616d0450ec83ff0c4feff7a7fa1c88d",
+  "archive_manifest_files_verified": 71,
+  "baseline_manifest_files_verified": {
+    "R7": 103,
+    "R6": 106
+  },
+  "exact_jobs": 21,
+  "new_and_quadrature_jobs": 9,
+  "R7_dependency_jobs": 9,
+  "R6_dependency_jobs": 3,
+  "standard_library_python_jobs": 18,
+  "python_flint_jobs": 3,
+  "cpp17_census_jobs": 1,
+  "all_job_source_and_semantic_output_digests_match_integration_run": true,
+  "scope": "Freshly extracted final archive, with exact proof dependencies replayed. Analytic arguments remain necessary. No global five-point inequality or kissing-number solution is claimed.",
+  "validation_summary": {
+    "status": "PASS",
+    "mode": "complete R8 computational dependencies",
+    "job_count": 21,
+    "standard_library_python_jobs": 18,
+    "python_flint_jobs": 3,
+    "cpp17_census_jobs": 1,
+    "distribution_manifest_files_verified": 71,
+    "baseline_manifest_files_verified": {
+      "R7": 103,
+      "R6": 106
+    },
+    "baseline_archive_sha256": {
+      "R7": "154dae289277c4cc55e59c5937694052844ac3e333a64ee09853ec07845cdfd7",
+      "R6": "d6775d6773d1681acc34422d240c6d46dd35411409fd28d9622974d9715eac94"
+    },
+    "jobs": [
+      {
+        "name": "01_planar_quadrature_dependency",
+        "baseline": "kissing_round8",
+        "script": "dependencies/planar_quadrature/verify_quadrature_identities.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "edc11b6aa403798c17702854a0255718536fbec7aecb713426f08ca1611ea93a",
+        "semantic_output_sha256": "c63d5642a06fa9b2209fab21b0d06da8c45ee1c1454b70af702ec9f25921a23f"
+      },
+      {
+        "name": "02_fourth_order_plane_bound",
+        "baseline": "kissing_round8",
+        "script": "main/verify_near_planar_fourth_order.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "4db661420563e837c7127626e1dac3899c1c2552125f35f7fc77c78df4446ec7",
+        "semantic_output_sha256": "c44cf02a6ee64df804417ae81190ca294d0ae68acc58a02ab871e4693e583547"
+      },
+      {
+        "name": "03_independent_plane_constants",
+        "baseline": "kissing_round8",
+        "script": "contact_compute/audit_near_planar_constants.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "46990c1c6782cf9a01ad3d6ff09638be2fb5596f284ee49c97a01a5a3ea82026",
+        "semantic_output_sha256": "2ed5ecc61d79c9741cb811b9ca24c7d82798813d0fca13d932aad18a1bce53c1"
+      },
+      {
+        "name": "04_contact_matching",
+        "baseline": "kissing_round8",
+        "script": "contact_compute/verify_contact_classification.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "f68887ad0702d0e8c50644ae88774004c6ef72f6ff86309cdc0a25d867261e2a",
+        "semantic_output_sha256": "9e620b233baa351a232676b8c8194f9f0aac64d68f9bac8e31b421f369df4868"
+      },
+      {
+        "name": "05_contact_stress_identities",
+        "baseline": "kissing_round8",
+        "script": "contact_global/verify_contact_kkt_identities.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "427ce23a445688bd8404b72de320e7979a0efa3bbabef8c9d84bf397ad852b6d",
+        "semantic_output_sha256": "137d4e463e87d4df7e6a264d3d5937ccc111087e44bc378bf2471a6dae29f27e"
+      },
+      {
+        "name": "06_three_support_monotonicity",
+        "baseline": "kissing_round8",
+        "script": "support/verify_one_contact_triple.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "ed2cfd281c6059d6f6fee62c908c479fa5d13a3c4e4f9014e122a8cd8e2b7241",
+        "semantic_output_sha256": "dc08cafd68d9f41a14fa38a7cb8bd4805f66c7afaefc2a5222fb6380d476d894"
+      },
+      {
+        "name": "07_four_support_exclusion",
+        "baseline": "kissing_round8",
+        "script": "support/verify_four_support.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "4fdf312a861a69950caba734ba880795bead126ab32db5857c797c33eadcd865",
+        "semantic_output_sha256": "1918fc60323230fddaa5b754c8265e57834bd221d2c1dd6032295eb594d87946"
+      },
+      {
+        "name": "08_independent_support_algebra",
+        "baseline": "kissing_round8",
+        "script": "main/audit_support_identity.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "b60a653ac7e68acd43455de2f3e8562d8269694e715d74510494e00c09739266",
+        "semantic_output_sha256": "df299f0c8605dcda910f5ae4914052c5c5e7490b85288c226523862aa0c81874"
+      },
+      {
+        "name": "09_six_variable_encoding",
+        "baseline": "kissing_round8",
+        "script": "contact_global/verify_six_variable_encoding.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "e8b273a84769e097ca3ed50aacc1309fccaf16365467bf3f5b7f265a3f85ba80",
+        "semantic_output_sha256": "0aff7288a97a434cbebc9320b57bf88bdcc67b435e1f8dc08e276b892d041d6b"
+      },
+      {
+        "name": "10_r6_path_confinement",
+        "baseline": "kissing_round7",
+        "script": "baseline_r6/path/verify_path_support_confinement.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "7f7dd1324e95b2c972fe8390da90b854663730a97ba96957dd7dcaa80a9ad3f4",
+        "semantic_output_sha256": "01d542759aa3f2db8f6d00657844bc9c951c014d288858aa982c008e0f0fc84a"
+      },
+      {
+        "name": "11_r6_path_polynomials",
+        "baseline": "kissing_round7",
+        "script": "baseline_r6/path/verify_path_support_polynomials.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "c8cfe5e9b66ac1ecb3a98854259c032ec72b8fc7834972f0c6953be56cab8eb2",
+        "semantic_output_sha256": "66f52d917d6b82b055057356b4efbf1147947ff7b151cd7fdc2203f0120f0bff"
+      },
+      {
+        "name": "12_no_contact_reduction",
+        "baseline": "kissing_round7",
+        "script": "global_five/verify_no_contact_reduction.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "3480df47226c763b75912f33a6f59b95c9e81b21fcc28ca1c04c8d0ba6cfa17c",
+        "semantic_output_sha256": "4e6002b75b089dd4c74a96aebe2e5ae127055ac6fbbc75c59ed3451ba32681e5"
+      },
+      {
+        "name": "13_path_contact_flow",
+        "baseline": "kissing_round7",
+        "script": "path/verify_contact_boundary.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "fd7093fef3ccaffab7980dcb0b1315b9304616a5c094b92c2e235d67de38036e",
+        "semantic_output_sha256": "5d836b93720059fd4b61844dbf8bfcbaa0fb01ef6fba9f3e0bd3ef1d261386a9"
+      },
+      {
+        "name": "14_path_rank3_comparison",
+        "baseline": "kissing_round7",
+        "script": "path/verify_rank_three_parametrization.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "04ab1d569de9d50563238d607de5907832fe3f4b32d478616189f5941eb71050",
+        "semantic_output_sha256": "03937b9e0d80fdb39ad805d5d6869d07e14c6cd7ba2b9c6f891b06ecd4bc6372"
+      },
+      {
+        "name": "15_path_angular_concavity",
+        "baseline": "kissing_round7",
+        "script": "path/verify_angular_concavity.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "0084de86c59512fc329b2aa632633dc89e6a4800c8c187ef9dd5a0609838b542",
+        "semantic_output_sha256": "208ea296c8c70ed7a4dbf7899b05f0034fdcd02c901981dafe2d3dbf6f8fb306"
+      },
+      {
+        "name": "16_path_bernstein_certificate",
+        "baseline": "kissing_round7",
+        "script": "global_five/final_path_attempt/verify_path_angular_bound.py",
+        "returncode": 0,
+        "arithmetic": "python-flint integer polynomials",
+        "source_sha256": "da42ba71a10965c2881d4544b59cff953fe59711449bd672bafa00b8204f470c",
+        "semantic_output_sha256": "40d927519fa5f4b5176d006a6ff1b320281f1fc7aa02c49a28f8cc4b1fa07a32"
+      },
+      {
+        "name": "17_independent_path_bernstein",
+        "baseline": "kissing_round7",
+        "script": "circulant/final_path_attempt/audit_direct_bernstein.py",
+        "returncode": 0,
+        "arithmetic": "python-flint integer polynomials",
+        "source_sha256": "289cb9b0c8b1e61e5a55380b46ffb6e44892ee9515847f6cf5ebe67eda714311",
+        "semantic_output_sha256": "43b5b3f1ac96f5fd984c03d4fc22b52b354dc0d25621c27a7755ff1fa7426c65"
+      },
+      {
+        "name": "18_path_geometric_closure",
+        "baseline": "kissing_round7",
+        "script": "path/final_closure_audit/verify_closure_bridge.py",
+        "returncode": 0,
+        "arithmetic": "python-flint integer polynomials",
+        "source_sha256": "2b24a491549219774f195a339dfa60b64f62cf39add719e7bd4a611ecd4de858",
+        "semantic_output_sha256": "7e0483601b0494d1c8e91da2f9edaa30d673468ec8d71a0557aef162c37b012f"
+      },
+      {
+        "name": "19_integral_recognition_two_censuses",
+        "baseline": "kissing_round6",
+        "script": "main/verify_integral_recognition.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "dd8ded1412f5b13ae22f07fc5947fe37b9d4c37809aa2f900d56a5af38163306",
+        "semantic_output_sha256": "0a6b76cf6e08696b8299f27f3692af6ccc9c78a175d26ba519315002edf0c9bf"
+      },
+      {
+        "name": "20_exact_pair_dual_shell_gap",
+        "baseline": "kissing_round6",
+        "script": "global/verify_dual_shell_energy_gap.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "558e37582789ab6d2e643a41937aa364a0cebcec65c8a7748340b7e3cabd77a8",
+        "semantic_output_sha256": "a4ad30dbdb941dad8ccb123a6da57ad9442a027b61851eb44d22f68d027178bd"
+      },
+      {
+        "name": "21_near_pair_gap",
+        "baseline": "kissing_round6",
+        "script": "coupled/verify_dual_shell_stability.py",
+        "returncode": 0,
+        "arithmetic": "standard-library exact arithmetic",
+        "source_sha256": "307324fb11b9b3d0fd0cd69ab66f430291c07a842baa50d52d18804076395537",
+        "semantic_output_sha256": "cd64dab2cde5b2772112a53fdf4f7f052dcddde77cbf6293b293f75b6c3693fd"
+      }
+    ],
+    "runtime_seconds": 8.008911052000258,
+    "scope": "Exact identities and finite certificates plus explicit dependency replay. Written analytic proofs remain necessary. No Lean formalization, six-variable emptiness certificate, or global kissing-number bound is claimed."
+  }
+}

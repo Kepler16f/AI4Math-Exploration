@@ -1,0 +1,179 @@
+{
+  "status": "FRESH_ARCHIVE_FULL_EXACT_REPLAY_PASS",
+  "research_date": "2026-12-14",
+  "main_result": "All three-node projective degeneracies are excluded from a hypothetical above-quarter full-domain five-point energy maximum. The final coplanar 124 chamber is bounded on its whole four-variable physical domain.",
+  "not_claimed": [
+    "Complete five-point inequality",
+    "A new unrestricted kissing-number bound",
+    "tau_5=40",
+    "Lean formalization",
+    "Literature priority"
+  ],
+  "archive": {
+    "filename": "Kissing-number-R9-proofs-and-certificates.zip",
+    "bytes": 1830564,
+    "sha256": "52eb615130ae82ab921a0a2e8da0b56f4ebf1385f0d3050f61d06fc67b6aede3"
+  },
+  "report": {
+    "filename": "Kissing-number-R9-report.md",
+    "bytes": 11562,
+    "sha256": "fc1a9e9e5f6d5d8304168ca58f015ecc8a8e16af6505a575ee57414aeb14d41b"
+  },
+  "manifest_entries_verified": 102,
+  "new_exact_jobs": 11,
+  "inherited_exact_jobs": 21,
+  "total_exact_jobs": 32,
+  "all_new_rebuilt_certificates_match_shipped": true,
+  "fresh_replay_matches_prepackaging_results": true,
+  "coplanar_124_certificate": {
+    "original_numerator_terms": 98,
+    "original_bidegree": [
+      8,
+      10
+    ],
+    "transformed_bidegree": [
+      18,
+      10
+    ],
+    "positive_integer_coefficients": 208,
+    "minimum_positive_coefficient": 786432,
+    "only_zero_coefficient": [
+      0,
+      0
+    ]
+  },
+  "two_parameter_family_certificate": {
+    "positive_Bernstein_matrices": 4,
+    "matrix_shape": [
+      35,
+      4
+    ],
+    "interpolation_identity_degree_bound": 154,
+    "distinct_exact_rational_roots": 155
+  },
+  "baseline": {
+    "status": "PASS",
+    "job_count": 21,
+    "R8_archive_sha256": "45066ce1640a10eeb65351cc8673626163aaed3b774f7c796d9fe32eae3cbc54",
+    "R8_manifest_entries": 71,
+    "older_manifest_entries": {
+      "R7": 103,
+      "R6": 106
+    },
+    "details": "r8/validation_summary.json"
+  },
+  "new_jobs": [
+    {
+      "name": "01_two_parameter_rational_producer",
+      "script": "certificates/certify_two_parameter.py",
+      "arithmetic": "flint",
+      "returncode": 0,
+      "source_sha256": "b49d3062983a9efb8bdf5485d9bfb080ec627218aaca23fac76a7e2088681670",
+      "certificate": "certificates/two_parameter_contact_certificate.json",
+      "canonical_certificate_sha256": "50a3542cd9de4ca23a2b9ab516dac05c3277d2bcd2d80616e26730eb0b583f29",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "02_two_parameter_independent_replay",
+      "script": "certificates/replay_two_parameter.py",
+      "arithmetic": "stdlib",
+      "returncode": 0,
+      "source_sha256": "745676f5eab0bf5cc6fffc7965a8e27fd62b41599d1df9e92462c37a80cabf6b",
+      "certificate": "certificates/two_parameter_independent_replay.json",
+      "canonical_certificate_sha256": "bfcbfc7a4e8e44dcd53ac9686ba0919717c3cb9b0f74bc58127eb7b11d617c07",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "03_single_positive_multiplier_geometry",
+      "script": "one_contact/verify_one_contact_geometry.py",
+      "arithmetic": "stdlib",
+      "returncode": 0,
+      "source_sha256": "e56b9f76499c5be12ebe595e41799278f9d6370baa4ae2320e958b756524da97",
+      "certificate": "one_contact/one_contact_geometry_certificate.json",
+      "canonical_certificate_sha256": "f6ba73802ac2052a9eb897d51435123f478caa051dd765116c9dbd3e3c072e4d",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "04_zero_multiplier_and_seven_triples",
+      "script": "two_contacts/verify_two_contact_lemmas.py",
+      "arithmetic": "sympy",
+      "returncode": 0,
+      "source_sha256": "4b0ae09da6128dbeaf4a17fd0e61f0309a37d1d371fb3abdb88a3766aefb1543",
+      "certificate": "two_contacts/two_contact_lemma_certificate.json",
+      "canonical_certificate_sha256": "f35c31b9410a752526226040202b23ca0fa17ecd437ec34781a60225e7e7e8a2",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "05_contact_pair_coplanarity",
+      "script": "two_contacts/verify_contact_pair_coplanarity.py",
+      "arithmetic": "sympy",
+      "returncode": 0,
+      "source_sha256": "a6f157e50db35ae2c867b5ef2aec883654f22ed38188d0d7d23e70f3f2ade5ff",
+      "certificate": "two_contacts/contact_pair_coplanarity_certificate.json",
+      "canonical_certificate_sha256": "fa2a2984c509914a9b25a108a7bf5d86fe6c61189eb77588545b3981955fc96e",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "06_generic_conic_sign_exclusion",
+      "script": "two_contacts/verify_generic_conic_sign_exclusion.py",
+      "arithmetic": "sympy",
+      "returncode": 0,
+      "source_sha256": "4630cb854eecb3001ceef69f38961c4b429095f29a5afc5134478d23901a72b1",
+      "certificate": "two_contacts/generic_conic_sign_certificate.json",
+      "canonical_certificate_sha256": "a658004f991700899879b039f92b3b16b6400dc3536e0fae464c22ccac6d2811",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "07_normal_gap_family_and_route_obstructions",
+      "script": "certificates/verify_contact_certificates.py",
+      "arithmetic": "stdlib",
+      "returncode": 0,
+      "source_sha256": "075b72b99b91326c3a289b0e51f3b48f68e8432f98a641062c27d12e9ab701ee",
+      "certificate": "certificates/contact_certificates_exact.json",
+      "canonical_certificate_sha256": "c5b5a4818a2c161db378b0cbecd6e22d2467b14b01ec5495a976c5c14f2c7175",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "08_coplanar_124_four_variable_encoding",
+      "script": "main/verify_coplanar_124.py",
+      "arithmetic": "sympy",
+      "returncode": 0,
+      "source_sha256": "c904f4e514b67074407fbc8f0ae512b50c236730b95f39dacac5b860ed3b9d0e",
+      "certificate": "main/coplanar_124_certificate.json",
+      "canonical_certificate_sha256": "03005be884314096befe110e57a5e10857d629bce75692ca4534cf8f28d7d847",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "09_coplanar_124_standard_library_positive_certificate",
+      "script": "one_contact/verify_planar_124_LC_certificate.py",
+      "arithmetic": "stdlib",
+      "returncode": 0,
+      "source_sha256": "8f72779be7ad51ff81bb4b98d27f644c5e624feb17564ff263f68a30eefa6fd8",
+      "certificate": "one_contact/planar_124_LC_independent_replay.json",
+      "canonical_certificate_sha256": "07a7ae9458ced7c0b814a9c40d02a9c93fe638350a6e9525aa0d264f20b0dbf6",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "10_coplanar_124_full_height_comparison",
+      "script": "two_contacts/124_analytic/verify_height_comparison_identities.py",
+      "arithmetic": "sympy",
+      "returncode": 0,
+      "source_sha256": "bb95b49fde10b7c35840892893e6e154304c19fd7838d4559a6f6c3cc489c6c8",
+      "certificate": "two_contacts/124_analytic/height_comparison_identity_certificate.json",
+      "canonical_certificate_sha256": "dc211833cd0d33fa605a10429dfcf5267b1bfacbad8cc6151424245c03125e7e",
+      "matches_shipped_certificate": true
+    },
+    {
+      "name": "11_coplanar_124_independent_geometric_reconstruction",
+      "script": "two_contacts/124_analytic/verify_independent_LC_certificate.py",
+      "arithmetic": "sympy",
+      "returncode": 0,
+      "source_sha256": "a4dccfe31b164605c91738aadf2237b9e9fc85818000984e4fbab3b837c3343a",
+      "certificate": "two_contacts/124_analytic/independent_LC_audit_certificate.json",
+      "canonical_certificate_sha256": "bb1c3426980215940665fc27bd6cdac3003f8fc30c3a1638ffda7dcae2031ef6",
+      "matches_shipped_certificate": true
+    }
+  ],
+  "fresh_replay_runtime_seconds": 30.792931529999805,
+  "scope": "The exact finite checks support the accompanying written analytic proofs. The generic contact branches and the original kissing-number problem remain open."
+}
