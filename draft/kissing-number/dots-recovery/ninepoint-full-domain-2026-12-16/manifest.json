@@ -1,0 +1,62 @@
+{
+  "archive": "kissing5-ninepoint-reconstruction-2026-12-16.zip",
+  "bytes": 1879396,
+  "sha256": "4b024840fc45543b7b9e2bf4c3c929ef5cdebf6ce09b46b27a1dd90cb640472b",
+  "git_blob": "28fe722a57538704ecef3e8f741d769a09384f22",
+  "parts": [
+    {
+      "path": "archive.parts/part-000.bin",
+      "bytes": 225000,
+      "sha256": "0212abc4485e09c71b4e7ae61c0023ade05c8f9d0adfcd620ceafe63a6527627",
+      "git_blob": "4c4c35a2fa7e6d623394399d8fa1f0896463eced"
+    },
+    {
+      "path": "archive.parts/part-001.bin",
+      "bytes": 225000,
+      "sha256": "a07852edf8a174cccfe4b508754e4893d5e933147d35ef8de8d92a18eabd5bb2",
+      "git_blob": "1293d5b84164d023b68cc00e73d8c51ab21eb6bb"
+    },
+    {
+      "path": "archive.parts/part-002.bin",
+      "bytes": 225000,
+      "sha256": "e04cbe3eb5f7a049bf3c42ec6d85dd655fdfddee77ee8e8256d79da8ac8efd33",
+      "git_blob": "d515b3b5af94052182a7df0827cd35c1775cc1e3"
+    },
+    {
+      "path": "archive.parts/part-003.bin",
+      "bytes": 225000,
+      "sha256": "accca45764d8844f6b81f1401867ebb90466259f25f476eb7070b2550029ff28",
+      "git_blob": "6bbe8f7fe706fd22ef44d7caddf2c56bab7e1f4f"
+    },
+    {
+      "path": "archive.parts/part-004.bin",
+      "bytes": 225000,
+      "sha256": "dc54c8c541404d645bf2f3bcc062421558fffb2f121f0cb21f1aa02210c06d4a",
+      "git_blob": "69cad737a44c6183b2e6af25fa77c53da5eeef0d"
+    },
+    {
+      "path": "archive.parts/part-005.bin",
+      "bytes": 225000,
+      "sha256": "0c7f30a27c7ad2b2d2a6f85e192dd15bfb955e3e47888d6c59d780a5d1c32aea",
+      "git_blob": "11964a19b53ceabb6fb126637fcf9b2a090bae3c"
+    },
+    {
+      "path": "archive.parts/part-006.bin",
+      "bytes": 225000,
+      "sha256": "1c3479ceb0f0fb03cb88f7c9a3c9c27282ee68d0f860de6980307a2a476ab3cf",
+      "git_blob": "46060e8541249ae2159900f9effb5198b2143b54"
+    },
+    {
+      "path": "archive.parts/part-007.bin",
+      "bytes": 225000,
+      "sha256": "54e64361909b6a0572f30a8ac3c597d8a38e250d9b6a532a3b249e1ad68c2aea",
+      "git_blob": "0ad70bd99a92d97128559b35d9b733fbf9ec95e7"
+    },
+    {
+      "path": "archive.parts/part-008.bin",
+      "bytes": 79396,
+      "sha256": "786a2faf26fcd352f7ceb20125b0a451940a2e6e4ac365bb4d82912d1bc46034",
+      "git_blob": "a6f223cdb5a58b8f4358944c62204bbf5ff99f6d"
+    }
+  ]
+}

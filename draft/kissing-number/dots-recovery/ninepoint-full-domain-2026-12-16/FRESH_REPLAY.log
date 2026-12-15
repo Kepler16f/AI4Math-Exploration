@@ -1,0 +1,16 @@
+PASS H?bbrpw nodes 659 leaves 330 maxdepth 13 minimum margin / 1e10 >= 3 /1e6
+PASS H?bfBpw nodes 709 leaves 355 maxdepth 13 minimum margin / 1e10 >= 0 /1e6
+PASS H?bfbpw nodes 1609 leaves 805 maxdepth 15 minimum margin / 1e10 >= 1 /1e6
+PASS H?bff`w nodes 1227 leaves 614 maxdepth 16 minimum margin / 1e10 >= 0 /1e6
+PASS H?bvbpw nodes 709 leaves 355 maxdepth 13 minimum margin / 1e10 >= 2 /1e6
+PASS H?bvf`w nodes 421 leaves 211 maxdepth 12 minimum margin / 1e10 >= 1 /1e6
+PASS H?rFf_{ nodes 271 leaves 136 maxdepth 10 minimum margin / 1e10 >= 0 /1e6
+PASS H?bbrpw nodes 659 leaves 330 maxdepth 13 min integer margin 577287883138368000
+PASS H?bfBpw nodes 709 leaves 355 maxdepth 13 min integer margin 7053404651911008000
+PASS H?bfbpw nodes 1609 leaves 805 maxdepth 15 min integer margin 195444400921024000
+PASS H?bff`w nodes 1227 leaves 614 maxdepth 16 min integer margin 2780591790785664000
+PASS H?bvbpw nodes 709 leaves 355 maxdepth 13 min integer margin 3490010121600000000
+PASS H?bvf`w nodes 421 leaves 211 maxdepth 12 min integer margin 15799524728339328000
+PASS H?rFf_{ nodes 271 leaves 136 maxdepth 10 min integer margin 6812549933897728000
+PASS PARTIAL H?bfbPw open 10 nodes 787 leaves 384 maxdepth 16 minimum margin / 1e10 >= 2 /1e6
+PASS PARTIAL H?rDf_{ open 4 nodes 1271 leaves 632 maxdepth 15 minimum margin / 1e10 >= 2 /1e6
