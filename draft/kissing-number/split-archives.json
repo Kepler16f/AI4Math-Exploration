@@ -1,0 +1,68 @@
+[
+  {
+    "path": "R11/Kissing-number-R11-proofs-and-certificates.zip",
+    "bytes": 3183186,
+    "sha256": "8bd4ab0bb82d5270ec838c1bae4699c968aa38ecf69039134025f8bdd267cc1e",
+    "parts": [
+      {
+        "name": "part-000.bin",
+        "bytes": 1500000,
+        "sha256": "29399a874143528e9faa6ace9238f162e2fafb8b5e94d9aced7a594b97614a31"
+      },
+      {
+        "name": "part-001.bin",
+        "bytes": 1500000,
+        "sha256": "1b9a2ed36d33c294f26d836824bf739a95b2b84bd0a5d0bf852306154cc24947"
+      },
+      {
+        "name": "part-002.bin",
+        "bytes": 183186,
+        "sha256": "2f9b8cf99e29b72ad80adf95efb2e0b9222f2ba8fbfb901123bc28ee991d060e"
+      }
+    ]
+  },
+  {
+    "path": "R12/Kissing-number-R12-proofs-and-certificates.zip",
+    "bytes": 3446366,
+    "sha256": "35ee588ae725416a441f083f3bbb86a6ef06d06347f62884a24816c37a4b0",
+    "parts": [
+      {
+        "name": "part-000.bin",
+        "bytes": 1500000,
+        "sha256": "a4e65cd49f4daa1fb891f76d53fdd6d6078970ec903aa1b4ed0b49efb93025a9"
+      },
+      {
+        "name": "part-001.bin",
+        "bytes": 1500000,
+        "sha256": "c43b9ee6be9e08e4c539e133e95bed61e6ba311d81632eedafd2137c84d56817"
+      },
+      {
+        "name": "part-002.bin",
+        "bytes": 446366,
+        "sha256": "b65659b164d7e5d52c93711357e5559ceeea8b4dfca34bcd905730254989e910"
+      }
+    ]
+  },
+  {
+    "path": "R13/Kissing-number-R13-proofs-and-certificates.zip",
+    "bytes": 3802641,
+    "sha256": "40c2365f456dd257c039b95e1a665959939a7feead52e46e61e012ceab1273db",
+    "parts": [
+      {
+        "name": "part-000.bin",
+        "bytes": 1500000,
+        "sha256": "d53b3e6fb3941ee33cf4ab214a6a75e211ea8491467a45db485de3fc15e1a41d"
+      },
+      {
+        "name": "part-001.bin",
+        "bytes": 1500000,
+        "sha256": "9ac400fffda6816070639046e1bdcbd60fc2f15765add6cf9397c1e77d90f24c"
+      },
+      {
+        "name": "part-002.bin",
+        "bytes": 802641,
+        "sha256": "0c8624ef1e0db4cc5d759dcd0f6ce434e0d6afc917a05ebd7dc1f90675e59a24"
+      }
+    ]
+  }
+]
