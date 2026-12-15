@@ -16,3 +16,7 @@ The historical counts above are recovery targets from prior research discussions
 ## Additional reduction after complete geometry replay
 
 See `dots-recovery/17-pair-reduction/ENERGY_BOUND.md`: for a seven-point residual compatible with 17 safe lines, the restored Geo16C result implies a necessary weighted energy strictly above 5289/27116, with additional nonnegative loss terms. This does not by itself exclude any entire residual graph. The original C7 and other order-seven and order-nine certificates remain open recovery items.
+
+## Independent partial reconstruction, 2026-12-15 (later round)
+
+See `dots-recovery/independent-depth-reconstruction-2026-12-15/`. All 176 archived graph classes have exact all-depth and single-exception restricted energy witnesses (2412 comparisons), plus 16 capped cycle witnesses. C7 all-depth <=.832 or at most one edge above .811; C9 all-depth <=.840 or at most one edge above .825. An independent exact lens extension to [46039/125000,.72] for 19 anchors was verified as well. These are new restricted certificates, not the unrecovered original Dots 54-arrangement, 105001-leaf, 55330-leaf, 526-/616-leaf or unrestricted per-class certificates. No original unresolved full-graph recovery item is marked closed.

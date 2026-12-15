@@ -1,0 +1,18 @@
+order 7 graphs 6 protected deep edges 25 one-exception witnesses 51
+all-depth min/max 780 832
+one-exception min/max 753 831
+order 9 graphs 170 protected deep edges 512 one-exception witnesses 2185
+all-depth min/max 747 886
+one-exception min/max 723 886
+FCp`_ 7 832 805
+FCR`o 8 831 782
+FCpb_ 8 817 781
+FCpr_ 9 798 762
+FCrb_ 9 802 777
+FCzb_ 10 780 753
+H?bB@_W 9 840 820
+PASS: all stored depth witnesses independently checked
+Total: 2412 exact weight comparisons; independent BigInt reconstruction matched the local Python ledger.
+PASS: forbidden |dot| in [ 46039/125000 ,1/2]; polynomial/subinterval tests: 1064
+C7 capped one-exception threshold: 811/1000; all 7 weights checked.
+C9 capped one-exception threshold: 825/1000; all 9 weights checked.
