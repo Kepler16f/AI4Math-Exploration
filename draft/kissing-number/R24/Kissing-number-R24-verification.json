@@ -1,0 +1,250 @@
+{
+  "status": "FRESH_ARCHIVE_REPLAY_PASS",
+  "manifest_entries": 18,
+  "fifteen_lines": {
+    "status": "PASS",
+    "retained_lines": 15,
+    "epsilon": "1/37",
+    "all_templates": 15504,
+    "all_orbits": 33,
+    "certified_orbits": 33,
+    "certified_templates": 15504,
+    "unproved_orbits": [],
+    "grid_candidates": 2373,
+    "rational_crossing_denominator": 16384,
+    "guaranteed_min_cosine": "501/1000",
+    "min_generator_cos_squared": "458546942569682/1824046022021645",
+    "angular_checks": 159235
+  },
+  "fourteen_lines": {
+    "status": "PASS",
+    "retained_lines": 14,
+    "epsilon": "1/37",
+    "all_templates": 38760,
+    "all_orbits": 63,
+    "certified_orbits": 60,
+    "certified_templates": 37670,
+    "unproved_orbits": [
+      {
+        "orbit": 1,
+        "missing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "size": 120
+      },
+      {
+        "orbit": 6,
+        "missing": [
+          0,
+          1,
+          2,
+          3,
+          8,
+          9
+        ],
+        "size": 10
+      },
+      {
+        "orbit": 15,
+        "missing": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        "size": 960
+      }
+    ],
+    "grid_candidates": 3013,
+    "rational_crossing_denominator": 16384,
+    "guaranteed_min_cosine": "501/1000",
+    "min_generator_cos_squared": "458546942569682/1824046022021645",
+    "angular_checks": 1158976
+  },
+  "bridge": {
+    "status": "PASS",
+    "entrywise_tolerance": "1/805",
+    "pair_tolerance_entrywise": "1/74",
+    "frobenius_tolerance": "1/147",
+    "sum_squared_tolerance": "1/43218",
+    "pair_tolerance_total": "1/54",
+    "root_radius": "1/37",
+    "entrywise_alignment_bound": "1717/128156",
+    "total_alignment_bound": "565/68257",
+    "entrywise_alignment_plus_pair": "127607/4741772",
+    "total_alignment_plus_pair": "98767/3685878",
+    "entrywise_det_bounds": [
+      {
+        "order": 2,
+        "perturbation_bound": "2/805",
+        "determinant_bound": "6456/648025"
+      },
+      {
+        "order": 3,
+        "perturbation_bound": "4/805",
+        "determinant_bound": "23561316/521660125"
+      },
+      {
+        "order": 4,
+        "perturbation_bound": "6/805",
+        "determinant_bound": "546213612544/3779427605625"
+      },
+      {
+        "order": 5,
+        "perturbation_bound": "8/805",
+        "determinant_bound": "436880018961/1081756168010"
+      },
+      {
+        "order": 6,
+        "perturbation_bound": "2/161",
+        "determinant_bound": "54114337310054848/54425857203003125"
+      },
+      {
+        "order": 7,
+        "perturbation_bound": "12/805",
+        "determinant_bound": "1677346369707373056/40731554419677734375"
+      },
+      {
+        "order": 8,
+        "perturbation_bound": "2/115",
+        "determinant_bound": "183915871318573056/95594464454345703125"
+      },
+      {
+        "order": 9,
+        "perturbation_bound": "16/805",
+        "determinant_bound": "46191093302639367970357248/443621866746105633795166015625"
+      },
+      {
+        "order": 10,
+        "perturbation_bound": "18/805",
+        "determinant_bound": "730569703544443823947776/114276992873796811265634765625"
+      },
+      {
+        "order": 11,
+        "perturbation_bound": "4/161",
+        "determinant_bound": "826119838504452096/1884016215314563749249761"
+      },
+      {
+        "order": 12,
+        "perturbation_bound": "22/805",
+        "determinant_bound": "7683206788111951133195668291584/231419838459506808188790528106689453125"
+      },
+      {
+        "order": 13,
+        "perturbation_bound": "24/805",
+        "determinant_bound": "512069991961386068856620370100224/186292969959902980591976375125885009765625"
+      },
+      {
+        "order": 14,
+        "perturbation_bound": "26/805",
+        "determinant_bound": "2203257247054248633200448897024/8922820302119468041681500682830810546875"
+      },
+      {
+        "order": 15,
+        "perturbation_bound": "4/115",
+        "determinant_bound": "194576762110029594624/8137061629162330493377685546875"
+      }
+    ],
+    "frobenius_det_bounds": [
+      {
+        "order": 2,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "1192/21609"
+      },
+      {
+        "order": 3,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "44402/352947"
+      },
+      {
+        "order": 4,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "3387339776/12607619787"
+      },
+      {
+        "order": 5,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "308052750625/549131884056"
+      },
+      {
+        "order": 6,
+        "perturbation_bound": "11/882",
+        "determinant_bound": "469945471190212589/470772960728745024"
+      },
+      {
+        "order": 7,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "9400291295872/275791682840625"
+      },
+      {
+        "order": 8,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "616057490366267392/681378929584850503125"
+      },
+      {
+        "order": 9,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "112803495550464/5088792493470153125"
+      },
+      {
+        "order": 10,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "2406474571743232/4711653532607691047049"
+      },
+      {
+        "order": 11,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "24222821015863703552/2164415841541658074738134375"
+      },
+      {
+        "order": 12,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "308028745183133696/1309337978216558588421834375"
+      },
+      {
+        "order": 13,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "223376790791564959744/46770861919873689337016345709375"
+      },
+      {
+        "order": 14,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "38503593147891712/409074594051373376125507396875"
+      },
+      {
+        "order": 15,
+        "perturbation_bound": "2/147",
+        "determinant_bound": "2406474571743232/1330925504825087147830236990201"
+      }
+    ],
+    "loss_lower_bounds_strict": {
+      "15": "1/230496",
+      "16": "1/201684",
+      "17": "17/3025260",
+      "18": "17/2689120",
+      "19": "19/2689120",
+      "20": "19/2420208"
+    },
+    "17_line_loss_improvement_over_R23": "786080/453789"
+  },
+  "independent_Cpp_audit": [
+    "PASS: 33 orbits; 165 groups; 169 pieces; 3 empty cells; 2375745 angular tests",
+    "PASS: 60 orbits; 360 groups; 1129 pieces; 0 empty cells; 5663171 angular tests"
+  ],
+  "archive_sha256": "840ffeac9960f94286aea7b8c491d16620fe6bc5801f30bf54609f456dcc3e1f",
+  "report_sha256": "405025cc48482835718d3da5b37b2f59738a7347b7b6c97cce2f93a24f542419",
+  "limitations": [
+    "No full 41-point exclusion or unconditional bound improvement",
+    "Three fourteen-line orbits unproved at radius 1/37",
+    "No Lean formalization or external peer review",
+    "No subagents available",
+    "Full R1-R23 chain not replayed"
+  ]
+}
