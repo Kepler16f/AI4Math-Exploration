@@ -1,0 +1,20 @@
+0000000 forms 1 upper -4/5 PASS
+0000001 forms 1 upper -4/5 PASS
+0000011 forms 1 upper -4/5 PASS
+0000101 forms 6 upper -15335841734677/250 PASS
+0000111 forms 1 upper -18/25 PASS
+0001001 forms 1 upper -19/50 PASS
+0001011 forms 1 upper -19/50 PASS
+0001111 forms 1 upper -19/50 PASS
+0010011 forms 1 upper -63/25 PASS
+0010101 forms 1 upper -19/50 PASS
+0010111 forms 1 upper -63/25 PASS
+0011011 forms 1 upper -63/25 PASS
+0011111 forms 1 upper -63/25 PASS
+0101011 forms 1 upper -19/50 PASS
+0101111 forms 1 upper -63/25 PASS
+0110111 forms 1 upper -63/25 PASS
+0111111 forms 1 upper -63/25 PASS
+1111111 forms 1 upper -63/25 PASS
+PASS 128 contact patterns / 18 dihedral representatives / 23 integer quadratic forms
+PASS robust radius 3/200 in all 14 shallow Gram entries; no rank assumption

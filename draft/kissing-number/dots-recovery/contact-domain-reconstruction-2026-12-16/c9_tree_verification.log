@@ -1,0 +1,6 @@
+PASS exceptional PSD 001001001211211211 -23654924070550987/250
+PASS exceptional PSD 001010111211111111 -417006721468047/20
+PASS exceptional energy 000010101212111111 51249980273/337500000000 threshold 5289/34168
+PASS complete prefix-disjoint cover of 10077696 assignments
+PASS leaf counts {'000010101212111111': 9, '001001001211211211': 3, '001010111211111111': 18, 'integer leaves': 5338}
+PASS robust C9 contact-domain exclusion at radius 3/200 without rank restriction
