@@ -1,5 +1,13 @@
 # Unresolved certificate recovery — 2026-12-15
 
+## Current exact recovery status — 2026-12-16
+
+- **17 or more exact antipodal pairs in a 41-point code:** [complete independent reconstruction](dots-recovery/c7-full-reconstruction-2026-12-16/). Five noncycle exclusions plus an unrestricted exact seven-cycle proof (33,376 final leaves, no open leaves). This is not the historical original tree.
+- **Exactly 16 pairs:** the [148-class base](dots-recovery/16-pair-certificate-recovery-2026-12-16/) and [graph 265 addendum](dots-recovery/16-pair-addendum-149-2026-12-16/) give **149/170** complete exclusions. The 21 open classes are (C_9), recovery ID 206, and 19 attached-seven-cycle bridge types.
+- **Scoped results, not full exclusions:** [nine-cycle and bridge certificates](dots-recovery/16-pair-certified-intervals-2026-12-16/) record a full replayable restriction (0.720<\min s_i<0.775) for deep-edge magnitudes on (C_9) and a partial bridge cutoff for graph #134. The full 16-pair branch and the unrestricted five-dimensional kissing number remain unresolved.
+
+The notes below are chronological checkpoints. Statements about what was still missing at those checkpoints are preserved as history; the status above supersedes them.
+
 All located original R01–R24 evidence and the located geometry bundle have been archived losslessly (R17 has an analytic reconstruction rather than an original archive). This closes the located-file transport backlog, not every mathematical proof gap.
 
 | Item | Current evidence | Required closure |
