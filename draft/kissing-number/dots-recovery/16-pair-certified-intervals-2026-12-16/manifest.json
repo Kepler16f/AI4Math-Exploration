@@ -1,0 +1,233 @@
+{
+  "K5-Bridge-966.tar": {
+    "bytes": 29235200,
+    "sha256": "6735ae008589967501f8101db3a8f818b0e40e5e47db5431e7029bed1bbe2a9d",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-Bridge-966.tar.000",
+        "sha256": "0d0e5205afb49f5135b46269007d8c9b523de0f28e409d4630c67913810a6a42",
+        "git_sha": "aac480bf9271141625ee6b1c348af4a4a0fc057a"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-Bridge-966.tar.001",
+        "sha256": "a3de96538aed7aecb5c8baeb6aaf126752deb950465b517c727d455388fc07d4",
+        "git_sha": "a072feb99bce281dfc18d1e9aa30d9c6733a905b"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-Bridge-966.tar.002",
+        "sha256": "968e757aa015e3a3a954d58b4673669bba4a6533ecf53c4fe9cf1384f4bb17c9",
+        "git_sha": "a81d93e33b047d01253322319833bd6a7eaa9e7e"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-Bridge-966.tar.003",
+        "sha256": "cb0afb6caf150be40051c28a747af9968a27e9d17344916eceebf7ffeb7cd748",
+        "git_sha": "23cdec01d58e364f2f0e4e00d48aa55c7e4564a3"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "K5-Bridge-966.tar.004",
+        "sha256": "f98fc2dedf66199681b8f43cb0c94f353e8fc68aff72cc256bd137a7d5d6aec5",
+        "git_sha": "9c67d04a607c4dc6c06f1629b69a6c06be61b20a"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 18000000,
+        "name": "K5-Bridge-966.tar.005",
+        "sha256": "b7d442bcc09881fb59f8d659c5b304d1a4f048044ad53f9aea9b6552074eb93c",
+        "git_sha": "eb4b909a4a934755d5dad1b6ac41456e99c273d4"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 21600000,
+        "name": "K5-Bridge-966.tar.006",
+        "sha256": "01ca4a3e79ce948efb6debd12e3d7868dd39fb3570c242318699a129efed35e8",
+        "git_sha": "7bf4946703a99c0ac45183a0c62f29ee92cb86a0"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 25200000,
+        "name": "K5-Bridge-966.tar.007",
+        "sha256": "d62973b705e448712abd47dbe69793b76eb781641892bfd433e8945838786d91",
+        "git_sha": "20a3a5fce3777201b4cfd383dd703f1aac989bbb"
+      },
+      {
+        "bytes": 435200,
+        "offset": 28800000,
+        "name": "K5-Bridge-966.tar.008",
+        "sha256": "5fb87b61f70d1276ef3c70b154c400e2088e871db92ffe5ab621bc97962de4df",
+        "git_sha": "4328f6c0d2e17cae690a63a438d56e4112169088"
+      }
+    ]
+  },
+  "K5-C9-Cap775-Part1.tar": {
+    "bytes": 11816960,
+    "sha256": "dfb1e77a677e41220fe780cb2bcbf4bd3d165453bb76625e37d9cf73f12d9b8e",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-C9-Cap775-Part1.tar.000",
+        "sha256": "6188e8dacc2059813f7caf699c47288af373b1ac5ce837467dc87628dde39865",
+        "git_sha": "19de71b2a2ae4550e51213152096ae20eeaaf79c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-C9-Cap775-Part1.tar.001",
+        "sha256": "4e281035ccc0037832f97226724fc66158ea46b7cf0b5dabec0f765f560a85af",
+        "git_sha": "a7c1ad659de7c661eabb858d5a67709e768bac46"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-C9-Cap775-Part1.tar.002",
+        "sha256": "502c3af3c513db7d6f1b8399243c225b7c933fb2b18eebab207c302793351008",
+        "git_sha": "1260414de3d178c9ce75de27ad33238cf2fe84bf"
+      },
+      {
+        "bytes": 1016960,
+        "offset": 10800000,
+        "name": "K5-C9-Cap775-Part1.tar.003",
+        "sha256": "f8ad9d664d93414aa5688548dfc76eb76b33950ba7bee1319d4df241d1f97b24",
+        "git_sha": "87b1bdb7892a497d7294473f7f5c090ed79cddfc"
+      }
+    ]
+  },
+  "K5-C9-Cap775-Part2.tar": {
+    "bytes": 11653120,
+    "sha256": "66f4b3278473a7f6ef8b8038d8738d5b88c6704977c097860126b1d2d9f07569",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-C9-Cap775-Part2.tar.000",
+        "sha256": "78fee67b3e0e32bec7b44e7785a7ee5e57631aba571a5074503a0a41e857adb2",
+        "git_sha": "0a5388153426b220cce0fcc9af38b588c7ef7151"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-C9-Cap775-Part2.tar.001",
+        "sha256": "c1696a1770c80f2314c22559dc1038d7d80f1fa6490fc0bd2fbe06e7960c0ba9",
+        "git_sha": "6a87e421642f349d9cd58d023708620b0b234274"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-C9-Cap775-Part2.tar.002",
+        "sha256": "a73e433f0875b3e40ea1f2f23378cc5d330f8fe2520530a770c67045a6c0bc5c",
+        "git_sha": "73ba968799703aeca0443ab7a1bd5b4134d86006"
+      },
+      {
+        "bytes": 853120,
+        "offset": 10800000,
+        "name": "K5-C9-Cap775-Part2.tar.003",
+        "sha256": "bb68e7dcfc36692f336f668235d632f042f3faf4ce3dc1f1aab3b282d829d115",
+        "git_sha": "26a1fbf51b3054c6866d630be4969d3bbf858ca8"
+      }
+    ]
+  },
+  "K5-C9-Cap775-Part3.tar": {
+    "bytes": 14796800,
+    "sha256": "ae02e0628e8619b0ba0b6886e1879fdc88ad462dca4984638419b0086f5a961a",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-C9-Cap775-Part3.tar.000",
+        "sha256": "e5e00e195874fda41247760cec00e93f34dad9337e0880ebce5effbe3f0d9406",
+        "git_sha": "39c2bd8a004a964cfac8ec1583bd94f86c55640d"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-C9-Cap775-Part3.tar.001",
+        "sha256": "ac0b70ae9edd80255e1c18207cc1449ee813616274efb7c7894134a82228aafd",
+        "git_sha": "08c797a9399f774798cb83a5ec949375b3dc1155"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-C9-Cap775-Part3.tar.002",
+        "sha256": "85a6e949be94626a8e8f880fbbde68896108bf12f31eeaf1ccc8e79b66dc1e1b",
+        "git_sha": "b9332b2fc2335dc4a92a2576832682bbeec9fb38"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-C9-Cap775-Part3.tar.003",
+        "sha256": "3cc57ca010b5c1916c9df9246540b9dfc5bc83b9794229455f2c7b6bbc21eb35",
+        "git_sha": "b97f832f35eeaef0905a305c078daa1117a8401b"
+      },
+      {
+        "bytes": 396800,
+        "offset": 14400000,
+        "name": "K5-C9-Cap775-Part3.tar.004",
+        "sha256": "6df65154d137deb8a90847bec3ca14060775d8e0750ac9b0e423fac1307f7985",
+        "git_sha": "e8035f58d14c88843fdb9b74e0c7383d15aaabfe"
+      }
+    ]
+  },
+  "K5-C9-Mixed-Moment.tar": {
+    "bytes": 10240,
+    "sha256": "8d69e1a4a82f2f9caa7815250e4a7c0290c868d1f5b91453f2e68ec5f0baa831",
+    "parts": [
+      {
+        "bytes": 10240,
+        "offset": 0,
+        "name": "K5-C9-Mixed-Moment.tar.000",
+        "sha256": "8d69e1a4a82f2f9caa7815250e4a7c0290c868d1f5b91453f2e68ec5f0baa831",
+        "git_sha": "0fd40350d48e14da2076506cd2ba4b01c71fa06e"
+      }
+    ]
+  },
+  "K5-C9-Prerequisites.tar": {
+    "bytes": 51200,
+    "sha256": "4ebe80e773fe0032057e0848b0ea8f4792958bc9a5dfc19827ecc50d4f825c9f",
+    "parts": [
+      {
+        "bytes": 51200,
+        "offset": 0,
+        "name": "K5-C9-Prerequisites.tar.000",
+        "sha256": "4ebe80e773fe0032057e0848b0ea8f4792958bc9a5dfc19827ecc50d4f825c9f",
+        "git_sha": "53cc61c4e3380fca8ba7854c04a5532a7654556e"
+      }
+    ]
+  },
+  "K5-C9-Universal-First-Pressure.tar": {
+    "bytes": 10618880,
+    "sha256": "642651e2595ffd0ff0ac7760123536e8ff02dca25b701dfa952d1668d009f187",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-C9-Universal-First-Pressure.tar.000",
+        "sha256": "91d960841cb4181eaea168281b82bc2d87853afa2c25e2bb70fc923e865313ff",
+        "git_sha": "a1e57257cc35861547408c2a42f340dc0eb11d60"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-C9-Universal-First-Pressure.tar.001",
+        "sha256": "274c100dc184649e49e9b451cf4cd108f4f8155f0668011f887939b2a509edae",
+        "git_sha": "b16b792476c218d4202e32db998c2de701fa9c61"
+      },
+      {
+        "bytes": 3418880,
+        "offset": 7200000,
+        "name": "K5-C9-Universal-First-Pressure.tar.002",
+        "sha256": "d1e4cc377412bc4819acfd147f9188ebfa7e8192c9687b032476e3b5122aa22b",
+        "git_sha": "45f4fca70bf89ed6f34df71066464bf8255520f1"
+      }
+    ]
+  }
+}
