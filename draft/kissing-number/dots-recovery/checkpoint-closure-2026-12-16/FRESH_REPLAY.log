@@ -1,0 +1,4 @@
+PASS H?bfbPw nodes 1775 leaves 888 maxdepth 16 minimum margin / 1e10 >= 0 /1e6
+PASS H?rDf_{ nodes 2427 leaves 1214 maxdepth 15 minimum margin / 1e10 >= 1 /1e6
+PASS H?bfbPw nodes 1775 leaves 888 maxdepth 16 min integer margin 1509304287245888000
+PASS H?rDf_{ nodes 2427 leaves 1214 maxdepth 15 min integer margin 103639383580320000

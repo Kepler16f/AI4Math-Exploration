@@ -1,0 +1,91 @@
+{
+  "archive": "kissing5-checkpoint-closure-2026-12-16.zip",
+  "bytes": 1199500,
+  "sha256": "0fa3e986665ba8ac03134ddd90d23393339d6cc67fc18535fec444ec69389a54",
+  "parts": [
+    {
+      "path": "archive.parts/part-000.bin",
+      "bytes": 90000,
+      "sha256": "3d0e02e045356fd8b2ec0f2a501ce89d8ada0782301f6cb124365ce2210aefb3",
+      "git_blob": "684bfce510f52083d779a1a32ef15f6df5f05933"
+    },
+    {
+      "path": "archive.parts/part-001.bin",
+      "bytes": 90000,
+      "sha256": "ba0f02d57ca630587418673ede1276b3ac00f5e33da7499e22d05c9881793bb1",
+      "git_blob": "a26271077618688b73edf9a104d4204e2c7e83c1"
+    },
+    {
+      "path": "archive.parts/part-002.bin",
+      "bytes": 90000,
+      "sha256": "6641884b5fb118dd54f4094d6f90d13eaffceb0deb029aba77806beaf33b0031",
+      "git_blob": "93a0ea2f55e823fa209a7c6d940e709d75c485e3"
+    },
+    {
+      "path": "archive.parts/part-003.bin",
+      "bytes": 90000,
+      "sha256": "fff1e8828748f4094719f2ec2a89cd81a9dcfe57dea4d3fc2cb70675e5e823d4",
+      "git_blob": "d9a8facbe67ef16faaeebcb8eb18a9b2405f6186"
+    },
+    {
+      "path": "archive.parts/part-004.bin",
+      "bytes": 90000,
+      "sha256": "b746659b67d85d1f494666ab1d56b866921f58ba97609322ce48cfa36f144864",
+      "git_blob": "1091d3c54b98e7bb9ab2c97f3761ac2030d7c452"
+    },
+    {
+      "path": "archive.parts/part-005.bin",
+      "bytes": 90000,
+      "sha256": "113f0ec70c11857d191d6f00d5e2921403b6a25f9d021f2f95f1df4ad0cfef0c",
+      "git_blob": "67096ad686b2d1f3c15f5516a8f122e5ceb7a014"
+    },
+    {
+      "path": "archive.parts/part-006.bin",
+      "bytes": 90000,
+      "sha256": "6e7c880edd28861e20bede879966794c4555df10002617a24a63d25048df04d0",
+      "git_blob": "4e3d0bdb7549a3d5a253600dbe1e286b9aa92a74"
+    },
+    {
+      "path": "archive.parts/part-007.bin",
+      "bytes": 90000,
+      "sha256": "f72e37798d5ae5b7b91228b5795d34563298b218ed651017620984ef22ba61a6",
+      "git_blob": "e0e493ee5e92822d4b99fe3c6efd0b081e83769a"
+    },
+    {
+      "path": "archive.parts/part-008.bin",
+      "bytes": 90000,
+      "sha256": "ab0919637df38c00f128758b7adf5ca7002dd55d4b16fcd98fb6d649b3fd5ffd",
+      "git_blob": "208c45a09317a4da64fab95a939c4c99b066f31d"
+    },
+    {
+      "path": "archive.parts/part-009.bin",
+      "bytes": 90000,
+      "sha256": "5815a53ecffc76504dd841616eb82d8ed6c498f8d815405f738f10efba03496f",
+      "git_blob": "804170f04d63303d646a6da322c1b53cb85bddec"
+    },
+    {
+      "path": "archive.parts/part-010.bin",
+      "bytes": 90000,
+      "sha256": "cb53913fd19d1be64247b71e446298cd19349d57ebe847aba0626db87cb5b08f",
+      "git_blob": "1fda6055258f8b882c371278f08b0b11860832a0"
+    },
+    {
+      "path": "archive.parts/part-011.bin",
+      "bytes": 90000,
+      "sha256": "e970d84383fc7a8f1a0e3c9d03058a12ef4bd06b4b3fa8662ade619833382337",
+      "git_blob": "359e6c38263075809b2d70db2df53937606d3be2"
+    },
+    {
+      "path": "archive.parts/part-012.bin",
+      "bytes": 90000,
+      "sha256": "334eaf8efb56be59c9dcb673a79ef1baebbe68f314ad3973fd49aa04cb56306e",
+      "git_blob": "972e93c473a17166d8eff45f331ac3f955b1a41a"
+    },
+    {
+      "path": "archive.parts/part-013.bin",
+      "bytes": 29500,
+      "sha256": "8402e5524d0247083c0e4ba9e0278b225faa0c973c119061d10c5711cc1fb346",
+      "git_blob": "ffda152174c79ec10053e8d221d73a1f7d29005f"
+    }
+  ]
+}

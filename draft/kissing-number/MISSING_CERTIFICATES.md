@@ -36,3 +36,7 @@ See `dots-recovery/four-noncycle-reconstruction-2026-12-16/`. Independent exact 
 ## Seven independent full-domain order-nine exclusions, 2026-12-16 CST
 
 See `dots-recovery/ninepoint-full-domain-2026-12-16/`. Complete geometric exclusions independently reconstructed for H?bbrpw, H?bfBpw, H?bfbpw, H?bff (backtick) w, H?bvbpw, H?bvf (backtick) w, H?rFf_{. 2806 exact exclusion leaves, both rational-dual and integer-matrix checkers passed; zero open leaves. Two additional graph classes have verified partial trees (1016 excluded leaves, 14 open). All data, sources, and replay logs stored in nine lossless hash-verified parts of the original ZIP, with reassembly script. These seven complete results do not establish the historical Dots 87/56 ID correspondence or imply all the original 87 certificates have been recovered. Unrestricted C7, FCpb_, C9 and other order-nine classes remain outstanding.
+
+## Complete closure of the two nine-point checkpoints, 2026-12-16
+
+See `dots-recovery/checkpoint-closure-2026-12-16/`. H?bfbPw and H?rDf_{ are now complete, with respectively 888 and 1214 exact exclusion leaves and zero open leaves. Fresh rational-dual and compact integer-matrix replays passed both complete trees. This raises the independently reconstructed order-nine full exclusions from seven to nine classes (4908 leaves total). The old 87/56 graph-ID mapping and historical original proof data are still missing; the number nine is not asserted to identify nine of the historical 87. C7, FCpb_, C9 and the remaining order-nine classes are not closed by this result.
