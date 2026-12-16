@@ -1,0 +1,173 @@
+{
+  "K5-309-FarBridge-6907.tar": {
+    "bytes": 7690240,
+    "sha256": "cb61a2e4326592bba0b90b9fbba8be54ba62449146350cc76f3f9e87ce3d4cb2",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-309-FarBridge-6907.tar.000",
+        "sha256": "5adf07a277d9c14d8a39bd38ce549f70cc50668144e490c132b5fb5578bc59b6",
+        "git_sha": "9f0e653d3503659cf45e9fa2718ee64621649722"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-309-FarBridge-6907.tar.001",
+        "sha256": "59b5f99f3c4494a05c70c03e99d83bf3194f53479e9053715efcb960bf2fa021",
+        "git_sha": "6b35c4f7e52e207107b58d3a1de41b33548a701d"
+      },
+      {
+        "bytes": 490240,
+        "offset": 7200000,
+        "name": "K5-309-FarBridge-6907.tar.002",
+        "sha256": "129f7a00f383b32d4fefa5f9ab58c4406ffa71db431a7e3a67db8f93402ecd7a",
+        "git_sha": "7b8d10e8350e7bc2d7fe236be7f464f415dc3b12"
+      }
+    ]
+  },
+  "K5-Bridge-966-970.tar": {
+    "bytes": 17889280,
+    "sha256": "37bb9bfce91eb332d679b84c1de4bd48c126160dd072c59ec66f0ab7dcdcbe1a",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-Bridge-966-970.tar.000",
+        "sha256": "f0dbb41ff91c76edbb21da84300fe62077d15fa479e430f36fccf6e405553d24",
+        "git_sha": "8da6dc87a660dfb4afafdb6660c83841185ca94a"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-Bridge-966-970.tar.001",
+        "sha256": "82bcea7d2970b379f82fec9f2afaa4709cee50fcad7c97e407fff44427158bc8",
+        "git_sha": "c2cd4def0ee1201bcb05c9d9fa91177e11c705c0"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-Bridge-966-970.tar.002",
+        "sha256": "fb50de671d545ce3a232968bb1a50ceb7f8faee30fe6204639d6a4721070f0c3",
+        "git_sha": "a766e917f5b775693cc3a843b6e3348057ff78df"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-Bridge-966-970.tar.003",
+        "sha256": "cb1e0a8b62d838c8aed7326cbe8a5753b8deb6a97a5ad202a323caddf387013c",
+        "git_sha": "2a6a3393f5b88d69a3098d6871fbd1f6a89ebea2"
+      },
+      {
+        "bytes": 3489280,
+        "offset": 14400000,
+        "name": "K5-Bridge-966-970.tar.004",
+        "sha256": "ec20358301bd55723d947bc010c359973743d01c4402d9c8c1da9ec7fabc8905",
+        "git_sha": "99890f606d18692ff4cef483f808245e7660aaca"
+      }
+    ]
+  },
+  "K5-C9-Cap1575-Frame.tar": {
+    "bytes": 1720320,
+    "sha256": "4ce6e70aa583a6162f390a6d57677bb04962cef1f52dbbb8cdd342d31bd70682",
+    "parts": [
+      {
+        "bytes": 1720320,
+        "offset": 0,
+        "name": "K5-C9-Cap1575-Frame.tar.000",
+        "sha256": "4ce6e70aa583a6162f390a6d57677bb04962cef1f52dbbb8cdd342d31bd70682",
+        "git_sha": "b147e6f73246695d36719ae70d52760eecd94e2a"
+      }
+    ]
+  },
+  "K5-C9-Lags-All.tar": {
+    "bytes": 41871360,
+    "sha256": "0f94777ab682559a6c4daa931918205b23c538d70c5d43acef54e62821dcdca5",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-C9-Lags-All.tar.000",
+        "sha256": "2c20c552b97fde059f681a32c028beefe74e48480af80e0d9d5eace5350df1f7",
+        "git_sha": "193a07700da5b979956f0f1c4766f146dda64df9"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-C9-Lags-All.tar.001",
+        "sha256": "818aab2d1f4e4f0fe921d615e39a82293aeb230123b7784714e89c38611295da",
+        "git_sha": "981ba290a129ad2450f8cb04c1abc615c48170d1"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-C9-Lags-All.tar.002",
+        "sha256": "bb3a586069907252f16fad4f93a30e16a730a1331343fa613c7f213bf8a558c5",
+        "git_sha": "fdd0c53ce689c6eebc423f44ae0878c88ea3821a"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-C9-Lags-All.tar.003",
+        "sha256": "4c4d4c95023b63eebc390f63e3937895fd4631bd189f47a555c5cc098a31b463",
+        "git_sha": "070338edd05144823d171fcaad4f0bbcdc0de8af"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "K5-C9-Lags-All.tar.004",
+        "sha256": "d18d3fd30a81bf96a3a345f4c9cb23316ae2bd79118a339ce8f8ef597f2fb4ce",
+        "git_sha": "9fb4f207a9a04b982dc7096ca5cc343bda46f9d9"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 18000000,
+        "name": "K5-C9-Lags-All.tar.005",
+        "sha256": "72782acbf8c0d76b587a1d426bfcbecddc727d75eba0297bee6bfbec07053854",
+        "git_sha": "a8ecf21476d1cffe174abc3e0f90b138ecedb390"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 21600000,
+        "name": "K5-C9-Lags-All.tar.006",
+        "sha256": "726390d995f0e0bf637b74c261476417cdebe4723edb9307069aef995dcad533",
+        "git_sha": "7c271b50a20533790e78b8aa1c361684bef75b8d"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 25200000,
+        "name": "K5-C9-Lags-All.tar.007",
+        "sha256": "9ed20186dc883a98db3a8723835abca87b5ca54e6bfd534d4384ad8431c30edb",
+        "git_sha": "648c3a9547316df1b5519647788c22833547026c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 28800000,
+        "name": "K5-C9-Lags-All.tar.008",
+        "sha256": "97d43b1b9ee0fc51c8e443e7132a30fb10b58ec57ee1f06ad19c073a22efb9a6",
+        "git_sha": "e51ce845f3adbaa2c820f0f0738789857eed891c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 32400000,
+        "name": "K5-C9-Lags-All.tar.009",
+        "sha256": "2e6e591a6fff52795d48ba5b0d271e0e081e21df0fc348f890d04c756be30c7d",
+        "git_sha": "6616252bc8cc650f4439a9f29fa1f47119ce06d1"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 36000000,
+        "name": "K5-C9-Lags-All.tar.010",
+        "sha256": "df0a4a9675e4d329406b0213ddb8d4f59bb4f6eaeda83bf2ea9164c41e54c2e2",
+        "git_sha": "ff5b84bbe4789faf1cbbc2d1a8d981c45682f774"
+      },
+      {
+        "bytes": 2271360,
+        "offset": 39600000,
+        "name": "K5-C9-Lags-All.tar.011",
+        "sha256": "889f97601e9f04d8ae7bee782383994957b68e091bb474c877e6ae027ab655db",
+        "git_sha": "0cb0c9e9174c21a565954d8aee5b284476048934"
+      }
+    ]
+  }
+}
