@@ -1,0 +1,55 @@
+{
+  "archive": "kissing5-graph-expansion-2026-12-16.zip",
+  "bytes": 1399604,
+  "sha256": "d033a1e561c115fccf904690c08663237ac0d302264ef134521c9f3be6ce0fe2",
+  "parts": [
+    {
+      "path": "archive.parts/part-000.bin",
+      "bytes": 180000,
+      "sha256": "ea0e96ab03ab4caac8033a80114a6e4da193601a669ccad1b0d4bea9c9351fdd",
+      "git_blob": "e1c0cf6ecea37b94bf7cc80cf097d0c776143a05"
+    },
+    {
+      "path": "archive.parts/part-001.bin",
+      "bytes": 180000,
+      "sha256": "18b0e271d9dc8efcd0a5566c66369b51759f4ec7088a079f279c1b9bf0da936b",
+      "git_blob": "96fda83a64668bf8859c0449e090ab6cad82f5d8"
+    },
+    {
+      "path": "archive.parts/part-002.bin",
+      "bytes": 180000,
+      "sha256": "bec8e1c9531b065ecbdb1e3043c62b9ca75b59acbf92d39fc2e6e84352c5c931",
+      "git_blob": "d5a474f4d86dda4bf040f25ff5d41aa4d825d97c"
+    },
+    {
+      "path": "archive.parts/part-003.bin",
+      "bytes": 180000,
+      "sha256": "13eb79a71f87f3b5bc1e8781526a45ff81eb5a56b62a33dce3bb947e88d31250",
+      "git_blob": "d56699b901c3953829f77c376e37858eddfd71ba"
+    },
+    {
+      "path": "archive.parts/part-004.bin",
+      "bytes": 180000,
+      "sha256": "1216a69a44745695b8e075817c288e1cd7cab504e146f601c501daf6c830b8ea",
+      "git_blob": "9ce36633af561740e115ef9b0f2294bbb326a8b8"
+    },
+    {
+      "path": "archive.parts/part-005.bin",
+      "bytes": 180000,
+      "sha256": "d648a5c84da9ead9ee2daffb3e6b3019b38ce9d28288d520c657077facc65e1f",
+      "git_blob": "70cab75b19fd4847b18d28026990f2e7440713ea"
+    },
+    {
+      "path": "archive.parts/part-006.bin",
+      "bytes": 180000,
+      "sha256": "a86b06e448ae0824fc88c48498009947559cd81f1ce359a7e9fbf59a3d34aa0c",
+      "git_blob": "20c9f27b7c753a7a88774fea86a91ee6fa37ac37"
+    },
+    {
+      "path": "archive.parts/part-007.bin",
+      "bytes": 139604,
+      "sha256": "63f245b314e9e25d9be20fc973ae2e8573edc5e87d870bf0822d0d37a652f6c0",
+      "git_blob": "9801e6af1da7adad3dad78210235e171e47327f5"
+    }
+  ]
+}

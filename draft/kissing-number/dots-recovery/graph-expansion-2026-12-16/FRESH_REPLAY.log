@@ -1,0 +1,6 @@
+PASS H?bFf_{ nodes 311 leaves 156 maxdepth 11 minimum margin / 1e10 >= 1 /1e6
+PASS H?bef`w nodes 2299 leaves 1150 maxdepth 22 minimum margin / 1e10 >= 0 /1e6
+PASS H?bFf_{ nodes 311 leaves 156 maxdepth 11 min integer margin 1602512120607744000
+PASS H?bef`w nodes 2299 leaves 1150 maxdepth 22 min integer margin 4325973698625344000
+PASS PARTIAL FCpb_ open 2676 nodes 19447 leaves 7048 maxdepth 67 minimum margin / 1e10 >= 0 /1e6
+PASS PARTIAL H?bbf`w open 10 nodes 2391 leaves 1186 maxdepth 19 minimum margin / 1e10 >= 0 /1e6

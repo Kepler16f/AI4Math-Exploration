@@ -40,3 +40,7 @@ See `dots-recovery/ninepoint-full-domain-2026-12-16/`. Complete geometric exclus
 ## Complete closure of the two nine-point checkpoints, 2026-12-16
 
 See `dots-recovery/checkpoint-closure-2026-12-16/`. H?bfbPw and H?rDf_{ are now complete, with respectively 888 and 1214 exact exclusion leaves and zero open leaves. Fresh rational-dual and compact integer-matrix replays passed both complete trees. This raises the independently reconstructed order-nine full exclusions from seven to nine classes (4908 leaves total). The old 87/56 graph-ID mapping and historical original proof data are still missing; the number nine is not asserted to identify nine of the historical 87. C7, FCpb_, C9 and the remaining order-nine classes are not closed by this result.
+
+## Further independent graph exclusions and partial checkpoints, 2026-12-16
+
+See `dots-recovery/graph-expansion-2026-12-16/`. H?bef (backtick) w and H?bFf_{ have been completely excluded with 1150 and 156 leaves, respectively, using both exact rational-dual and compact integer-matrix verification. Together with the preceding archives, eleven distinct order-nine types have complete exclusions with 6214 leaves. FCpb_ (7048 excluded, 2676 open) and H?bbf (backtick) w (1186 excluded, 10 open) have verified PARTIAL trees, not full exclusions. The archive contains all complete/partial trees, code, SHA-256 hashes, and fresh logs. The historical original 87/56 ID correspondence and unrestricted C7, FCpb_, C9 and other outstanding cases remain unclosed.
