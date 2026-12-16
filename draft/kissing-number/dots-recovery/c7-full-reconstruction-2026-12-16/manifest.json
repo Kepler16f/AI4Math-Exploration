@@ -1,0 +1,104 @@
+{
+  "C7-Full-Corrected-Part1.tar.gz": {
+    "bytes": 16567222,
+    "sha256": "74718f8b0f0ce94d46b20f0f5df57e7dc5d1f0999196b5d0c824f981e31ba9ed",
+    "parts": [
+      {
+        "name": "C7-Full-Corrected-Part1.tar.gz.000",
+        "offset": 0,
+        "bytes": 3600000,
+        "sha256": "0bde9281cfc7aadbb3e7f383eb8056575ab976f43dd0e960ebd60d80de7047e0",
+        "git_sha": "dceac446aec8c296811bd64d2559b686e2986796"
+      },
+      {
+        "name": "C7-Full-Corrected-Part1.tar.gz.001",
+        "offset": 3600000,
+        "bytes": 3600000,
+        "sha256": "bb58b412b069e8fb33668b3b1464a45087bf27d330ebe343b439c1558bb942e7",
+        "git_sha": "bebef5fa62af2cba31685769c1302d89874bb3a0"
+      },
+      {
+        "name": "C7-Full-Corrected-Part1.tar.gz.002",
+        "offset": 7200000,
+        "bytes": 3600000,
+        "sha256": "5c4c87ae4491b475f3b11ac54e0765c9bd30591e37b2adf3cb66bac201e938e5",
+        "git_sha": "eb2d64698f9f7a7626b75d9b0c694c3245e39e2c"
+      },
+      {
+        "name": "C7-Full-Corrected-Part1.tar.gz.003",
+        "offset": 10800000,
+        "bytes": 3600000,
+        "sha256": "a18d6f521544c830d545948f9889003052d934f89c636e2f1af0045bb191fae5",
+        "git_sha": "e042fafe782499ff545cf69c77ac992cb10b7296"
+      },
+      {
+        "name": "C7-Full-Corrected-Part1.tar.gz.004",
+        "offset": 14400000,
+        "bytes": 2167222,
+        "sha256": "5e71521bbc0088b01b9429fdb0db5ad5c9a62865393bd2185a540464931028b5",
+        "git_sha": "dd31ef75c446c11427c40fd862b7451d257f415a"
+      }
+    ]
+  },
+  "C7-Full-Part2.tar.gz": {
+    "bytes": 11754388,
+    "sha256": "0120f7fbf992d17296be2f6a635ec539fbf5cc0faa8d53f3312134711d33d15f",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "C7-Full-Part2.tar.gz.000",
+        "sha256": "62ee958375794064ffcc039f8fdd389d06094abbb2fc58cf2a3c37899c9ac9cc",
+        "git_sha": "841494e8c6b4291c1b194d3ef6071216b5d93752"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "C7-Full-Part2.tar.gz.001",
+        "sha256": "dd15f8049931deed27a44cbe65bebf01769ffe1882c9494733357c65ea8fc41c",
+        "git_sha": "6d9beacfaaa65535b057c2b846c36e061cc99f87"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "C7-Full-Part2.tar.gz.002",
+        "sha256": "f543db939c5eb00d9eecbe08e0a7eadb64c88d315a07177c50b2353b7d7640c1",
+        "git_sha": "dda424c3922716b3dba81376560d0df0834efeb4"
+      },
+      {
+        "bytes": 954388,
+        "offset": 10800000,
+        "name": "C7-Full-Part2.tar.gz.003",
+        "sha256": "516b699925a9a716dcc690376919df7893450f8b3daf42ad42dc815518f9342c",
+        "git_sha": "5e525e2d30d2cd6ebda6adb222708785ab79dfd3"
+      }
+    ]
+  },
+  "C7-Full-Part3.tar.gz": {
+    "bytes": 8259925,
+    "sha256": "08e865ba7dadc26c8824adebda435d6035c04cef543a8a0ab3a4a55f9519676e",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "C7-Full-Part3.tar.gz.000",
+        "sha256": "1fe0e54fec4ad2d3573d4797fedf5755ae3f335a13d69d32272e353d16167129",
+        "git_sha": "b8dc9d4db1ed0f2ecce27c50609cf4bdade24e1c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "C7-Full-Part3.tar.gz.001",
+        "sha256": "1c040f880e4fa0f35fdf16f4123c7f3189b1f64a9b36cff66db16a67001af0f0",
+        "git_sha": "fbf3d084da986c66aae9938dd682c7ea60982ea2"
+      },
+      {
+        "bytes": 1059925,
+        "offset": 7200000,
+        "name": "C7-Full-Part3.tar.gz.002",
+        "sha256": "0a32cf1245be5872a267c1bc153ee59bd525abbcf7d472a0cb65353e9045770a",
+        "git_sha": "c9cb6c71b57732507db30cf44cf9ee64d6bd56d3"
+      }
+    ]
+  }
+}
