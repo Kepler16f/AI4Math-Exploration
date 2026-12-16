@@ -1,0 +1,152 @@
+{
+  "K5-309-FarBridge-1861.tar": {
+    "bytes": 2375680,
+    "sha256": "5caed116543737a208d3a84ab6d25d356238b3b9f17e8a24f59d5d731f858e43",
+    "parts": [
+      {
+        "bytes": 2375680,
+        "offset": 0,
+        "name": "K5-309-FarBridge-1861.tar.000",
+        "sha256": "5caed116543737a208d3a84ab6d25d356238b3b9f17e8a24f59d5d731f858e43",
+        "git_sha": "917d22a3502bb1b1d198e58500ba01f84ff47d28"
+      }
+    ]
+  },
+  "K5-Bridge-Universal-Promotion.tar": {
+    "bytes": 17244160,
+    "sha256": "17705b7045998b3e956710de31917f8ccf1392aaaf0cf4d559aff201c91d8410",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-Bridge-Universal-Promotion.tar.000",
+        "sha256": "d83d1ba3c3d16ddc160f6e83fe1686330db2bf1a85fe3c6ef318ab2bf929e893",
+        "git_sha": "15d8611cd368e6f6cd7bc17bbbd2236ba6fe76c8"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-Bridge-Universal-Promotion.tar.001",
+        "sha256": "1d3cae5f28162cf42d78f0a947a4e86a25c83b9d9382916e35386950aab68512",
+        "git_sha": "05ae985faea900063a6958b6dbbb9666fc5e6843"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-Bridge-Universal-Promotion.tar.002",
+        "sha256": "a45dc57ef862512533c33d29489c944b597e000a5cc3b7facdbacf17ca0179bf",
+        "git_sha": "d2ca7d1c3e9b62ae5d682169e6317beec6a7b29a"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-Bridge-Universal-Promotion.tar.003",
+        "sha256": "9a2856f1cd4142bf7db73febe60a616a90509c7402a161fabc0393559df51862",
+        "git_sha": "6cd0795b0d4312f142c272d23d60681cbc8b9112"
+      },
+      {
+        "bytes": 2844160,
+        "offset": 14400000,
+        "name": "K5-Bridge-Universal-Promotion.tar.004",
+        "sha256": "9138a857d94d5c28cae9f03147712f5b3487b199da08e1181d8ccbf762152e68",
+        "git_sha": "a327715f397eb72d292ce39fbbdf325a6a4a0764"
+      }
+    ]
+  },
+  "Kissing5-16pairs-ExtraD-Part01.tar": {
+    "bytes": 20408320,
+    "sha256": "a30e263105221cb21cf7f9333e4dc1df08da64f83439d1da6331eea7b629464a",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "Kissing5-16pairs-ExtraD-Part01.tar.000",
+        "sha256": "99ca1e445d6e188042ccdcff59915c35ec0b25ef156d8d0a5032c3cb729294b4",
+        "git_sha": "e57493022f2e57c5532342f04dcb9642b335c588"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "Kissing5-16pairs-ExtraD-Part01.tar.001",
+        "sha256": "0457494df624072fb2a21b5c472e7e5a61e3cb7ab1cf133d459dc6b206169a67",
+        "git_sha": "67b728f75f495de0fd884fccd038885e92ee28c8"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "Kissing5-16pairs-ExtraD-Part01.tar.002",
+        "sha256": "03bbaba48c55e268313dd673602cd58a5dc7c2f716073a1884fcf27d98519dca",
+        "git_sha": "4bf2c9dfc8fa27012a9b53f82b67f9e6732273d9"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "Kissing5-16pairs-ExtraD-Part01.tar.003",
+        "sha256": "d16d90bf0ebd5f547fee8a623fb4c7e3f28966880427af639167c3e293aa6299",
+        "git_sha": "3146b6f4fe147dd93e3faff445e3646ce153679e"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "Kissing5-16pairs-ExtraD-Part01.tar.004",
+        "sha256": "dbd13457852868aedf98c7ed3690d81c23cf0c5c171b2c9e206d409d627afe82",
+        "git_sha": "0e745ac6541a1c768a826b4c0f557cba4c672bd7"
+      },
+      {
+        "bytes": 2408320,
+        "offset": 18000000,
+        "name": "Kissing5-16pairs-ExtraD-Part01.tar.005",
+        "sha256": "952e6cfc8ab927587db49bb658f7d31f2e50ecc84db4a0d71e627aa35db6dc1d",
+        "git_sha": "d1b307e2ea9a0dc3f9c25f583172eddecc0cd468"
+      }
+    ]
+  },
+  "Kissing5-16pairs-ExtraD-Part02.tar": {
+    "bytes": 20398080,
+    "sha256": "61675e1e024ff2310e04362596922d334d191bdfb87adada37367d9ec54773bf",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "Kissing5-16pairs-ExtraD-Part02.tar.000",
+        "sha256": "12c6cb955c8a424bd8421b7b8a4b72b6c4e83c8cdbff4fb6860d368832d4656c",
+        "git_sha": "f1646f77e5acfa58080156d2677c97add5e52c0f"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "Kissing5-16pairs-ExtraD-Part02.tar.001",
+        "sha256": "fc634fe2eca01c80a200934ee31196bf054afc5cc98b90a9e9a62a910e817a95",
+        "git_sha": "1e811dd461d3e01d92fe1f8fbc1107d43eca79c8"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "Kissing5-16pairs-ExtraD-Part02.tar.002",
+        "sha256": "ee46ddf245fa57ee252ac1ef9e09352696678d2be0bb7440d8b3e8df4ba84312",
+        "git_sha": "177538d2611ad3ccc7902629b2b30ddd9c008bd6"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "Kissing5-16pairs-ExtraD-Part02.tar.003",
+        "sha256": "c1dfdcd6905da3cca86e1f78a1c489a3c79806ad0811e124549e1039adfdb673",
+        "git_sha": "bfb6f6240794df22bd4136c0ed6876f6191834d6"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "Kissing5-16pairs-ExtraD-Part02.tar.004",
+        "sha256": "8f4ea4bb28da821e7b31c3ced1070a1898b57603298769aa9d96ac4fe70fbeb1",
+        "git_sha": "bc3710352e2fa7ec1118f8deb51fa0cbe37cc3c2"
+      },
+      {
+        "bytes": 2398080,
+        "offset": 18000000,
+        "name": "Kissing5-16pairs-ExtraD-Part02.tar.005",
+        "sha256": "2ff73fabc7b242cca285b60c7bdd3afeb135b132496b665f92472631738d8276",
+        "git_sha": "1bb1081c47559559caaf762acdd4645db2d3bc89"
+      }
+    ]
+  }
+}
