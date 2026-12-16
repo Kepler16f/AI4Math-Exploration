@@ -1,0 +1,622 @@
+{
+  "K5-134-Cut0980-Verifiers.tar.gz": {
+    "bytes": 31960,
+    "sha256": "138aec67c57233c5eb5f09f7c56036a241485c866d2b393cd9a343b3808cf528",
+    "parts": [
+      {
+        "bytes": 31960,
+        "offset": 0,
+        "name": "K5-134-Cut0980-Verifiers.tar.gz.000",
+        "sha256": "138aec67c57233c5eb5f09f7c56036a241485c866d2b393cd9a343b3808cf528",
+        "git_sha": "5b2ee09f88c7a5ff7a3214944a71291366db5795"
+      }
+    ]
+  },
+  "K5-C9-Strong-Lags.tar": {
+    "bytes": 138137600,
+    "sha256": "4fc93ea33d06d9db021e69de56396d593bfc333f8355aaa01d06d2929e04ef11",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-C9-Strong-Lags.tar.000",
+        "sha256": "a3fe3c4d96c2e0b0497858a017a8c0380081d31fb666708a0ab671f3844fbef3",
+        "git_sha": "6b5d6dbe10357e43ec09dfa71a8d6d8c57f0c34c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-C9-Strong-Lags.tar.001",
+        "sha256": "6fda415f0c1417fd99e6d16382ad9013218358fd51f97f08c98e0e0651b18f48",
+        "git_sha": "6b3e05c4aab4c94845b40d669b45c305ec73c0d0"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-C9-Strong-Lags.tar.002",
+        "sha256": "7ed0d2e611a79b495578f31a2459c9df94218ba0a94890410eec4f06387f5acb",
+        "git_sha": "2a4101b5310c344e90b36cab3d2a9a76b738076f"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-C9-Strong-Lags.tar.003",
+        "sha256": "8d8d6bda42ba60af9a2df174a41d37ebb4b542d21f57859d863b2af8ebe20bdd",
+        "git_sha": "6553f5e9abca3be53b425e411e55921c7ca09f02"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "K5-C9-Strong-Lags.tar.004",
+        "sha256": "945af407dd329aea343e4b1a1b32f80fdbacb76c7cc95cd5ad2a6636af8cf2ef",
+        "git_sha": "1826f68605983d5778de5ff17aece4d7cd512aae"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 18000000,
+        "name": "K5-C9-Strong-Lags.tar.005",
+        "sha256": "5de4f47fca00a3babe84b77a598653e5e37eccf634ab363fc1f6c364c6c1fc6a",
+        "git_sha": "6a91ba961734a8eb53c251a09fad5dd168188524"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 21600000,
+        "name": "K5-C9-Strong-Lags.tar.006",
+        "sha256": "381cc9351b5e6ee6890ee0d97df4c6a084ac2cf92bf130411e1d81ff3291b421",
+        "git_sha": "7e14c613d5f505cc370125399e5a33e94a863ce8"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 25200000,
+        "name": "K5-C9-Strong-Lags.tar.007",
+        "sha256": "20226acb9c43125c1d8cad522c491f5123d7779edafbd84a640ea55d5cb26ee0",
+        "git_sha": "a0da318bb4940840ce5839b8b4aaa3739d87ba50"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 28800000,
+        "name": "K5-C9-Strong-Lags.tar.008",
+        "sha256": "3281b67c1b19c2e892db73c5c6afb551db6e5f927a9e995f2f30e673aeed966e",
+        "git_sha": "c57f1c354af4931ea9426bf51a0507e2cb5ac3af"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 32400000,
+        "name": "K5-C9-Strong-Lags.tar.009",
+        "sha256": "7d60cd5c32309e6583e45e11b831e95d12b6fde02946452e24cda063b6bf0d35",
+        "git_sha": "b2a4ffee9e8c608fa0ab9506b1ecfaf89c8a4354"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 36000000,
+        "name": "K5-C9-Strong-Lags.tar.010",
+        "sha256": "0b9663f37d4bcb6481a9f41eef5b2182ab925539f02f69b1551b5c1bd65a0109",
+        "git_sha": "cb9ab5151de47690ec2d81644570ceffe6c84b63"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 39600000,
+        "name": "K5-C9-Strong-Lags.tar.011",
+        "sha256": "e921314a56569840ad4284f04bdd2b9b16e8bd313bd4c7d684bf3f34cfb1df41",
+        "git_sha": "7795330001b8fcc305cca757a3df32901b9f9242"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 43200000,
+        "name": "K5-C9-Strong-Lags.tar.012",
+        "sha256": "845c1aeb52dc6ee179c3e724929d5506b18c820e1677e1a71f31aee87ae37727",
+        "git_sha": "dd2f4d9f71535f26dbbb9608ca5961facb43b62c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 46800000,
+        "name": "K5-C9-Strong-Lags.tar.013",
+        "sha256": "1bf5c733b0308169e6bd508f028e5af6e3879aac1c1768a396cca664f71c874a",
+        "git_sha": "eec793e41da23fe2fb1b79e3515fcd212a026d71"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 50400000,
+        "name": "K5-C9-Strong-Lags.tar.014",
+        "sha256": "51f9271df898d75058f6de29b4034144c8e3f1c379a655efa08f0e6b781d66eb",
+        "git_sha": "7c60d2db655bc68d0825c1c5acf47f3cd91cdc4d"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 54000000,
+        "name": "K5-C9-Strong-Lags.tar.015",
+        "sha256": "3b0dce7aad7f67cb5689d69dc6123262e9fb0ea6e2e36a40be1fcb749ab401b6",
+        "git_sha": "4252c6995dd740ea7e11b82a2144d2d740563b01"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 57600000,
+        "name": "K5-C9-Strong-Lags.tar.016",
+        "sha256": "cbaea6c33e455fa70d0f2f5e07b8eeeecf43e891c7aaa5eaa248e900d06b420f",
+        "git_sha": "11718dfb55888f5257afda3b371de6ad75323acf"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 61200000,
+        "name": "K5-C9-Strong-Lags.tar.017",
+        "sha256": "da011036dcdab12a0457ff3f5c893a816ad485588dce62aa74cab2fb8aa86b3a",
+        "git_sha": "b7d5953abfce1bf45b73f2fd21d365e2b73384e6"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 64800000,
+        "name": "K5-C9-Strong-Lags.tar.018",
+        "sha256": "3f30672dcfaaad06b7c2840062c0f7ccaae3976acf624e00a9501421b1936f52",
+        "git_sha": "027265762b8cf0e5dca91c275caf36bed3a4b7f6"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 68400000,
+        "name": "K5-C9-Strong-Lags.tar.019",
+        "sha256": "d1c97b7b5eea281f9f28fe9fc6a4ae57b43c887b5cb4cb9985548e77bd8e57d3",
+        "git_sha": "d1658f689680a5a7911311fb826a32e89084bc93"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 72000000,
+        "name": "K5-C9-Strong-Lags.tar.020",
+        "sha256": "aa0729ddc2d392a0edcae0133577b60643337838815be3ca57d1eb0f0699effb",
+        "git_sha": "d8b7685b50a07b1234127cf85640d693462bf51d"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 75600000,
+        "name": "K5-C9-Strong-Lags.tar.021",
+        "sha256": "a1e923d4ef8f59c27bfa674bb5fbb9df8cef1ca4dafacd33ca073dbf4718a054",
+        "git_sha": "a2478508ac94fcd50807765fbb99322f875a5bb6"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 79200000,
+        "name": "K5-C9-Strong-Lags.tar.022",
+        "sha256": "d57c0523a9e64f932f25b1fe4def2aab3e795bd7baabc16ae7c624ef42cc6673",
+        "git_sha": "61ccbddec245ae3c356b0f2d652000cf8f5104e8"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 82800000,
+        "name": "K5-C9-Strong-Lags.tar.023",
+        "sha256": "90dea906e81494bdaed273d44f398a5d07bcba456603eae91098f91eaead1988",
+        "git_sha": "39a10aea356080e52d0f6c59e6c4131bc6779dd4"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 86400000,
+        "name": "K5-C9-Strong-Lags.tar.024",
+        "sha256": "105f34798d9536711168df44a2a7c4159f64a2bb965bf84efd2b80c4e513b3ab",
+        "git_sha": "fc88f56b0c09eaf24b35113f3db51773d8d1079c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 90000000,
+        "name": "K5-C9-Strong-Lags.tar.025",
+        "sha256": "fd75f8f49c2e9a6b81992924d08a3fab6056421650bf2c30e13ec59cad9a0e93",
+        "git_sha": "d4412abab6f81549efd3092c53fe92d633f3378f"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 93600000,
+        "name": "K5-C9-Strong-Lags.tar.026",
+        "sha256": "1478baba47af28a1835be00044b0be9f6bdbfcf1adaa3b88e2643a0a49bf6567",
+        "git_sha": "20e23fabb92c3997b91028090c0c5bc918a81752"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 97200000,
+        "name": "K5-C9-Strong-Lags.tar.027",
+        "sha256": "e44e2a5dff1e644c16de56e28f137fc4710af979c26448452abce94306d122e0",
+        "git_sha": "c8b2d0482f734b611872ed7efbd2146f70c3691c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 100800000,
+        "name": "K5-C9-Strong-Lags.tar.028",
+        "sha256": "2f9fc0d2b2ceee9357f5e0bbd7b1af45427748f78a94fa621f828b3d8f0051a2",
+        "git_sha": "56783e553681334c32a8306910736b45e06a9f82"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 104400000,
+        "name": "K5-C9-Strong-Lags.tar.029",
+        "sha256": "88e3fff29525efb283c9e23be89df56076a8ab0d1a3d424ff2e03c25bd3a43d5",
+        "git_sha": "5a8795055ceb331db1a6046673f5dc4c67521127"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 108000000,
+        "name": "K5-C9-Strong-Lags.tar.030",
+        "sha256": "48b03075a93ab0b64c4cb8a10252738c93d21f55dffb9a02a33dc32164ad98f0",
+        "git_sha": "2126ecd4ec64e6c490ccdb93249d5be645df838c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 111600000,
+        "name": "K5-C9-Strong-Lags.tar.031",
+        "sha256": "b325be00dea8aa797a7bc6bf84e85fb1d1ac0ae7f926d72d3476b3b7c561f840",
+        "git_sha": "486735a760103f39b98d33c73b9439e67abfcb66"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 115200000,
+        "name": "K5-C9-Strong-Lags.tar.032",
+        "sha256": "17a9c8ac4f87210bb4c385f5bfc6e7158fb754472264d35f06322aa8d398fe0c",
+        "git_sha": "b2a03028bb411fda449ff627368cb574929fed24"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 118800000,
+        "name": "K5-C9-Strong-Lags.tar.033",
+        "sha256": "16de22b70c77fb084b6db2dae12a57574cb84e96f5d3e30e76ea341349f0412d",
+        "git_sha": "3810f7e8e6c0f95d7619664dac7f425d8b6fe96c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 122400000,
+        "name": "K5-C9-Strong-Lags.tar.034",
+        "sha256": "a7ab315d12a117617b88406e0fc88fc7a39640ed2e968d805d3166a891148359",
+        "git_sha": "08f8be3b5ff6759899c9228521d8fcc197612a0c"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 126000000,
+        "name": "K5-C9-Strong-Lags.tar.035",
+        "sha256": "33a640d62bd2ac2a581148bae8802cef7ae9237182b6a4fca274e9a5ce937e5c",
+        "git_sha": "aca4082f6e2741b6f7e0f0491177280f74ae5029"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 129600000,
+        "name": "K5-C9-Strong-Lags.tar.036",
+        "sha256": "620439813ab9db049c3e26fff768ecd96994c74f405931051cc4b740c1de8250",
+        "git_sha": "5e581fcaa2cf290a5c1313b6a524142067f7b9dc"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 133200000,
+        "name": "K5-C9-Strong-Lags.tar.037",
+        "sha256": "650a4f5eb984da8ab8b8716762f3a57feccfe6e98d95381991835704ac07b781",
+        "git_sha": "12790447294d6e317640bbe5b7190643ff73f1b8"
+      },
+      {
+        "bytes": 1337600,
+        "offset": 136800000,
+        "name": "K5-C9-Strong-Lags.tar.038",
+        "sha256": "0493e90e4d0055c94717aa50bbbef4cdaec05fbf847faf2e695456a77025cb7f",
+        "git_sha": "338594fa189f1e6566e8f95faae1125ecca39209"
+      }
+    ]
+  },
+  "cut0980.tree.zst": {
+    "bytes": 112179738,
+    "sha256": "4d7833b53a6e55c5d941d63cbfb45b1e4de757a5f434a76468952400879beee7",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "cut0980.tree.zst.000",
+        "sha256": "1d6e754400f488bf1cfc83f270451c125091f3c013ae9252f8080921f8588484",
+        "git_sha": "ae3ab89213a062dd340b74494d7f36a2ffa29d51"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "cut0980.tree.zst.001",
+        "sha256": "0d4196e2364c1568875467200d54246bbde989e9fbbe4ed37ed891c78d914fa5",
+        "git_sha": "7c89f908c3dfc8dcf861c067400c47f09b71ee4a"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "cut0980.tree.zst.002",
+        "sha256": "c1dfc97a0ce3ba83121756f1d3cad9524297fc3e1fc26f66f57bac016bc02c69",
+        "git_sha": "0c657bad57ffe65aa5399320e09daaf2bdd08bd5"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "cut0980.tree.zst.003",
+        "sha256": "137ea998c329d2f23b1f7a9e0516ab26a6aab5c1386f2398ff436c3ff60c7b34",
+        "git_sha": "383dd815939451f7c1cd08820e3164579cf4ce70"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "cut0980.tree.zst.004",
+        "sha256": "fa6a9aa4abb0c5788947b0daa5eae2e029aaafccfeb5536b90928e8fefcf3eb5",
+        "git_sha": "fbc95d0fc29407a1d6eb90c2733501bf2aa9a7de"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 18000000,
+        "name": "cut0980.tree.zst.005",
+        "sha256": "1b4de7216b544d8582373d7a24f50372a8d8c612fa7fb7dfb2f8ac49ad51056f",
+        "git_sha": "4759138076d548fbcd3e3248b1db5bc2ebf5792e"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 21600000,
+        "name": "cut0980.tree.zst.006",
+        "sha256": "926e57d0a3c87e03481b9b79195a09d92ade2ab49d3d8d8344d16cc10305cd86",
+        "git_sha": "059451d96cde3d7d52634b6c91efa638e8d6c329"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 25200000,
+        "name": "cut0980.tree.zst.007",
+        "sha256": "78bfb7f288dc09f9d140e62c379a9786039f14ac8cd7c7afdd3552d6a2c91b48",
+        "git_sha": "c0f5267582ccc6322529b36188d2f00765b04b52"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 28800000,
+        "name": "cut0980.tree.zst.008",
+        "sha256": "0d7eb78c58caee3b74d005e248813f81450337df426338a4e54dea8598ac5d21",
+        "git_sha": "c102f6f68e3ea94e957fd11abf54e1fb2e4f8f06"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 32400000,
+        "name": "cut0980.tree.zst.009",
+        "sha256": "3e8cab9760f586c52850bcb3299e74e827b81c246708217f8e3fc881f67d4f67",
+        "git_sha": "0bf199b0816f78e67c406881e857032216712717"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 36000000,
+        "name": "cut0980.tree.zst.010",
+        "sha256": "b03693fef1974699cd77b436ff2ee80f59f7e661890427e8ba49f10d30823749",
+        "git_sha": "3dbcdea8c4b49d52b1bca860f4d8dd808a1fdc18"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 39600000,
+        "name": "cut0980.tree.zst.011",
+        "sha256": "65f10561f75c43bfa3f2ccd18e9393ececf0885a05d6797171c96b1362c78459",
+        "git_sha": "fa0643cf1f57e28a6f6d0634c4ada599c9c12ff3"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 43200000,
+        "name": "cut0980.tree.zst.012",
+        "sha256": "8a555db3a75cebe125a6586a482c3813c6d73b68654a94e31b5f4e999e155e0e",
+        "git_sha": "a82cc2a8da689da67496406b07c7fb600c1de572"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 46800000,
+        "name": "cut0980.tree.zst.013",
+        "sha256": "b6ae685a00492a12e8037f89f5799cca468523420290770e7dc89759c122af7f",
+        "git_sha": "ecedc7b0ceb32ce9938525e5fc3a1ab617daf7c0"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 50400000,
+        "name": "cut0980.tree.zst.014",
+        "sha256": "6e058ba6b95c97bc9bbf25d722420578becee5549d4019c1c2b7cd7602011642",
+        "git_sha": "fa011999d8a5dd0e127e61fd61b9b8c5d7b8204d"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 54000000,
+        "name": "cut0980.tree.zst.015",
+        "sha256": "2351594f235cebe73387443bd921c4b6f13e8a8584bd81f5db4d7f0f668ff5bf",
+        "git_sha": "319a82a8e3b9f2e9aceec91972221b9d2ef5410f"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 57600000,
+        "name": "cut0980.tree.zst.016",
+        "sha256": "ea11260b8b1da6681145bf299272b66780fc0cf3b577c211a714d020a9ad3661",
+        "git_sha": "0ae65510f73817a7bb90933c2db6a12e29a09d69"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 61200000,
+        "name": "cut0980.tree.zst.017",
+        "sha256": "ba2271dd5d9c6b9523c98f34f74d8ffc15a356214a2819a8262a51097f5a9363",
+        "git_sha": "621fccdbd78412c401ad733ab4b7ff0a08896225"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 64800000,
+        "name": "cut0980.tree.zst.018",
+        "sha256": "1eeba1a30d1749c341efd3643da4a01323ecccaec8ca9cffbc0bcaa505f34440",
+        "git_sha": "19bdcd3d60453ce8c6f72f77ff73265173f4e844"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 68400000,
+        "name": "cut0980.tree.zst.019",
+        "sha256": "d295fd53ee97a449fb6de9505182836fda705db30c9d816f569d5c9debba88da",
+        "git_sha": "3c098be21c9a3b836235af91bbcb7ce3bd4b0cf8"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 72000000,
+        "name": "cut0980.tree.zst.020",
+        "sha256": "cb0b92db1f04059495c9c47c2dfd3a42a495aa605e9b1f1ba2cfbc3d11470c4f",
+        "git_sha": "2a950d245d9b680e0279a2b232b5e7bd29484519"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 75600000,
+        "name": "cut0980.tree.zst.021",
+        "sha256": "d4bddde1fe62ded1c3ec4660cd32bf27e62548a9469f3f0732271075903c3bca",
+        "git_sha": "1e784eb45edbda21fa6eb5e5bbf1a3b6296d2d93"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 79200000,
+        "name": "cut0980.tree.zst.022",
+        "sha256": "199de97cc61d6fa23d0d839624617300279eda05b5ed7d72b2434852dfafbcea",
+        "git_sha": "9faefc6c31526593c6fc94a4fd4c18b177d22aed"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 82800000,
+        "name": "cut0980.tree.zst.023",
+        "sha256": "86da9222cf70d0a298e57d06a5254ccc356a520c64f46a71deb2d77439e7db02",
+        "git_sha": "0299bb123464f0feaa1ff6dfc3a21f45385bfd3b"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 86400000,
+        "name": "cut0980.tree.zst.024",
+        "sha256": "c666ed8ea8a057b5c9c3ae93ee59777eb6fd9e14a16f41afcac2f84979adf448",
+        "git_sha": "f82180aeff0a8d69ba2a2ca52ed70d1c7d87ac66"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 90000000,
+        "name": "cut0980.tree.zst.025",
+        "sha256": "97ef1dbced9c5561afe3a38ce9d5df40232dd7f13e5dc2a978a6b8963f302487",
+        "git_sha": "2578ac39ce9bba5e3e76b367bf15c208c6c37145"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 93600000,
+        "name": "cut0980.tree.zst.026",
+        "sha256": "31278c1c2d4c27a99e1c48a0ad9668718f7a6a4aeda24bb011fecf580f604dca",
+        "git_sha": "ab81f5b16354ba3e811b3d227457ec71ebd8bc8a"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 97200000,
+        "name": "cut0980.tree.zst.027",
+        "sha256": "faaeeba670f830f1dcf73363caac8c90d5b2be80980f0014ee52240d10cc52a9",
+        "git_sha": "c4ed11147a45563e7867bc64c4c6e7368819ca36"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 100800000,
+        "name": "cut0980.tree.zst.028",
+        "sha256": "c0ac0a1028e2f4e05e7822dc86ecd4bbb801e214a88ae916f2e21792df690e8f",
+        "git_sha": "5632211beab6c80c278d85032742e4752d381403"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 104400000,
+        "name": "cut0980.tree.zst.029",
+        "sha256": "6f8599c4f2013b28a6108973a6a1740001b2109aeb48e8583e83c4fee7001be8",
+        "git_sha": "0fbc66e74b7abc3e57ee6983e015127100a61a67"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 108000000,
+        "name": "cut0980.tree.zst.030",
+        "sha256": "031b85794f2804b959d81a3d160591a3949c7e75ec83f6b4ebdd83209249d78a",
+        "git_sha": "52206213af188990c69ce16f67572ecaf1fdc6ba"
+      },
+      {
+        "bytes": 579738,
+        "offset": 111600000,
+        "name": "cut0980.tree.zst.031",
+        "sha256": "b92a22f19bba0f4bb289c43b2262cae991e5c90c40397a4a4bf47b39d99adf9f",
+        "git_sha": "f514b7d226c85b9cc0804e726e4dc7d1165f3aca"
+      }
+    ]
+  },
+  "K5-134-Local-Weighted.tar.gz": {
+    "bytes": 28192,
+    "sha256": "4839f6e3b12efcc654089bd514b52596018901efeaa91ed8caabf46389b0a23a",
+    "parts": [
+      {
+        "bytes": 28192,
+        "offset": 0,
+        "name": "K5-134-Local-Weighted.tar.gz.000",
+        "sha256": "4839f6e3b12efcc654089bd514b52596018901efeaa91ed8caabf46389b0a23a",
+        "git_sha": "ca3dbef43e587eb60e934485693f5b440eede9f6"
+      }
+    ]
+  },
+  "K5-206-Middle-9975.tar.gz": {
+    "bytes": 4791718,
+    "sha256": "c693656dcf7eae58526e3853e5bf4732a49e9df86c0af2a1ebfb9e48de4c3b3d",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-206-Middle-9975.tar.gz.000",
+        "sha256": "f42ad3af17dd469594d13dd0c963387b89f7b049edc05d92912aea2311141a31",
+        "git_sha": "e9e720b43662f88ab4817f7c5eb119c47bf57485"
+      },
+      {
+        "bytes": 1191718,
+        "offset": 3600000,
+        "name": "K5-206-Middle-9975.tar.gz.001",
+        "sha256": "2d5dee608945576c2eab1f4649d3ff3e47587ca978fe1a1463707badb19bfc10",
+        "git_sha": "817bb349d53d9d9ec525140407f472bb1f99bb12"
+      }
+    ]
+  },
+  "K5-Bridge-Weighted-Gaps.tar.gz": {
+    "bytes": 4099,
+    "sha256": "9e9519aff6e58264d55add9b46dbf32937b39bb63c00de47fd723241851a98f0",
+    "parts": [
+      {
+        "bytes": 4099,
+        "offset": 0,
+        "name": "K5-Bridge-Weighted-Gaps.tar.gz.000",
+        "sha256": "9e9519aff6e58264d55add9b46dbf32937b39bb63c00de47fd723241851a98f0",
+        "git_sha": "230e0adcc17a5af1d6e4ace523f83cce06274e8c"
+      }
+    ]
+  },
+  "K5-OnePole116.tar.gz": {
+    "bytes": 17148,
+    "sha256": "f1f267a27e4ce0f5d8ddb1593b8a96c59843020bad7d2564dc6efe58b5532bcc",
+    "parts": [
+      {
+        "bytes": 17148,
+        "offset": 0,
+        "name": "K5-OnePole116.tar.gz.000",
+        "sha256": "f1f267a27e4ce0f5d8ddb1593b8a96c59843020bad7d2564dc6efe58b5532bcc",
+        "git_sha": "3c90256d54f46fd32275fd4998071fdd06f0f5e5"
+      }
+    ]
+  },
+  "K5-OnePole255.tar.gz": {
+    "bytes": 20321,
+    "sha256": "46f9eba0c0f631a8105fa7c7647b3b6a58c1abbacfd20bd49f341c8a94bd6101",
+    "parts": [
+      {
+        "bytes": 20321,
+        "offset": 0,
+        "name": "K5-OnePole255.tar.gz.000",
+        "sha256": "46f9eba0c0f631a8105fa7c7647b3b6a58c1abbacfd20bd49f341c8a94bd6101",
+        "git_sha": "cdf4a6e91a8cbe6afc4d447d21276f2b696cdad7"
+      }
+    ]
+  },
+  "K5-C9-Plane-And-Hits-v2.tar.gz": {
+    "bytes": 3892,
+    "sha256": "6c5d525e02d06d2aaa76b3799c9f718a44d7d3f639e5057c1332f700135f606e",
+    "parts": [
+      {
+        "bytes": 3892,
+        "offset": 0,
+        "name": "K5-C9-Plane-And-Hits-v2.tar.gz.000",
+        "sha256": "6c5d525e02d06d2aaa76b3799c9f718a44d7d3f639e5057c1332f700135f606e",
+        "git_sha": "b346e329da754d8a7c04bfd9fafb15acd15c7869"
+      }
+    ]
+  },
+  "K5-VirtualPole173.tar.gz": {
+    "bytes": 2735,
+    "sha256": "d0695c384f3688cb068c1d2eaa9f7a0aa6bdfb06834e88c663ae49e9a9c6182f",
+    "parts": [
+      {
+        "bytes": 2735,
+        "offset": 0,
+        "name": "K5-VirtualPole173.tar.gz.000",
+        "sha256": "d0695c384f3688cb068c1d2eaa9f7a0aa6bdfb06834e88c663ae49e9a9c6182f",
+        "git_sha": "62131b6a2c24373581e0f5cc699ff8ae9f9a36f7"
+      }
+    ]
+  }
+}
