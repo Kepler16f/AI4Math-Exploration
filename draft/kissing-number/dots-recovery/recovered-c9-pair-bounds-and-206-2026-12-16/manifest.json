@@ -1,0 +1,129 @@
+{
+  "K5-19-Deep-Matching-and-Squares.tar.gz": {
+    "bytes": 5124269,
+    "sha256": "2588a8fd6182b294ffad33949e70ad1891ee041d85a6939307abb323300a466e",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-19-Deep-Matching-and-Squares.tar.gz.000",
+        "sha256": "44d2d9312517d791051a264bf3a726ee6a3b244df288fc42ed89b3f2f3d49e53",
+        "git_sha": "06d197650ac8a975c10a1fbb8a84a9d975bfa500"
+      },
+      {
+        "bytes": 1524269,
+        "offset": 3600000,
+        "name": "K5-19-Deep-Matching-and-Squares.tar.gz.001",
+        "sha256": "db220400e2ec5b31f921dda1e5cb0a45d481fb9de8e3889947431f28b2a6e3ca",
+        "git_sha": "8154b9273f8ee91ddc8d37128d789c79546aa6c5"
+      }
+    ]
+  },
+  "K5-206-Planarity-and-Middle-Depths.tar.gz": {
+    "bytes": 23550511,
+    "sha256": "1d5d71b217ee575d66e219743fde2a2814ecbab388da90361dad48b05226e48a",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-206-Planarity-and-Middle-Depths.tar.gz.000",
+        "sha256": "94e71b80e26210af5757f7d84415b5ce8cf6c3ae72729d9360712549fa8e195a",
+        "git_sha": "6cc25773069109e4b1461d6b6ef201e19a308538"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-206-Planarity-and-Middle-Depths.tar.gz.001",
+        "sha256": "54ef7434c9ac7891cfec1fab651264b1c500669012d72ba5b53e29a2219e9705",
+        "git_sha": "bf40a228e2fa0c70bf14370413d13292588e85cb"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-206-Planarity-and-Middle-Depths.tar.gz.002",
+        "sha256": "01298f95672be22ef9dca88d3d1817cda627fa79758a2df00f37f6e21116fbd4",
+        "git_sha": "a576a344fbc88ea56d3470897a630508281df8f4"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-206-Planarity-and-Middle-Depths.tar.gz.003",
+        "sha256": "b995d0216e82195459a9d8f394e5fe2dd71b29dc1dbe008a2177e70a9a4b4b58",
+        "git_sha": "21b246c53ef9cc7b0290de4c596baf0f476f56eb"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "K5-206-Planarity-and-Middle-Depths.tar.gz.004",
+        "sha256": "a9cdae0e1449eaeae521a4b6da0cfe8537f7558c4b6379dbb7aeb45c3cc249ac",
+        "git_sha": "98967f82d203cd8af065939891bb20c2aa82daaf"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 18000000,
+        "name": "K5-206-Planarity-and-Middle-Depths.tar.gz.005",
+        "sha256": "6fbdcb3ed69a6cfdaf2408182501b60a7737f80a8eabbf35f4d2632680b3d362",
+        "git_sha": "a30fb1bc386115ce8327eb899f99c136a2d3350c"
+      },
+      {
+        "bytes": 1950511,
+        "offset": 21600000,
+        "name": "K5-206-Planarity-and-Middle-Depths.tar.gz.006",
+        "sha256": "1c4b2e8febf2857a1e529155b404b43ce02558ac9273953651561a359468a117",
+        "git_sha": "bf4df56624f884c45277b62a0ba50949158c60ca"
+      }
+    ]
+  },
+  "K5-42-Exact-Pair-Cap14.tar.gz": {
+    "bytes": 1311407,
+    "sha256": "7a2bafeb9363457c81d879102bc47f52c5e2866a105952c5f48a895596f8ed92",
+    "parts": [
+      {
+        "name": "K5-42-Exact-Pair-Cap14.tar.gz.000",
+        "bytes": 1311407,
+        "offset": 0,
+        "sha256": "7a2bafeb9363457c81d879102bc47f52c5e2866a105952c5f48a895596f8ed92",
+        "git_sha": "6bb28145d5a690ba11a5f76fa7bde8c6b87aa1e5"
+      }
+    ]
+  },
+  "K5-C9-HighMode-Tube.tar": {
+    "bytes": 20480,
+    "sha256": "6013f3784b5b262f9e59b0c49b4667adb62ec3eff065cad6f9540053327aa6aa",
+    "parts": [
+      {
+        "bytes": 20480,
+        "offset": 0,
+        "name": "K5-C9-HighMode-Tube.tar.000",
+        "sha256": "6013f3784b5b262f9e59b0c49b4667adb62ec3eff065cad6f9540053327aa6aa",
+        "git_sha": "f5a6503a254fec67ebb74a705d94d184933c8a67"
+      }
+    ]
+  },
+  "K5-C9-Local-Matrix-Pressure.tar": {
+    "bytes": 40960,
+    "sha256": "35b05e72d4ef5b0da6e867789b43b49a046462480e447717353fe5fff1ddf941",
+    "parts": [
+      {
+        "bytes": 40960,
+        "offset": 0,
+        "name": "K5-C9-Local-Matrix-Pressure.tar.000",
+        "sha256": "35b05e72d4ef5b0da6e867789b43b49a046462480e447717353fe5fff1ddf941",
+        "git_sha": "ce559c6a4db37e11f197d4b10a6d9c15b5e5ee50"
+      }
+    ]
+  },
+  "K5-C9-Rebuilt-55330.tar.gz": {
+    "bytes": 52528,
+    "sha256": "d8c7925719ec36c17783c981972e05ecfc377233d1db4f16d22825464ce9876b",
+    "parts": [
+      {
+        "bytes": 52528,
+        "offset": 0,
+        "name": "K5-C9-Rebuilt-55330.tar.gz.000",
+        "sha256": "d8c7925719ec36c17783c981972e05ecfc377233d1db4f16d22825464ce9876b",
+        "git_sha": "e2b57fa880ddc15d9b0e0e02d45942f55973d29c"
+      }
+    ]
+  }
+}
