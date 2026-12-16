@@ -4,7 +4,7 @@ These are necessary conditions and local exclusions for the nine residual
 vectors of a hypothetical 41-point code. **There is no additional whole
 graph exclusion in this round.** The ledger remains
 [149 of 170](../16-pair-addendum-149-2026-12-16/); its open list consists
-of 19 seven-cycle bridge graphs, the nine-cycle and historical #206.
+of 19 seven-cycle bridge graphs, the nine-cycle and recovery ID #206.
 
 Run `python3 reassemble.py` (use `--download` when the split volumes
 are not in a local checkout), then extract each archive separately.
@@ -33,10 +33,12 @@ Extract the original geometric premises from the
   two-plane there is one residual with squared distance >.110 and
   that the sum of the nine squared distances is >.270. Its optional
   contact counts use a uniform cap, not the minimum-weight cap.
-* **Historical #206:** The scoped seven-vector cap + two-ear energy
+* **Recovery ID #206:** The scoped seven-vector cap + two-ear energy
   argument strengthens the cutoff on the depth of each middle edge
   to <.9975. It does not decide the whole graph.
 
 For evidence restored from the earlier checkpoint (the 42-point pair
 cap, legacy C9 window, and global matching), see the
 [parallel recovery package](../recovered-c9-pair-bounds-and-206-2026-12-16/).
+
+The phrase “historical #206” in any packaged notes refers to recovery ID #206; it is not a crosswalk to an original ID. Historical #134 is recovery ID #331.
