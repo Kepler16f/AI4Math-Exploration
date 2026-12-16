@@ -1,0 +1,158 @@
+{
+  "K5-206-Structural-Cuts.tar.gz": {
+    "bytes": 5710,
+    "sha256": "320d9975abbd05fe8375b3dbf959c6eded5f182d2e616c7233a862754f9e96af",
+    "parts": [
+      {
+        "bytes": 5710,
+        "offset": 0,
+        "name": "K5-206-Structural-Cuts.tar.gz.000",
+        "sha256": "320d9975abbd05fe8375b3dbf959c6eded5f182d2e616c7233a862754f9e96af",
+        "git_sha": "1db093e97a4a0df5c6592784c6ac8db4c9239911"
+      }
+    ]
+  },
+  "K5-302-304-309-Bridge-Cutoffs-925.tar.gz": {
+    "bytes": 18853487,
+    "sha256": "501447e996602edf251d1dc279708cc0f41a422c132c4b0ae38cdb907845b7e0",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-302-304-309-Bridge-Cutoffs-925.tar.gz.000",
+        "sha256": "4af1245c568fa5a20ba1d75ff4e29fe2284ed840134e81a30acfacc5ac309217",
+        "git_sha": "b774d547b3b2f88be814e6188cc6f7504ce73d2f"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-302-304-309-Bridge-Cutoffs-925.tar.gz.001",
+        "sha256": "cad24074bc6e1b59aea9248cc613be555a0f26dcca99e1e41d2c9d82a50f192c",
+        "git_sha": "67411d86f2799313f8eb4fde9292287e042a5929"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-302-304-309-Bridge-Cutoffs-925.tar.gz.002",
+        "sha256": "eae8b658b0438b763811e69c7e2dc0e2bd1e307189fb8e0ae41a951303a63bbc",
+        "git_sha": "f6f98a4e9da90ceb9730aa352067704b2ceccc1a"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-302-304-309-Bridge-Cutoffs-925.tar.gz.003",
+        "sha256": "931c59d3c8d674c30fdd25f1064ad56d9890c06f925fe86deb1ebbcea596fe8f",
+        "git_sha": "0a09b10c6a67c4643674a6be7ed9a512d4f6a1e6"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "K5-302-304-309-Bridge-Cutoffs-925.tar.gz.004",
+        "sha256": "39eaef373c5bacdb57e912a58decf25abbb7ed954637c21f0a9645f9a865edaf",
+        "git_sha": "4b4f3b0086eebcfa276c8836b9defedbc68877c4"
+      },
+      {
+        "bytes": 853487,
+        "offset": 18000000,
+        "name": "K5-302-304-309-Bridge-Cutoffs-925.tar.gz.005",
+        "sha256": "24d1993b10908cead9c6893035ddabb13786247f0dff14c591b3a628b82740d6",
+        "git_sha": "25b308fd04935cfe390d5e4f0ca3bcd8d1bf955e"
+      }
+    ]
+  },
+  "K5-302-FarBridge-4394.tar.gz": {
+    "bytes": 4932883,
+    "sha256": "a8b4c7df2c4fd5d87f845c5f2ac62bbe8436246c5aa48f1342d3b3c4b0e1510a",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-302-FarBridge-4394.tar.gz.000",
+        "sha256": "5211567115f5d79aedf89c0cf083c3fbf1bc33015bb17e994e4274b082a84749",
+        "git_sha": "e88ebe06c7ee285a47cefd0da2aee32139275830"
+      },
+      {
+        "bytes": 1332883,
+        "offset": 3600000,
+        "name": "K5-302-FarBridge-4394.tar.gz.001",
+        "sha256": "db9ca4c45954980fb80219b77bb091583fc0838cccba968287e158d2c4d2b2c6",
+        "git_sha": "bb8744ae9bfb4e1e9b9b4cf69956844d73d0d6b4"
+      }
+    ]
+  },
+  "K5-Bridge-970-975.tar": {
+    "bytes": 28426240,
+    "sha256": "16eb604f44837e941b426f53b18650ed87c8fb139d8ac0799d36938ddaac86a3",
+    "parts": [
+      {
+        "bytes": 3600000,
+        "offset": 0,
+        "name": "K5-Bridge-970-975.tar.000",
+        "sha256": "1f388e68ccbb27f4cecc4c31e8bf2e066f7b056aff532f52366df6865bcadf14",
+        "git_sha": "ba50cdba6690ffabfe87856b968f3d322be08242"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 3600000,
+        "name": "K5-Bridge-970-975.tar.001",
+        "sha256": "18b502129c265598e730078a1e4caa8d46e5b64c32d89b1ee274137d805919b6",
+        "git_sha": "4ebd8544c8f74f173cc7f9a062cbdda656e9cc39"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 7200000,
+        "name": "K5-Bridge-970-975.tar.002",
+        "sha256": "e281335589c383af979e9e76e6471a7236dabd59868b0668b6e85fc8e67ffe52",
+        "git_sha": "9b173e363e405fbef5a8c7cd2aca837ab4599a34"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 10800000,
+        "name": "K5-Bridge-970-975.tar.003",
+        "sha256": "d9e11ee359b08fb678927d121c0f8cb30cb6424fbfae1f87abbba4b320951f07",
+        "git_sha": "55099c6382b90c69bbe953e86eda7a5529e7ab5b"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 14400000,
+        "name": "K5-Bridge-970-975.tar.004",
+        "sha256": "c7c8bf19b2fedba0ed41f0e85694e3a2d013be70ef9a5488be1660ff5f13c97a",
+        "git_sha": "f0905ed80b5486115bf4b580f2f6bd45aa779e9b"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 18000000,
+        "name": "K5-Bridge-970-975.tar.005",
+        "sha256": "db0564e4b6c6262724a8c032c34f4ef62bff83b4c753c1ed2ce76dd7ee9d9d3c",
+        "git_sha": "82a34af590deee44f2e036b72a39076eae05a9da"
+      },
+      {
+        "bytes": 3600000,
+        "offset": 21600000,
+        "name": "K5-Bridge-970-975.tar.006",
+        "sha256": "9981b5809cba16ed766984e0c8f97db34c420a8340d4fcff81d3d3c5b2a0b7d0",
+        "git_sha": "1e3b0fe67d889086490c86ac88f4b7dd8a57527a"
+      },
+      {
+        "bytes": 3226240,
+        "offset": 25200000,
+        "name": "K5-Bridge-970-975.tar.007",
+        "sha256": "343c9f942b4ff99df430e15db3b8dacb1d2214918fc64559fbe4e59ebe3ba73b",
+        "git_sha": "d3e9913f2a99b97056c5dab5c17ba30af6ea0b27"
+      }
+    ]
+  },
+  "K5-C9-Fourier-Blocks-v2.tar": {
+    "bytes": 20480,
+    "sha256": "2c2d726f578f7bf14aaf177d9346a932d4707a098130d9bb2806bca7b9dcfcaa",
+    "parts": [
+      {
+        "bytes": 20480,
+        "offset": 0,
+        "name": "K5-C9-Fourier-Blocks-v2.tar.000",
+        "sha256": "2c2d726f578f7bf14aaf177d9346a932d4707a098130d9bb2806bca7b9dcfcaa",
+        "git_sha": "e2de7bd48980f4c30a8e0d92190339510b7cef55"
+      }
+    ]
+  }
+}
